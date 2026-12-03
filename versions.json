@@ -1,0 +1,145 @@
+[
+  {
+    "version": "8.3.6",
+    "date": "2026-12-03",
+    "notes": [
+      "Atualizações automáticas a sério: quando sai uma nova versão, a app mostra \"Nova versão disponível\" com as novidades e os botões Atualizar agora / Mais tarde.",
+      "Atualizações pequenas (só o editor, ≈2 MB) descarregam-se sozinhas em segundo plano e aplicam-se com \"Reiniciar agora\".",
+      "Animações de texto organizadas de forma profissional: categorias em botões (Em alta, Letra a letra, Palavra a palavra, Luz/néon, Glitch, Efeitos especiais, Rotação e 3…",
+      "O Inspector › Animação usa as mesmas categorias."
+    ]
+  },
+  {
+    "version": "8.3.5",
+    "date": null,
+    "notes": [
+      "Logótipo animado de abertura com 5 segundos.",
+      "O tour abre outra vez, uma vez, depois de cada atualização da app (com \"Atualizado para a versão…\"), no Android e no computador.",
+      "Tour atualizado (10 passos, textos próprios para telemóvel e computador): novo projeto pela galeria (Android) / importar e arrastar (computador), cortar, títulos e leg…"
+    ]
+  },
+  {
+    "version": "8.3.4",
+    "date": null,
+    "notes": [
+      "Masterização de áudio (Áudio › Masterização): processamento de toda a mistura, na pré-visualização e na exportação — equalizador (Graves, Médios, Presença, Brilho), co…",
+      "Reverberação por clip com tipo de sala: Sala pequena, Estúdio, Hall, Sala de concerto, Catedral, Placa, Estádio, Casa de banho, Gruta e Mola vintage (Inspector › Áudio…",
+      "Definições: a lista volta a deslizar (dedo no Android, roda do rato no computador)."
+    ]
+  },
+  {
+    "version": "8.3.3",
+    "date": null,
+    "notes": [
+      "Voz realista: já não congela a app.",
+      "Música e Efeitos sonoros (telemóvel): as categorias (Cinematográfica, Comercial, Humor, Emocional · Armas, Fogo, Arrastar, Vento…) estavam esmagadas e invisíveis — ago…"
+    ]
+  },
+  {
+    "version": "8.3.2",
+    "date": null,
+    "notes": [
+      "Android · galeria: corrigidas as miniaturas \"esmagadas\" em riscas ao abrir — cada quadrado tem agora tamanho fixo desde o início."
+    ]
+  },
+  {
+    "version": "8.3.1",
+    "date": null,
+    "notes": [
+      "Android: \"Novo projeto\" abre logo a galeria do telemóvel dentro da app (como no CapCut) — separadores Tudo · Vídeos · Fotos, seleção numerada de vários ficheiros e dur…",
+      "Android mais leve: a voz realista já não vem dentro do APK; descarrega-se uma vez (≈120 MB) para os ficheiros da própria app na primeira utilização e depois funciona s…",
+      "Voz realista na versão web: corrigido o erro \"Failed to fetch\" — os ficheiros da voz passam a estar na própria página.",
+      "Definições: removidos Armazenamento e Diagnóstico; no Android as definições são mais simples (Idioma, Aparência, Edição, Voz realista, Versão, Ajuda)."
+    ]
+  },
+  {
+    "version": "8.3.0",
+    "date": null,
+    "notes": [
+      "Chroma key profissional como o Ultra Key do Adobe Premiere: cor-chave (conta-gotas, automático, verde/azul), Saída (Composição · Canal alfa · Canal de cor), Definição …",
+      "Capa (miniatura) profissional: toca em \"Capa\" na linha do tempo (Android) ou no botão Capa / Ficheiro › Editar capa (computador).",
+      "Efeitos sonoros reais e cinematográficos: nova biblioteca com 53 sons em estéreo 48 kHz, feitos pela app em camadas com reverberação real (sala, hall, catedral, ar liv…",
+      "Biblioteca de música sem direitos de autor: 15 músicas originais compostas pela app (Cinematográfica, Comercial, Humor, Emocional) — épica, suspense, aventura, ambient…",
+      "Texto para voz realista sem API: vozes neurais Kokoro a correr no próprio aparelho — Adam, Michael, Onyx, Eric, Fenrir, Heart, Bella, Nicole, Sarah, George, Lewis, Emm…"
+    ]
+  },
+  {
+    "version": "8.2.0",
+    "date": null,
+    "notes": [
+      "Pré-visualização limpa: sem barras por cima do vídeo (a engrenagem \"Cor / Pintura / Efeitos / Máscara\", o menu de máscaras Nenhum · Dividir · Película · Círculo · Retâ…",
+      "Armazenamento (Android): os projetos são ficheiros .scproj no armazenamento interno da app (já não no espaço limitado do WebView) — acabou o erro \"armazenamento do apa…",
+      "Vídeos, músicas e fotos já não são copiados para dentro da app no Android e no Windows: o projeto guarda onde está o original (Android: permissão de leitura permanente…",
+      "Ficheiro de projeto .scproj (JSON): resolução, FPS, ficheiros (onde estão), cortes, pistas, textos, filtros, efeitos, keyframes, curvas de velocidade e volume.",
+      "Auto-guardar: cada alteração é guardada logo; além disso, a cada 30 s fica uma cópia de recuperação — se a app fechar sem querer, ao abrir de novo oferece recuperar as…"
+    ]
+  },
+  {
+    "version": "8.1.0",
+    "date": null,
+    "notes": [
+      "Modo claro: Definições › Aparência — Escuro, Claro ou Automático (segue o sistema).",
+      "Agrupar e desagrupar clips (Ctrl+G / Ctrl+Shift+G, menu Editar, botão direito, \"Vários\" no Android): um grupo seleciona-se, move-se, copia-se e apaga-se junto; ícone d…",
+      "Ordem de profundidade: Trazer para a frente / Enviar para trás (e \"de tudo\") em qualquer clip visual — Ctrl+] / Ctrl+[, botão direito, \"Ordem\" no Android.",
+      "Formas (Gráficos): retângulo, quadrado, arredondado, círculo, elipse, triângulo, losango, hexágono, estrela, coração, linha, seta, seta dupla, balão de fala, anel, mai…",
+      "Molduras: simples, arredondada, dupla, cantos, película, polaroid, gravação REC (com relógio a contar) e vinheta."
+    ]
+  },
+  {
+    "version": "8.0.0",
+    "date": null,
+    "notes": [
+      "Zoom na pré-visualização: dois dedos no Android (e em ecrãs táteis), Ctrl + roda do rato ou gesto de dois dedos no touchpad no computador — até 800%, imagem mais nítid…",
+      "Dois dedos num clip selecionado (vídeo, foto, texto, sticker) mudam o tamanho e rodam o clip, como no CapCut (com íman a 0°, 90°, 180° e 270°); sem nada selecionado, f…",
+      "Windows: atualizações automáticas — a app procura novas versões ao abrir e a cada 6 horas, descarrega-as em segundo plano e mostra \"Reiniciar e atualizar\" (endereço na…",
+      "Windows: ficheiros .cstudio abrem com duplo clique e vídeos, músicas e fotos têm \"Editar no Creative Studio\" no botão direito do Explorador; com a app aberta, o fichei…",
+      "Windows: cada projeto é copiado para Documentos › Creative Studio › Projetos (abre com duplo clique); projetos eliminados vão para a pasta \"Eliminados\"."
+    ]
+  },
+  {
+    "version": "7.9.0",
+    "date": null,
+    "notes": [
+      "Android: pré-visualização preta — cada pista é desenhada à parte (um efeito com erro já não apaga a imagem), vigia que reconstrói a imagem se ficar preta e secção \"Dia…",
+      "Fontes sem internet: 64 famílias (203 ficheiros) vêm dentro da app; na lista aparecem primeiro e marcadas com ✓.",
+      "\"Ajustar\" e \"Pintura\" já não criam uma camada nova a cada toque — editam a camada que está no cursor.",
+      "Projetos guardados no IndexedDB (sem o limite de 5 MB); migração automática dos projetos antigos.",
+      "Vídeos importados: cópia na app só até 400 MB no telemóvel / 4 GB no computador (ou sempre / nunca, nas definições) — sem ocupar o dobro do espaço."
+    ]
+  },
+  {
+    "version": "7.8.2",
+    "date": null,
+    "notes": [
+      "Exportação: \"Cancelar\" (e a seta ‹) param na hora — o ecrã fecha logo e o trabalho para no frame seguinte, também durante a mistura do áudio.",
+      "Ecrã de exportação ajustado ao telemóvel: título em duas linhas, vídeo do tamanho certo para qualquer formato (vertical ou horizontal), detalhes num cartão com valores…"
+    ]
+  },
+  {
+    "version": "7.8.1",
+    "date": null,
+    "notes": [
+      "Android · texto: novo botão \"Fonte\" nas ferramentas do texto — folha com mais de 300 fontes em mosaicos \"Aa\" (cada nome escrito na sua fonte), categorias, pesquisa e i…",
+      "Android · Projetos: sem o cartão \"Novo projeto\"; cartões novos com a imagem inteira sobre fundo desfocado, duração, nome, formato e data; as opções (abrir, mudar o nom…",
+      "Android · barra de baixo (Editar, Modelos, Projetos, Definições): toque animado, indicador que desliza para o separador e página que entra suavemente, sem piscar."
+    ]
+  },
+  {
+    "version": "7.8.0",
+    "date": null,
+    "notes": [
+      "Exportação sem engasgos: corrigido um erro na leitura dos frames que repetia um frame a cada 6 e prendia o fim do vídeo.",
+      "Novo ecrã de exportação (Android e Windows): frame atual escurecido, linha de progresso no topo, percentagem ao centro, frames/s e tempo que falta.",
+      "Android: o botão \"1080p · 30\" abre as definições de exportação — resolução (480p a 4K), frames por segundo (24 a 60), qualidade (taxa de bits), formato MP4 ou WebM e t…",
+      "Keyframes na barra do vídeo (Android e Windows): ◆ adiciona/remove um keyframe no cursor (posição, tamanho, rotação, opacidade) e o botão da curva escolhe Linear, Suav…",
+      "Android: linha do tempo como a do CapCut — \"Silenciar som\" e \"Capa\" fixos à esquerda, ícones das pistas junto aos clips."
+    ]
+  },
+  {
+    "version": "7.7.1",
+    "date": null,
+    "notes": [
+      "Android: a coluna da esquerda da linha do tempo (Capa e os ícones de vídeo, texto, áudio e camadas) fica fixa no mesmo sítio; só os clips (vídeos, textos, áudio) desli…"
+    ]
+  }
+]
