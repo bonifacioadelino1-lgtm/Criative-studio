@@ -1,0 +1,55 @@
+{
+  "app": "Creative Studio",
+  "version": "8.3.6",
+  "date": "2026-12-03",
+  "notes": [
+    "Atualizações automáticas a sério: quando sai uma nova versão, a app mostra \"Nova versão disponível\" com as novidades e os botões Atualizar agora / …",
+    "Atualizações pequenas (só o editor, ≈2 MB) descarregam-se sozinhas em segundo plano e aplicam-se com \"Reiniciar agora\".",
+    "Animações de texto organizadas de forma profissional: categorias em botões (Em alta, Letra a letra, Palavra a palavra, Luz/néon, Glitch, Efeitos es…",
+    "O Inspector › Animação usa as mesmas categorias."
+  ],
+  "apk": {
+    "versionCode": 80306,
+    "versionName": "8.3.6",
+    "parts": [
+      "android/8.3.6/CreativeStudio.apk.part0",
+      "android/8.3.6/CreativeStudio.apk.part1",
+      "android/8.3.6/CreativeStudio.apk.part2",
+      "android/8.3.6/CreativeStudio.apk.part3"
+    ],
+    "size": 97320198,
+    "sha256": "158cbef6c30fe72ccfcda289a2cf1f530716ab3590d11a3c8eca8f023b4b612a"
+  },
+  "web": {
+    "version": "8.3.6",
+    "minShell": 80306,
+    "url": "web/android/8.3.6/index.html",
+    "sha256": "ed79cb429d2bf22a56282d4ef8659864e9e1103986067c19b7bca05457687ded",
+    "size": 2358811
+  },
+  "windows": {
+    "version": "8.3.6",
+    "parts": [
+      "windows/8.3.6/CreativeStudio-Setup.exe.part0",
+      "windows/8.3.6/CreativeStudio-Setup.exe.part1",
+      "windows/8.3.6/CreativeStudio-Setup.exe.part2",
+      "windows/8.3.6/CreativeStudio-Setup.exe.part3",
+      "windows/8.3.6/CreativeStudio-Setup.exe.part4",
+      "windows/8.3.6/CreativeStudio-Setup.exe.part5",
+      "windows/8.3.6/CreativeStudio-Setup.exe.part6",
+      "windows/8.3.6/CreativeStudio-Setup.exe.part7",
+      "windows/8.3.6/CreativeStudio-Setup.exe.part8",
+      "windows/8.3.6/CreativeStudio-Setup.exe.part9",
+      "windows/8.3.6/CreativeStudio-Setup.exe.part10"
+    ],
+    "size": 269786032,
+    "sha256": "adf3327c0e0206b45155626ba0c04d6fa87421cb92cee3085b9f237447a200cb",
+    "web": {
+      "version": "8.3.6",
+      "minShell": "8.3.6",
+      "url": "web/windows/8.3.6/index.html",
+      "sha256": "fa960d83f2a040438b9ad3861dc2ca3f95203d94be034887366557b8235857a2",
+      "size": 2358553
+    }
+  }
+}
