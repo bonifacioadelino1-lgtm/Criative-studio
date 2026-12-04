@@ -1,5 +1,14 @@
 [
   {
+    "version": "8.3.8",
+    "date": "2026-12-04",
+    "notes": [
+      "Novo logotipo: fundo branco com uma fita de vídeo a ser cortada por uma tesoura, no ícone do Android e do Windows, na aplicação e no site.",
+      "Nova animação de abertura com o novo logotipo: a fita entra, a tesoura desce e corta, e o nome aparece letra a letra.",
+      "Som de abertura: um sopro quando o logotipo chega, o \"tchic-tchic\" da tesoura no corte e um sino suave no nome; pode ser desligado em Definições › Som da abertura."
+    ]
+  },
+  {
     "version": "8.3.7",
     "date": "2026-12-04",
     "notes": [
@@ -133,17 +142,6 @@
       "Android · texto: novo botão \"Fonte\" nas ferramentas do texto — folha com mais de 300 fontes em mosaicos \"Aa\" (cada nome escrito na sua fonte), categorias, pesquisa e i…",
       "Android · Projetos: sem o cartão \"Novo projeto\"; cartões novos com a imagem inteira sobre fundo desfocado, duração, nome, formato e data; as opções (abrir, mudar o nom…",
       "Android · barra de baixo (Editar, Modelos, Projetos, Definições): toque animado, indicador que desliza para o separador e página que entra suavemente, sem piscar."
-    ]
-  },
-  {
-    "version": "7.8.0",
-    "date": null,
-    "notes": [
-      "Exportação sem engasgos: corrigido um erro na leitura dos frames que repetia um frame a cada 6 e prendia o fim do vídeo.",
-      "Novo ecrã de exportação (Android e Windows): frame atual escurecido, linha de progresso no topo, percentagem ao centro, frames/s e tempo que falta.",
-      "Android: o botão \"1080p · 30\" abre as definições de exportação — resolução (480p a 4K), frames por segundo (24 a 60), qualidade (taxa de bits), formato MP4 ou WebM e t…",
-      "Keyframes na barra do vídeo (Android e Windows): ◆ adiciona/remove um keyframe no cursor (posição, tamanho, rotação, opacidade) e o botão da curva escolhe Linear, Suav…",
-      "Android: linha do tempo como a do CapCut — \"Silenciar som\" e \"Capa\" fixos à esquerda, ícones das pistas junto aos clips."
     ]
   }
 ]

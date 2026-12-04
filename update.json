@@ -1,57 +1,54 @@
 {
   "app": "Creative Studio",
-  "version": "8.3.7",
+  "version": "8.3.8",
   "date": "2026-12-04",
   "notes": [
-    "Novo: Reagir.",
-    "Reagir: 19 modelos em 4 grupos — Ecrã dividido (cima/baixo, 60/40, lado a lado, cartões), Janela pequena (nos quatro cantos ou grande em baixo), Cí…",
-    "Reagir: toca em cada parte do ecrã para escolher o vídeo; o vídeo enche a sua zona sozinho (sem barras), com cantos redondos ou em círculo.",
-    "Reagir: gravar a reação em tempo real com a câmara enquanto o vídeo toca, com contagem 3-2-1, escolha do ponto de início, espelho e troca de câmara…",
-    "Reagir: o resultado são dois clips normais na linha do tempo — corta, ajusta e troca de modelo quando quiseres (Reagir outra vez).",
-    "Áudio: as categorias de Música e de Efeitos sonoros deslizam para a direita e para a esquerda (dedo, rato ou roda do rato)."
+    "Novo logotipo: fundo branco com uma fita de vídeo a ser cortada por uma tesoura, no ícone do Android e do Windows, na aplicação e no site.",
+    "Nova animação de abertura com o novo logotipo: a fita entra, a tesoura desce e corta, e o nome aparece letra a letra.",
+    "Som de abertura: um sopro quando o logotipo chega, o \"tchic-tchic\" da tesoura no corte e um sino suave no nome; pode ser desligado em Definições › …"
   ],
   "apk": {
-    "versionCode": 80307,
-    "versionName": "8.3.7",
+    "versionCode": 80308,
+    "versionName": "8.3.8",
     "parts": [
-      "android/8.3.7/CreativeStudio.apk.part0",
-      "android/8.3.7/CreativeStudio.apk.part1",
-      "android/8.3.7/CreativeStudio.apk.part2",
-      "android/8.3.7/CreativeStudio.apk.part3"
+      "android/8.3.8/CreativeStudio.apk.part0",
+      "android/8.3.8/CreativeStudio.apk.part1",
+      "android/8.3.8/CreativeStudio.apk.part2",
+      "android/8.3.8/CreativeStudio.apk.part3"
     ],
     "size": 97332486,
-    "sha256": "c0a0ae0ab41836270e8e31332b1d233de184af44f92f8c6308c98ebd5917551d"
+    "sha256": "099fe5db17b215143adc538eae203fa47b8b39fb7c241ce808819de829ef05d1"
   },
   "web": {
-    "version": "8.3.7",
-    "minShell": 80307,
-    "url": "web/android/8.3.7/index.html",
-    "sha256": "a857ce3f34267e567bd6a9f139d58872530201e1035e805423168fcbaa11aef6",
-    "size": 2396715
+    "version": "8.3.8",
+    "minShell": 80308,
+    "url": "web/android/8.3.8/index.html",
+    "sha256": "6ff63a73fd8c22b2b075a8dd3459eefb1bbc45f4412f843b3fc6631e42d5d3ea",
+    "size": 2401781
   },
   "windows": {
-    "version": "8.3.7",
+    "version": "8.3.8",
     "parts": [
-      "windows/8.3.7/CreativeStudio-Setup.exe.part0",
-      "windows/8.3.7/CreativeStudio-Setup.exe.part1",
-      "windows/8.3.7/CreativeStudio-Setup.exe.part2",
-      "windows/8.3.7/CreativeStudio-Setup.exe.part3",
-      "windows/8.3.7/CreativeStudio-Setup.exe.part4",
-      "windows/8.3.7/CreativeStudio-Setup.exe.part5",
-      "windows/8.3.7/CreativeStudio-Setup.exe.part6",
-      "windows/8.3.7/CreativeStudio-Setup.exe.part7",
-      "windows/8.3.7/CreativeStudio-Setup.exe.part8",
-      "windows/8.3.7/CreativeStudio-Setup.exe.part9",
-      "windows/8.3.7/CreativeStudio-Setup.exe.part10"
+      "windows/8.3.8/CreativeStudio-Setup.exe.part0",
+      "windows/8.3.8/CreativeStudio-Setup.exe.part1",
+      "windows/8.3.8/CreativeStudio-Setup.exe.part2",
+      "windows/8.3.8/CreativeStudio-Setup.exe.part3",
+      "windows/8.3.8/CreativeStudio-Setup.exe.part4",
+      "windows/8.3.8/CreativeStudio-Setup.exe.part5",
+      "windows/8.3.8/CreativeStudio-Setup.exe.part6",
+      "windows/8.3.8/CreativeStudio-Setup.exe.part7",
+      "windows/8.3.8/CreativeStudio-Setup.exe.part8",
+      "windows/8.3.8/CreativeStudio-Setup.exe.part9",
+      "windows/8.3.8/CreativeStudio-Setup.exe.part10"
     ],
-    "size": 269938017,
-    "sha256": "8e38beb8adf66f74d43b65b79d4837f30f6f2c7c540293d34cf5c645b740681f",
+    "size": 269922202,
+    "sha256": "d08b994a95c2ead242f8d0eca407bc3a0f3948d456d43074ec2641a17e12fd71",
     "web": {
-      "version": "8.3.7",
-      "minShell": "8.3.7",
-      "url": "web/windows/8.3.7/index.html",
-      "sha256": "4070c623bfd763b040f127bb10340d8104af071a6682edd4807974c0021a1d75",
-      "size": 2396457
+      "version": "8.3.8",
+      "minShell": "8.3.8",
+      "url": "web/windows/8.3.8/index.html",
+      "sha256": "537b46d7c97ca30d8806f2049bf8ff2214a46bb0fb5b30620277f8404c2c5c06",
+      "size": 2401523
     }
   }
 }

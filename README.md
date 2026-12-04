@@ -2,11 +2,8 @@
 
 Este repositório só guarda as atualizações das apps (sem código). As apps leem `update.json`.
 
-Versão atual: **8.3.7** (2026-12-04)
+Versão atual: **8.3.8** (2026-12-04)
 
-- Novo: Reagir.
-- Reagir: 19 modelos em 4 grupos — Ecrã dividido (cima/baixo, 60/40, lado a lado, cartões), Janela pequena (nos quatro cantos ou grande em baixo), Cí…
-- Reagir: toca em cada parte do ecrã para escolher o vídeo; o vídeo enche a sua zona sozinho (sem barras), com cantos redondos ou em círculo.
-- Reagir: gravar a reação em tempo real com a câmara enquanto o vídeo toca, com contagem 3-2-1, escolha do ponto de início, espelho e troca de câmara…
-- Reagir: o resultado são dois clips normais na linha do tempo — corta, ajusta e troca de modelo quando quiseres (Reagir outra vez).
-- Áudio: as categorias de Música e de Efeitos sonoros deslizam para a direita e para a esquerda (dedo, rato ou roda do rato).
+- Novo logotipo: fundo branco com uma fita de vídeo a ser cortada por uma tesoura, no ícone do Android e do Windows, na aplicação e no site.
+- Nova animação de abertura com o novo logotipo: a fita entra, a tesoura desce e corta, e o nome aparece letra a letra.
+- Som de abertura: um sopro quando o logotipo chega, o "tchic-tchic" da tesoura no corte e um sino suave no nome; pode ser desligado em Definições › …
