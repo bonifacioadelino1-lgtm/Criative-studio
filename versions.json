@@ -1,5 +1,15 @@
 [
   {
+    "version": "8.3.14",
+    "date": "2026-12-04",
+    "notes": [
+      "Pré-visualização muito mais fluida em projetos verticais (Reels/TikTok): o tamanho do ecrã de pré-visualização passa a ser limitado pelo lado maior (540×960 no telemóv…",
+      "Reagir: com dois vídeos, o telemóvel passa a mostrar praticamente todas as imagens (≈30 por segundo no vídeo e todas as da câmara), sem saltos nem paragens.",
+      "A cópia leve de pré-visualização é feita nos intervalos: enquanto o vídeo toca, espera, para não roubar força à reprodução.",
+      "A redução automática de qualidade durante a reprodução passa a ter em conta projetos verticais."
+    ]
+  },
+  {
     "version": "8.3.13",
     "date": "2026-12-04",
     "notes": [
@@ -131,17 +141,6 @@
       "Efeitos sonoros reais e cinematográficos: nova biblioteca com 53 sons em estéreo 48 kHz, feitos pela app em camadas com reverberação real (sala, hall, catedral, ar liv…",
       "Biblioteca de música sem direitos de autor: 15 músicas originais compostas pela app (Cinematográfica, Comercial, Humor, Emocional) — épica, suspense, aventura, ambient…",
       "Texto para voz realista sem API: vozes neurais Kokoro a correr no próprio aparelho — Adam, Michael, Onyx, Eric, Fenrir, Heart, Bella, Nicole, Sarah, George, Lewis, Emm…"
-    ]
-  },
-  {
-    "version": "8.2.0",
-    "date": null,
-    "notes": [
-      "Pré-visualização limpa: sem barras por cima do vídeo (a engrenagem \"Cor / Pintura / Efeitos / Máscara\", o menu de máscaras Nenhum · Dividir · Película · Círculo · Retâ…",
-      "Armazenamento (Android): os projetos são ficheiros .scproj no armazenamento interno da app (já não no espaço limitado do WebView) — acabou o erro \"armazenamento do apa…",
-      "Vídeos, músicas e fotos já não são copiados para dentro da app no Android e no Windows: o projeto guarda onde está o original (Android: permissão de leitura permanente…",
-      "Ficheiro de projeto .scproj (JSON): resolução, FPS, ficheiros (onde estão), cortes, pistas, textos, filtros, efeitos, keyframes, curvas de velocidade e volume.",
-      "Auto-guardar: cada alteração é guardada logo; além disso, a cada 30 s fica uma cópia de recuperação — se a app fechar sem querer, ao abrir de novo oferece recuperar as…"
     ]
   }
 ]

@@ -1,55 +1,55 @@
 {
   "app": "Creative Studio",
-  "version": "8.3.13",
+  "version": "8.3.14",
   "date": "2026-12-04",
   "notes": [
-    "Reagir: a reação gravada com a câmara ganha automaticamente uma cópia leve para a pré-visualização (540p no telemóvel); a linha do tempo reproduz s…",
-    "Reagir: gravação mais leve sem perder nitidez (H.264 ~5 Mbps a 720p, máximo 8 Mbps).",
-    "Pré-visualização leve: passa a funcionar também com vídeos de som Opus (antes só AAC).",
-    "Janelas com cantos redondos e círculos (Reagir, máscaras) desenham-se mais depressa em cada imagem."
+    "Pré-visualização muito mais fluida em projetos verticais (Reels/TikTok): o tamanho do ecrã de pré-visualização passa a ser limitado pelo lado maior…",
+    "Reagir: com dois vídeos, o telemóvel passa a mostrar praticamente todas as imagens (≈30 por segundo no vídeo e todas as da câmara), sem saltos nem …",
+    "A cópia leve de pré-visualização é feita nos intervalos: enquanto o vídeo toca, espera, para não roubar força à reprodução.",
+    "A redução automática de qualidade durante a reprodução passa a ter em conta projetos verticais."
   ],
   "apk": {
-    "versionCode": 80313,
-    "versionName": "8.3.13",
+    "versionCode": 80314,
+    "versionName": "8.3.14",
     "parts": [
-      "android/8.3.13/CreativeStudio.apk.part0",
-      "android/8.3.13/CreativeStudio.apk.part1",
-      "android/8.3.13/CreativeStudio.apk.part2",
-      "android/8.3.13/CreativeStudio.apk.part3"
+      "android/8.3.14/CreativeStudio.apk.part0",
+      "android/8.3.14/CreativeStudio.apk.part1",
+      "android/8.3.14/CreativeStudio.apk.part2",
+      "android/8.3.14/CreativeStudio.apk.part3"
     ],
     "size": 97340678,
-    "sha256": "abba706b51c80fa92223adcdec2ad4557ae04f95a5e6a586005c6b6097b4bcda"
+    "sha256": "763256112588b451788e8b90f204facefb936d8f6f90e2f0a3d64fa7138216c9"
   },
   "web": {
-    "version": "8.3.13",
-    "minShell": 80313,
-    "url": "web/android/8.3.13/index.html",
-    "sha256": "559b7ec8da854d6184a346a8739cc5d5ad6be9dc07cc83eccf290813b9be9326",
-    "size": 2415991
+    "version": "8.3.14",
+    "minShell": 80314,
+    "url": "web/android/8.3.14/index.html",
+    "sha256": "186a91968069afed8a2042805a00a4683eba322dd3d8ef9a3fae5cdacbeca2e3",
+    "size": 2416431
   },
   "windows": {
-    "version": "8.3.13",
+    "version": "8.3.14",
     "parts": [
-      "windows/8.3.13/CreativeStudio-Setup.exe.part0",
-      "windows/8.3.13/CreativeStudio-Setup.exe.part1",
-      "windows/8.3.13/CreativeStudio-Setup.exe.part2",
-      "windows/8.3.13/CreativeStudio-Setup.exe.part3",
-      "windows/8.3.13/CreativeStudio-Setup.exe.part4",
-      "windows/8.3.13/CreativeStudio-Setup.exe.part5",
-      "windows/8.3.13/CreativeStudio-Setup.exe.part6",
-      "windows/8.3.13/CreativeStudio-Setup.exe.part7",
-      "windows/8.3.13/CreativeStudio-Setup.exe.part8",
-      "windows/8.3.13/CreativeStudio-Setup.exe.part9",
-      "windows/8.3.13/CreativeStudio-Setup.exe.part10"
+      "windows/8.3.14/CreativeStudio-Setup.exe.part0",
+      "windows/8.3.14/CreativeStudio-Setup.exe.part1",
+      "windows/8.3.14/CreativeStudio-Setup.exe.part2",
+      "windows/8.3.14/CreativeStudio-Setup.exe.part3",
+      "windows/8.3.14/CreativeStudio-Setup.exe.part4",
+      "windows/8.3.14/CreativeStudio-Setup.exe.part5",
+      "windows/8.3.14/CreativeStudio-Setup.exe.part6",
+      "windows/8.3.14/CreativeStudio-Setup.exe.part7",
+      "windows/8.3.14/CreativeStudio-Setup.exe.part8",
+      "windows/8.3.14/CreativeStudio-Setup.exe.part9",
+      "windows/8.3.14/CreativeStudio-Setup.exe.part10"
     ],
-    "size": 269966832,
-    "sha256": "0b90ee073e67c7adb763bf8b679a0def568ac26f112f502367ce75a666c9be2a",
+    "size": 270130973,
+    "sha256": "d25ff78023f034991874819882f63c6338cfc9136adcc5a744fbe46839e314fe",
     "web": {
-      "version": "8.3.13",
-      "minShell": "8.3.13",
-      "url": "web/windows/8.3.13/index.html",
-      "sha256": "416f7077c1fcd0d8c57e05ab80d5fa8d02fe0bdb45b54dce6b4dc47ed71c9986",
-      "size": 2415733
+      "version": "8.3.14",
+      "minShell": "8.3.14",
+      "url": "web/windows/8.3.14/index.html",
+      "sha256": "69ea5b5793cd93b0419685190e9977ff554b63c07fe85acfead07b2b0d2b7303",
+      "size": 2416173
     }
   }
 }

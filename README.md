@@ -2,9 +2,9 @@
 
 Este repositório só guarda as atualizações das apps (sem código). As apps leem `update.json`.
 
-Versão atual: **8.3.13** (2026-12-04)
+Versão atual: **8.3.14** (2026-12-04)
 
-- Reagir: a reação gravada com a câmara ganha automaticamente uma cópia leve para a pré-visualização (540p no telemóvel); a linha do tempo reproduz s…
-- Reagir: gravação mais leve sem perder nitidez (H.264 ~5 Mbps a 720p, máximo 8 Mbps).
-- Pré-visualização leve: passa a funcionar também com vídeos de som Opus (antes só AAC).
-- Janelas com cantos redondos e círculos (Reagir, máscaras) desenham-se mais depressa em cada imagem.
+- Pré-visualização muito mais fluida em projetos verticais (Reels/TikTok): o tamanho do ecrã de pré-visualização passa a ser limitado pelo lado maior…
+- Reagir: com dois vídeos, o telemóvel passa a mostrar praticamente todas as imagens (≈30 por segundo no vídeo e todas as da câmara), sem saltos nem …
+- A cópia leve de pré-visualização é feita nos intervalos: enquanto o vídeo toca, espera, para não roubar força à reprodução.
+- A redução automática de qualidade durante a reprodução passa a ter em conta projetos verticais.
