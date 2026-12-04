@@ -1,56 +1,53 @@
 {
   "app": "Creative Studio",
-  "version": "8.3.11",
+  "version": "8.3.12",
   "date": "2026-12-04",
   "notes": [
-    "Pré-visualização com dois vídeos ao mesmo tempo (Reagir, sobreposições) sem colar: quando um vídeo se atrasa ou adianta um pouco, recupera aceleran…",
-    "Reagir: vídeos pesados (1080p ou mais) usam automaticamente a cópia leve na pré-visualização; a exportação lê sempre os originais.",
-    "As miniaturas da linha do tempo já não são geradas enquanto o vídeo toca, para não disputarem o descodificador.",
-    "Som: o limitador final passa a controlar também os picos entre amostras (true peak), por isso o ficheiro exportado não satura depois da codificação…",
-    "Reagir: corrigida a gravação alternativa (aparelhos sem WebCodecs)."
+    "Reagir: corrigido o erro \"Cannot read properties of null (reading 'colorSpace')\" ao guardar a gravação em telemóveis cujo codificador junta informa…",
+    "Reagir: se o gravador falhar a meio, a gravação para logo e aparece o aviso (em vez de só no fim)."
   ],
   "apk": {
-    "versionCode": 80311,
-    "versionName": "8.3.11",
+    "versionCode": 80312,
+    "versionName": "8.3.12",
     "parts": [
-      "android/8.3.11/CreativeStudio.apk.part0",
-      "android/8.3.11/CreativeStudio.apk.part1",
-      "android/8.3.11/CreativeStudio.apk.part2",
-      "android/8.3.11/CreativeStudio.apk.part3"
+      "android/8.3.12/CreativeStudio.apk.part0",
+      "android/8.3.12/CreativeStudio.apk.part1",
+      "android/8.3.12/CreativeStudio.apk.part2",
+      "android/8.3.12/CreativeStudio.apk.part3"
     ],
     "size": 97340678,
-    "sha256": "8f72525858e91af2496c4926177253da790622922b31c80d267ca5be964906b5"
+    "sha256": "4138e22ee9b025c9e295feb2de263bdec22134348d3130956aba9f67c9646e9f"
   },
   "web": {
-    "version": "8.3.11",
-    "minShell": 80311,
-    "url": "web/android/8.3.11/index.html",
-    "sha256": "0763348dd3986bb80edb9b6ac574fd97c23aec42556ad6360b4de7dc9ee9a771",
-    "size": 2414768
+    "version": "8.3.12",
+    "minShell": 80312,
+    "url": "web/android/8.3.12/index.html",
+    "sha256": "f1bbf42efeb0af7af32d58421fb02adb6f8dfcff65fa6cc9540075b559b217f5",
+    "size": 2415442
   },
   "windows": {
-    "version": "8.3.11",
+    "version": "8.3.12",
     "parts": [
-      "windows/8.3.11/CreativeStudio-Setup.exe.part0",
-      "windows/8.3.11/CreativeStudio-Setup.exe.part1",
-      "windows/8.3.11/CreativeStudio-Setup.exe.part2",
-      "windows/8.3.11/CreativeStudio-Setup.exe.part3",
-      "windows/8.3.11/CreativeStudio-Setup.exe.part4",
-      "windows/8.3.11/CreativeStudio-Setup.exe.part5",
-      "windows/8.3.11/CreativeStudio-Setup.exe.part6",
-      "windows/8.3.11/CreativeStudio-Setup.exe.part7",
-      "windows/8.3.11/CreativeStudio-Setup.exe.part8",
-      "windows/8.3.11/CreativeStudio-Setup.exe.part9",
-      "windows/8.3.11/CreativeStudio-Setup.exe.part10"
+      "windows/8.3.12/CreativeStudio-Setup.exe.part0",
+      "windows/8.3.12/CreativeStudio-Setup.exe.part1",
+      "windows/8.3.12/CreativeStudio-Setup.exe.part2",
+      "windows/8.3.12/CreativeStudio-Setup.exe.part3",
+      "windows/8.3.12/CreativeStudio-Setup.exe.part4",
+      "windows/8.3.12/CreativeStudio-Setup.exe.part5",
+      "windows/8.3.12/CreativeStudio-Setup.exe.part6",
+      "windows/8.3.12/CreativeStudio-Setup.exe.part7",
+      "windows/8.3.12/CreativeStudio-Setup.exe.part8",
+      "windows/8.3.12/CreativeStudio-Setup.exe.part9",
+      "windows/8.3.12/CreativeStudio-Setup.exe.part10"
     ],
-    "size": 269997289,
-    "sha256": "02913b53a500f360bc442f5a9d7534c8f3a70ecad14e1f10ddd376f460c4298b",
+    "size": 269903482,
+    "sha256": "6e953872600c9a1a101e9fc2b62eaf21a0e353813d51ab6b8a9869d0931f158a",
     "web": {
-      "version": "8.3.11",
-      "minShell": "8.3.11",
-      "url": "web/windows/8.3.11/index.html",
-      "sha256": "967fdbb4d194a5bb0e4a045ded183015197732bd0aa71a3effe455310109d5ee",
-      "size": 2414510
+      "version": "8.3.12",
+      "minShell": "8.3.12",
+      "url": "web/windows/8.3.12/index.html",
+      "sha256": "06c017ae6429ec6f751c4a14f1bd061c5cc35edfffac4f8ea8cad720b11fb55f",
+      "size": 2415184
     }
   }
 }

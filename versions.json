@@ -1,5 +1,13 @@
 [
   {
+    "version": "8.3.12",
+    "date": "2026-12-04",
+    "notes": [
+      "Reagir: corrigido o erro \"Cannot read properties of null (reading 'colorSpace')\" ao guardar a gravação em telemóveis cujo codificador junta informação de cor às imagens.",
+      "Reagir: se o gravador falhar a meio, a gravação para logo e aparece o aviso (em vez de só no fim)."
+    ]
+  },
+  {
     "version": "8.3.11",
     "date": "2026-12-04",
     "notes": [
@@ -135,17 +143,6 @@
       "Ordem de profundidade: Trazer para a frente / Enviar para trás (e \"de tudo\") em qualquer clip visual — Ctrl+] / Ctrl+[, botão direito, \"Ordem\" no Android.",
       "Formas (Gráficos): retângulo, quadrado, arredondado, círculo, elipse, triângulo, losango, hexágono, estrela, coração, linha, seta, seta dupla, balão de fala, anel, mai…",
       "Molduras: simples, arredondada, dupla, cantos, película, polaroid, gravação REC (com relógio a contar) e vinheta."
-    ]
-  },
-  {
-    "version": "8.0.0",
-    "date": null,
-    "notes": [
-      "Zoom na pré-visualização: dois dedos no Android (e em ecrãs táteis), Ctrl + roda do rato ou gesto de dois dedos no touchpad no computador — até 800%, imagem mais nítid…",
-      "Dois dedos num clip selecionado (vídeo, foto, texto, sticker) mudam o tamanho e rodam o clip, como no CapCut (com íman a 0°, 90°, 180° e 270°); sem nada selecionado, f…",
-      "Windows: atualizações automáticas — a app procura novas versões ao abrir e a cada 6 horas, descarrega-as em segundo plano e mostra \"Reiniciar e atualizar\" (endereço na…",
-      "Windows: ficheiros .cstudio abrem com duplo clique e vídeos, músicas e fotos têm \"Editar no Creative Studio\" no botão direito do Explorador; com a app aberta, o fichei…",
-      "Windows: cada projeto é copiado para Documentos › Creative Studio › Projetos (abre com duplo clique); projetos eliminados vão para a pasta \"Eliminados\"."
     ]
   }
 ]
