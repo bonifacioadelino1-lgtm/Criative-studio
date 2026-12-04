@@ -1,5 +1,16 @@
 [
   {
+    "version": "8.3.7",
+    "date": "2026-12-04",
+    "notes": [
+      "Novo: Reagir.",
+      "Reagir: 19 modelos em 4 grupos — Ecrã dividido (cima/baixo, 60/40, lado a lado, cartões), Janela pequena (nos quatro cantos ou grande em baixo), Círculo e Eu em destaq…",
+      "Reagir: toca em cada parte do ecrã para escolher o vídeo; o vídeo enche a sua zona sozinho (sem barras), com cantos redondos ou em círculo.",
+      "Reagir: gravar a reação em tempo real com a câmara enquanto o vídeo toca, com contagem 3-2-1, escolha do ponto de início, espelho e troca de câmara; a gravação fica si…",
+      "Reagir: o resultado são dois clips normais na linha do tempo — corta, ajusta e troca de modelo quando quiseres (Reagir outra vez)."
+    ]
+  },
+  {
     "version": "8.3.6",
     "date": "2026-12-03",
     "notes": [
@@ -133,13 +144,6 @@
       "Android: o botão \"1080p · 30\" abre as definições de exportação — resolução (480p a 4K), frames por segundo (24 a 60), qualidade (taxa de bits), formato MP4 ou WebM e t…",
       "Keyframes na barra do vídeo (Android e Windows): ◆ adiciona/remove um keyframe no cursor (posição, tamanho, rotação, opacidade) e o botão da curva escolhe Linear, Suav…",
       "Android: linha do tempo como a do CapCut — \"Silenciar som\" e \"Capa\" fixos à esquerda, ícones das pistas junto aos clips."
-    ]
-  },
-  {
-    "version": "7.7.1",
-    "date": null,
-    "notes": [
-      "Android: a coluna da esquerda da linha do tempo (Capa e os ícones de vídeo, texto, áudio e camadas) fica fixa no mesmo sítio; só os clips (vídeos, textos, áudio) desli…"
     ]
   }
 ]
