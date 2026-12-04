@@ -1,5 +1,16 @@
 [
   {
+    "version": "8.3.15",
+    "date": "2026-12-04",
+    "notes": [
+      "Pré-visualização cerca de 2× mais rápida em todos os projetos: cada vídeo deixava de ser desenhado com um filtro de cor \"neutro\" (100 % · 100 % · 100 %) que custava um…",
+      "Durante a reprodução a pré-visualização usa uma suavização de imagem mais leve (a cópia leve já tem o tamanho do ecrã); em pausa e na exportação volta à qualidade máxima.",
+      "Corrigido: a redução de ruído do SOM (\"Voz clara\", \"Podcast\", polimento da reação) ativava também um filtro pesado de redução de ruído da IMAGEM.",
+      "Reagir: a câmara traseira funciona — a câmara anterior é libertada por completo antes de abrir a outra, com várias tentativas e mensagem clara se o aparelho recusar.",
+      "Abertura: o logotipo e o som começam juntos — a animação espera que a app acabe de carregar e é alinhada com o atraso de saída do som do aparelho."
+    ]
+  },
+  {
     "version": "8.3.14",
     "date": "2026-12-04",
     "notes": [
@@ -130,17 +141,6 @@
       "Android mais leve: a voz realista já não vem dentro do APK; descarrega-se uma vez (≈120 MB) para os ficheiros da própria app na primeira utilização e depois funciona s…",
       "Voz realista na versão web: corrigido o erro \"Failed to fetch\" — os ficheiros da voz passam a estar na própria página.",
       "Definições: removidos Armazenamento e Diagnóstico; no Android as definições são mais simples (Idioma, Aparência, Edição, Voz realista, Versão, Ajuda)."
-    ]
-  },
-  {
-    "version": "8.3.0",
-    "date": null,
-    "notes": [
-      "Chroma key profissional como o Ultra Key do Adobe Premiere: cor-chave (conta-gotas, automático, verde/azul), Saída (Composição · Canal alfa · Canal de cor), Definição …",
-      "Capa (miniatura) profissional: toca em \"Capa\" na linha do tempo (Android) ou no botão Capa / Ficheiro › Editar capa (computador).",
-      "Efeitos sonoros reais e cinematográficos: nova biblioteca com 53 sons em estéreo 48 kHz, feitos pela app em camadas com reverberação real (sala, hall, catedral, ar liv…",
-      "Biblioteca de música sem direitos de autor: 15 músicas originais compostas pela app (Cinematográfica, Comercial, Humor, Emocional) — épica, suspense, aventura, ambient…",
-      "Texto para voz realista sem API: vozes neurais Kokoro a correr no próprio aparelho — Adam, Michael, Onyx, Eric, Fenrir, Heart, Bella, Nicole, Sarah, George, Lewis, Emm…"
     ]
   }
 ]

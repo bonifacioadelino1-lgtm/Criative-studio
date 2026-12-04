@@ -1,55 +1,56 @@
 {
   "app": "Creative Studio",
-  "version": "8.3.14",
+  "version": "8.3.15",
   "date": "2026-12-04",
   "notes": [
-    "Pré-visualização muito mais fluida em projetos verticais (Reels/TikTok): o tamanho do ecrã de pré-visualização passa a ser limitado pelo lado maior…",
-    "Reagir: com dois vídeos, o telemóvel passa a mostrar praticamente todas as imagens (≈30 por segundo no vídeo e todas as da câmara), sem saltos nem …",
-    "A cópia leve de pré-visualização é feita nos intervalos: enquanto o vídeo toca, espera, para não roubar força à reprodução.",
-    "A redução automática de qualidade durante a reprodução passa a ter em conta projetos verticais."
+    "Pré-visualização cerca de 2× mais rápida em todos os projetos: cada vídeo deixava de ser desenhado com um filtro de cor \"neutro\" (100 % · 100 % · 1…",
+    "Durante a reprodução a pré-visualização usa uma suavização de imagem mais leve (a cópia leve já tem o tamanho do ecrã); em pausa e na exportação vo…",
+    "Corrigido: a redução de ruído do SOM (\"Voz clara\", \"Podcast\", polimento da reação) ativava também um filtro pesado de redução de ruído da IMAGEM.",
+    "Reagir: a câmara traseira funciona — a câmara anterior é libertada por completo antes de abrir a outra, com várias tentativas e mensagem clara se o…",
+    "Abertura: o logotipo e o som começam juntos — a animação espera que a app acabe de carregar e é alinhada com o atraso de saída do som do aparelho."
   ],
   "apk": {
-    "versionCode": 80314,
-    "versionName": "8.3.14",
+    "versionCode": 80315,
+    "versionName": "8.3.15",
     "parts": [
-      "android/8.3.14/CreativeStudio.apk.part0",
-      "android/8.3.14/CreativeStudio.apk.part1",
-      "android/8.3.14/CreativeStudio.apk.part2",
-      "android/8.3.14/CreativeStudio.apk.part3"
+      "android/8.3.15/CreativeStudio.apk.part0",
+      "android/8.3.15/CreativeStudio.apk.part1",
+      "android/8.3.15/CreativeStudio.apk.part2",
+      "android/8.3.15/CreativeStudio.apk.part3"
     ],
     "size": 97340678,
-    "sha256": "763256112588b451788e8b90f204facefb936d8f6f90e2f0a3d64fa7138216c9"
+    "sha256": "dea956d251c9d402fec7249bd71a5601bea7f951fd3d5193c05941439ed3931d"
   },
   "web": {
-    "version": "8.3.14",
-    "minShell": 80314,
-    "url": "web/android/8.3.14/index.html",
-    "sha256": "186a91968069afed8a2042805a00a4683eba322dd3d8ef9a3fae5cdacbeca2e3",
-    "size": 2416431
+    "version": "8.3.15",
+    "minShell": 80315,
+    "url": "web/android/8.3.15/index.html",
+    "sha256": "b6d9cbd5d9f01d525c13d6d46546f07171fffff1667d873cc7006f794e20a84f",
+    "size": 2419129
   },
   "windows": {
-    "version": "8.3.14",
+    "version": "8.3.15",
     "parts": [
-      "windows/8.3.14/CreativeStudio-Setup.exe.part0",
-      "windows/8.3.14/CreativeStudio-Setup.exe.part1",
-      "windows/8.3.14/CreativeStudio-Setup.exe.part2",
-      "windows/8.3.14/CreativeStudio-Setup.exe.part3",
-      "windows/8.3.14/CreativeStudio-Setup.exe.part4",
-      "windows/8.3.14/CreativeStudio-Setup.exe.part5",
-      "windows/8.3.14/CreativeStudio-Setup.exe.part6",
-      "windows/8.3.14/CreativeStudio-Setup.exe.part7",
-      "windows/8.3.14/CreativeStudio-Setup.exe.part8",
-      "windows/8.3.14/CreativeStudio-Setup.exe.part9",
-      "windows/8.3.14/CreativeStudio-Setup.exe.part10"
+      "windows/8.3.15/CreativeStudio-Setup.exe.part0",
+      "windows/8.3.15/CreativeStudio-Setup.exe.part1",
+      "windows/8.3.15/CreativeStudio-Setup.exe.part2",
+      "windows/8.3.15/CreativeStudio-Setup.exe.part3",
+      "windows/8.3.15/CreativeStudio-Setup.exe.part4",
+      "windows/8.3.15/CreativeStudio-Setup.exe.part5",
+      "windows/8.3.15/CreativeStudio-Setup.exe.part6",
+      "windows/8.3.15/CreativeStudio-Setup.exe.part7",
+      "windows/8.3.15/CreativeStudio-Setup.exe.part8",
+      "windows/8.3.15/CreativeStudio-Setup.exe.part9",
+      "windows/8.3.15/CreativeStudio-Setup.exe.part10"
     ],
-    "size": 270130973,
-    "sha256": "d25ff78023f034991874819882f63c6338cfc9136adcc5a744fbe46839e314fe",
+    "size": 269910227,
+    "sha256": "287cc0512ea784dfecc19fb21693cd13489635d1720b61d6372196bf87a3ac98",
     "web": {
-      "version": "8.3.14",
-      "minShell": "8.3.14",
-      "url": "web/windows/8.3.14/index.html",
-      "sha256": "69ea5b5793cd93b0419685190e9977ff554b63c07fe85acfead07b2b0d2b7303",
-      "size": 2416173
+      "version": "8.3.15",
+      "minShell": "8.3.15",
+      "url": "web/windows/8.3.15/index.html",
+      "sha256": "02005656a3c0d0c689c51994e66e9fe7447481b4eb579758fe8a5ff9a04ac315",
+      "size": 2418871
     }
   }
 }
