@@ -1,54 +1,55 @@
 {
   "app": "Creative Studio",
-  "version": "8.3.8",
+  "version": "8.3.9",
   "date": "2026-12-04",
   "notes": [
-    "Novo logotipo: fundo branco com uma fita de vídeo a ser cortada por uma tesoura, no ícone do Android e do Windows, na aplicação e no site.",
-    "Nova animação de abertura com o novo logotipo: a fita entra, a tesoura desce e corta, e o nome aparece letra a letra.",
-    "Som de abertura: um sopro quando o logotipo chega, o \"tchic-tchic\" da tesoura no corte e um sino suave no nome; pode ser desligado em Definições › …"
+    "Reagir: durante a gravação podes tocar no vídeo para o pausar e voltar a tocar para continuar; a tua gravação nunca para.",
+    "Reagir: as partes em pausa aparecem na linha do tempo como foto (o fotograma onde pausaste) com a duração exata da pausa, e o vídeo continua logo a…",
+    "Reagir: botão \"Pausar vídeo / Continuar vídeo\" ao lado do botão de gravar e aviso \"Vídeo em pausa\" no ecrã.",
+    "Reagir: ao trocar de modelo, as partes do vídeo e as fotos das pausas mudam todas juntas; gravar outra vez começa limpo."
   ],
   "apk": {
-    "versionCode": 80308,
-    "versionName": "8.3.8",
+    "versionCode": 80309,
+    "versionName": "8.3.9",
     "parts": [
-      "android/8.3.8/CreativeStudio.apk.part0",
-      "android/8.3.8/CreativeStudio.apk.part1",
-      "android/8.3.8/CreativeStudio.apk.part2",
-      "android/8.3.8/CreativeStudio.apk.part3"
+      "android/8.3.9/CreativeStudio.apk.part0",
+      "android/8.3.9/CreativeStudio.apk.part1",
+      "android/8.3.9/CreativeStudio.apk.part2",
+      "android/8.3.9/CreativeStudio.apk.part3"
     ],
-    "size": 97332486,
-    "sha256": "099fe5db17b215143adc538eae203fa47b8b39fb7c241ce808819de829ef05d1"
+    "size": 97336582,
+    "sha256": "fbb924cc0acc54c5748db578d0c84324d7447716105d50bfbc90c0943d14acdc"
   },
   "web": {
-    "version": "8.3.8",
-    "minShell": 80308,
-    "url": "web/android/8.3.8/index.html",
-    "sha256": "6ff63a73fd8c22b2b075a8dd3459eefb1bbc45f4412f843b3fc6631e42d5d3ea",
-    "size": 2401781
+    "version": "8.3.9",
+    "minShell": 80309,
+    "url": "web/android/8.3.9/index.html",
+    "sha256": "403dd790351f83260d975f590bbb86d770efe3c89be891c459c825c89eccf0a1",
+    "size": 2405819
   },
   "windows": {
-    "version": "8.3.8",
+    "version": "8.3.9",
     "parts": [
-      "windows/8.3.8/CreativeStudio-Setup.exe.part0",
-      "windows/8.3.8/CreativeStudio-Setup.exe.part1",
-      "windows/8.3.8/CreativeStudio-Setup.exe.part2",
-      "windows/8.3.8/CreativeStudio-Setup.exe.part3",
-      "windows/8.3.8/CreativeStudio-Setup.exe.part4",
-      "windows/8.3.8/CreativeStudio-Setup.exe.part5",
-      "windows/8.3.8/CreativeStudio-Setup.exe.part6",
-      "windows/8.3.8/CreativeStudio-Setup.exe.part7",
-      "windows/8.3.8/CreativeStudio-Setup.exe.part8",
-      "windows/8.3.8/CreativeStudio-Setup.exe.part9",
-      "windows/8.3.8/CreativeStudio-Setup.exe.part10"
+      "windows/8.3.9/CreativeStudio-Setup.exe.part0",
+      "windows/8.3.9/CreativeStudio-Setup.exe.part1",
+      "windows/8.3.9/CreativeStudio-Setup.exe.part2",
+      "windows/8.3.9/CreativeStudio-Setup.exe.part3",
+      "windows/8.3.9/CreativeStudio-Setup.exe.part4",
+      "windows/8.3.9/CreativeStudio-Setup.exe.part5",
+      "windows/8.3.9/CreativeStudio-Setup.exe.part6",
+      "windows/8.3.9/CreativeStudio-Setup.exe.part7",
+      "windows/8.3.9/CreativeStudio-Setup.exe.part8",
+      "windows/8.3.9/CreativeStudio-Setup.exe.part9",
+      "windows/8.3.9/CreativeStudio-Setup.exe.part10"
     ],
-    "size": 269922202,
-    "sha256": "d08b994a95c2ead242f8d0eca407bc3a0f3948d456d43074ec2641a17e12fd71",
+    "size": 270076241,
+    "sha256": "2b5112da5eee648700e43b8efbc4f3e3529db9ab0dcf0495cd0db2f7cd1076b7",
     "web": {
-      "version": "8.3.8",
-      "minShell": "8.3.8",
-      "url": "web/windows/8.3.8/index.html",
-      "sha256": "537b46d7c97ca30d8806f2049bf8ff2214a46bb0fb5b30620277f8404c2c5c06",
-      "size": 2401523
+      "version": "8.3.9",
+      "minShell": "8.3.9",
+      "url": "web/windows/8.3.9/index.html",
+      "sha256": "b337ce0834908711ab5be4c7351d49802d03d766ba69f8f5a347082e2402bdd5",
+      "size": 2405561
     }
   }
 }

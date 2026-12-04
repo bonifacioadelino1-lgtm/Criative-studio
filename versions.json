@@ -1,5 +1,15 @@
 [
   {
+    "version": "8.3.9",
+    "date": "2026-12-04",
+    "notes": [
+      "Reagir: durante a gravação podes tocar no vídeo para o pausar e voltar a tocar para continuar; a tua gravação nunca para.",
+      "Reagir: as partes em pausa aparecem na linha do tempo como foto (o fotograma onde pausaste) com a duração exata da pausa, e o vídeo continua logo a seguir — tudo sincr…",
+      "Reagir: botão \"Pausar vídeo / Continuar vídeo\" ao lado do botão de gravar e aviso \"Vídeo em pausa\" no ecrã.",
+      "Reagir: ao trocar de modelo, as partes do vídeo e as fotos das pausas mudam todas juntas; gravar outra vez começa limpo."
+    ]
+  },
+  {
     "version": "8.3.8",
     "date": "2026-12-04",
     "notes": [
@@ -133,15 +143,6 @@
     "notes": [
       "Exportação: \"Cancelar\" (e a seta ‹) param na hora — o ecrã fecha logo e o trabalho para no frame seguinte, também durante a mistura do áudio.",
       "Ecrã de exportação ajustado ao telemóvel: título em duas linhas, vídeo do tamanho certo para qualquer formato (vertical ou horizontal), detalhes num cartão com valores…"
-    ]
-  },
-  {
-    "version": "7.8.1",
-    "date": null,
-    "notes": [
-      "Android · texto: novo botão \"Fonte\" nas ferramentas do texto — folha com mais de 300 fontes em mosaicos \"Aa\" (cada nome escrito na sua fonte), categorias, pesquisa e i…",
-      "Android · Projetos: sem o cartão \"Novo projeto\"; cartões novos com a imagem inteira sobre fundo desfocado, duração, nome, formato e data; as opções (abrir, mudar o nom…",
-      "Android · barra de baixo (Editar, Modelos, Projetos, Definições): toque animado, indicador que desliza para o separador e página que entra suavemente, sem piscar."
     ]
   }
 ]
