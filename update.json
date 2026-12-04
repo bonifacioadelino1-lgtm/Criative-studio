@@ -1,53 +1,55 @@
 {
   "app": "Creative Studio",
-  "version": "8.3.12",
+  "version": "8.3.13",
   "date": "2026-12-04",
   "notes": [
-    "Reagir: corrigido o erro \"Cannot read properties of null (reading 'colorSpace')\" ao guardar a gravação em telemóveis cujo codificador junta informa…",
-    "Reagir: se o gravador falhar a meio, a gravação para logo e aparece o aviso (em vez de só no fim)."
+    "Reagir: a reação gravada com a câmara ganha automaticamente uma cópia leve para a pré-visualização (540p no telemóvel); a linha do tempo reproduz s…",
+    "Reagir: gravação mais leve sem perder nitidez (H.264 ~5 Mbps a 720p, máximo 8 Mbps).",
+    "Pré-visualização leve: passa a funcionar também com vídeos de som Opus (antes só AAC).",
+    "Janelas com cantos redondos e círculos (Reagir, máscaras) desenham-se mais depressa em cada imagem."
   ],
   "apk": {
-    "versionCode": 80312,
-    "versionName": "8.3.12",
+    "versionCode": 80313,
+    "versionName": "8.3.13",
     "parts": [
-      "android/8.3.12/CreativeStudio.apk.part0",
-      "android/8.3.12/CreativeStudio.apk.part1",
-      "android/8.3.12/CreativeStudio.apk.part2",
-      "android/8.3.12/CreativeStudio.apk.part3"
+      "android/8.3.13/CreativeStudio.apk.part0",
+      "android/8.3.13/CreativeStudio.apk.part1",
+      "android/8.3.13/CreativeStudio.apk.part2",
+      "android/8.3.13/CreativeStudio.apk.part3"
     ],
     "size": 97340678,
-    "sha256": "4138e22ee9b025c9e295feb2de263bdec22134348d3130956aba9f67c9646e9f"
+    "sha256": "abba706b51c80fa92223adcdec2ad4557ae04f95a5e6a586005c6b6097b4bcda"
   },
   "web": {
-    "version": "8.3.12",
-    "minShell": 80312,
-    "url": "web/android/8.3.12/index.html",
-    "sha256": "f1bbf42efeb0af7af32d58421fb02adb6f8dfcff65fa6cc9540075b559b217f5",
-    "size": 2415442
+    "version": "8.3.13",
+    "minShell": 80313,
+    "url": "web/android/8.3.13/index.html",
+    "sha256": "559b7ec8da854d6184a346a8739cc5d5ad6be9dc07cc83eccf290813b9be9326",
+    "size": 2415991
   },
   "windows": {
-    "version": "8.3.12",
+    "version": "8.3.13",
     "parts": [
-      "windows/8.3.12/CreativeStudio-Setup.exe.part0",
-      "windows/8.3.12/CreativeStudio-Setup.exe.part1",
-      "windows/8.3.12/CreativeStudio-Setup.exe.part2",
-      "windows/8.3.12/CreativeStudio-Setup.exe.part3",
-      "windows/8.3.12/CreativeStudio-Setup.exe.part4",
-      "windows/8.3.12/CreativeStudio-Setup.exe.part5",
-      "windows/8.3.12/CreativeStudio-Setup.exe.part6",
-      "windows/8.3.12/CreativeStudio-Setup.exe.part7",
-      "windows/8.3.12/CreativeStudio-Setup.exe.part8",
-      "windows/8.3.12/CreativeStudio-Setup.exe.part9",
-      "windows/8.3.12/CreativeStudio-Setup.exe.part10"
+      "windows/8.3.13/CreativeStudio-Setup.exe.part0",
+      "windows/8.3.13/CreativeStudio-Setup.exe.part1",
+      "windows/8.3.13/CreativeStudio-Setup.exe.part2",
+      "windows/8.3.13/CreativeStudio-Setup.exe.part3",
+      "windows/8.3.13/CreativeStudio-Setup.exe.part4",
+      "windows/8.3.13/CreativeStudio-Setup.exe.part5",
+      "windows/8.3.13/CreativeStudio-Setup.exe.part6",
+      "windows/8.3.13/CreativeStudio-Setup.exe.part7",
+      "windows/8.3.13/CreativeStudio-Setup.exe.part8",
+      "windows/8.3.13/CreativeStudio-Setup.exe.part9",
+      "windows/8.3.13/CreativeStudio-Setup.exe.part10"
     ],
-    "size": 269903482,
-    "sha256": "6e953872600c9a1a101e9fc2b62eaf21a0e353813d51ab6b8a9869d0931f158a",
+    "size": 269966832,
+    "sha256": "0b90ee073e67c7adb763bf8b679a0def568ac26f112f502367ce75a666c9be2a",
     "web": {
-      "version": "8.3.12",
-      "minShell": "8.3.12",
-      "url": "web/windows/8.3.12/index.html",
-      "sha256": "06c017ae6429ec6f751c4a14f1bd061c5cc35edfffac4f8ea8cad720b11fb55f",
-      "size": 2415184
+      "version": "8.3.13",
+      "minShell": "8.3.13",
+      "url": "web/windows/8.3.13/index.html",
+      "sha256": "416f7077c1fcd0d8c57e05ab80d5fa8d02fe0bdb45b54dce6b4dc47ed71c9986",
+      "size": 2415733
     }
   }
 }
