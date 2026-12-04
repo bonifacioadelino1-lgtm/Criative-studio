@@ -1,55 +1,56 @@
 {
   "app": "Creative Studio",
-  "version": "8.3.9",
+  "version": "8.3.11",
   "date": "2026-12-04",
   "notes": [
-    "Reagir: durante a gravação podes tocar no vídeo para o pausar e voltar a tocar para continuar; a tua gravação nunca para.",
-    "Reagir: as partes em pausa aparecem na linha do tempo como foto (o fotograma onde pausaste) com a duração exata da pausa, e o vídeo continua logo a…",
-    "Reagir: botão \"Pausar vídeo / Continuar vídeo\" ao lado do botão de gravar e aviso \"Vídeo em pausa\" no ecrã.",
-    "Reagir: ao trocar de modelo, as partes do vídeo e as fotos das pausas mudam todas juntas; gravar outra vez começa limpo."
+    "Pré-visualização com dois vídeos ao mesmo tempo (Reagir, sobreposições) sem colar: quando um vídeo se atrasa ou adianta um pouco, recupera aceleran…",
+    "Reagir: vídeos pesados (1080p ou mais) usam automaticamente a cópia leve na pré-visualização; a exportação lê sempre os originais.",
+    "As miniaturas da linha do tempo já não são geradas enquanto o vídeo toca, para não disputarem o descodificador.",
+    "Som: o limitador final passa a controlar também os picos entre amostras (true peak), por isso o ficheiro exportado não satura depois da codificação…",
+    "Reagir: corrigida a gravação alternativa (aparelhos sem WebCodecs)."
   ],
   "apk": {
-    "versionCode": 80309,
-    "versionName": "8.3.9",
+    "versionCode": 80311,
+    "versionName": "8.3.11",
     "parts": [
-      "android/8.3.9/CreativeStudio.apk.part0",
-      "android/8.3.9/CreativeStudio.apk.part1",
-      "android/8.3.9/CreativeStudio.apk.part2",
-      "android/8.3.9/CreativeStudio.apk.part3"
+      "android/8.3.11/CreativeStudio.apk.part0",
+      "android/8.3.11/CreativeStudio.apk.part1",
+      "android/8.3.11/CreativeStudio.apk.part2",
+      "android/8.3.11/CreativeStudio.apk.part3"
     ],
-    "size": 97336582,
-    "sha256": "fbb924cc0acc54c5748db578d0c84324d7447716105d50bfbc90c0943d14acdc"
+    "size": 97340678,
+    "sha256": "8f72525858e91af2496c4926177253da790622922b31c80d267ca5be964906b5"
   },
   "web": {
-    "version": "8.3.9",
-    "minShell": 80309,
-    "url": "web/android/8.3.9/index.html",
-    "sha256": "403dd790351f83260d975f590bbb86d770efe3c89be891c459c825c89eccf0a1",
-    "size": 2405819
+    "version": "8.3.11",
+    "minShell": 80311,
+    "url": "web/android/8.3.11/index.html",
+    "sha256": "0763348dd3986bb80edb9b6ac574fd97c23aec42556ad6360b4de7dc9ee9a771",
+    "size": 2414768
   },
   "windows": {
-    "version": "8.3.9",
+    "version": "8.3.11",
     "parts": [
-      "windows/8.3.9/CreativeStudio-Setup.exe.part0",
-      "windows/8.3.9/CreativeStudio-Setup.exe.part1",
-      "windows/8.3.9/CreativeStudio-Setup.exe.part2",
-      "windows/8.3.9/CreativeStudio-Setup.exe.part3",
-      "windows/8.3.9/CreativeStudio-Setup.exe.part4",
-      "windows/8.3.9/CreativeStudio-Setup.exe.part5",
-      "windows/8.3.9/CreativeStudio-Setup.exe.part6",
-      "windows/8.3.9/CreativeStudio-Setup.exe.part7",
-      "windows/8.3.9/CreativeStudio-Setup.exe.part8",
-      "windows/8.3.9/CreativeStudio-Setup.exe.part9",
-      "windows/8.3.9/CreativeStudio-Setup.exe.part10"
+      "windows/8.3.11/CreativeStudio-Setup.exe.part0",
+      "windows/8.3.11/CreativeStudio-Setup.exe.part1",
+      "windows/8.3.11/CreativeStudio-Setup.exe.part2",
+      "windows/8.3.11/CreativeStudio-Setup.exe.part3",
+      "windows/8.3.11/CreativeStudio-Setup.exe.part4",
+      "windows/8.3.11/CreativeStudio-Setup.exe.part5",
+      "windows/8.3.11/CreativeStudio-Setup.exe.part6",
+      "windows/8.3.11/CreativeStudio-Setup.exe.part7",
+      "windows/8.3.11/CreativeStudio-Setup.exe.part8",
+      "windows/8.3.11/CreativeStudio-Setup.exe.part9",
+      "windows/8.3.11/CreativeStudio-Setup.exe.part10"
     ],
-    "size": 270076241,
-    "sha256": "2b5112da5eee648700e43b8efbc4f3e3529db9ab0dcf0495cd0db2f7cd1076b7",
+    "size": 269997289,
+    "sha256": "02913b53a500f360bc442f5a9d7534c8f3a70ecad14e1f10ddd376f460c4298b",
     "web": {
-      "version": "8.3.9",
-      "minShell": "8.3.9",
-      "url": "web/windows/8.3.9/index.html",
-      "sha256": "b337ce0834908711ab5be4c7351d49802d03d766ba69f8f5a347082e2402bdd5",
-      "size": 2405561
+      "version": "8.3.11",
+      "minShell": "8.3.11",
+      "url": "web/windows/8.3.11/index.html",
+      "sha256": "967fdbb4d194a5bb0e4a045ded183015197732bd0aa71a3effe455310109d5ee",
+      "size": 2414510
     }
   }
 }

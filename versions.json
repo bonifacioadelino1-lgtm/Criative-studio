@@ -1,5 +1,27 @@
 [
   {
+    "version": "8.3.11",
+    "date": "2026-12-04",
+    "notes": [
+      "Pré-visualização com dois vídeos ao mesmo tempo (Reagir, sobreposições) sem colar: quando um vídeo se atrasa ou adianta um pouco, recupera acelerando ou abrandando lig…",
+      "Reagir: vídeos pesados (1080p ou mais) usam automaticamente a cópia leve na pré-visualização; a exportação lê sempre os originais.",
+      "As miniaturas da linha do tempo já não são geradas enquanto o vídeo toca, para não disputarem o descodificador.",
+      "Som: o limitador final passa a controlar também os picos entre amostras (true peak), por isso o ficheiro exportado não satura depois da codificação AAC/Opus.",
+      "Reagir: corrigida a gravação alternativa (aparelhos sem WebCodecs)."
+    ]
+  },
+  {
+    "version": "8.3.10",
+    "date": null,
+    "notes": [
+      "Reagir: a gravação da reação deixou de \"colar\".",
+      "Reagir: a pré-visualização no projeto anda fluida e a exportação lê cada fotograma exato do vídeo e da reação, sem repetições nem paragens.",
+      "Reagir: a rotação da câmara do telemóvel é respeitada na gravação.",
+      "Reagir: a câmara e o microfone são gravados num processo à parte, por isso nada na app (o vídeo a tocar, a pré-visualização) faz perder imagens ou som durante a gravação.",
+      "Reagir: som de alta qualidade — microfone a 48 kHz sem os filtros de chamada (supressão de ruído e ganho automático), AAC até 320 kbps; opção \"Uso auscultadores\" para …"
+    ]
+  },
+  {
     "version": "8.3.9",
     "date": "2026-12-04",
     "notes": [
@@ -124,25 +146,6 @@
       "Windows: atualizações automáticas — a app procura novas versões ao abrir e a cada 6 horas, descarrega-as em segundo plano e mostra \"Reiniciar e atualizar\" (endereço na…",
       "Windows: ficheiros .cstudio abrem com duplo clique e vídeos, músicas e fotos têm \"Editar no Creative Studio\" no botão direito do Explorador; com a app aberta, o fichei…",
       "Windows: cada projeto é copiado para Documentos › Creative Studio › Projetos (abre com duplo clique); projetos eliminados vão para a pasta \"Eliminados\"."
-    ]
-  },
-  {
-    "version": "7.9.0",
-    "date": null,
-    "notes": [
-      "Android: pré-visualização preta — cada pista é desenhada à parte (um efeito com erro já não apaga a imagem), vigia que reconstrói a imagem se ficar preta e secção \"Dia…",
-      "Fontes sem internet: 64 famílias (203 ficheiros) vêm dentro da app; na lista aparecem primeiro e marcadas com ✓.",
-      "\"Ajustar\" e \"Pintura\" já não criam uma camada nova a cada toque — editam a camada que está no cursor.",
-      "Projetos guardados no IndexedDB (sem o limite de 5 MB); migração automática dos projetos antigos.",
-      "Vídeos importados: cópia na app só até 400 MB no telemóvel / 4 GB no computador (ou sempre / nunca, nas definições) — sem ocupar o dobro do espaço."
-    ]
-  },
-  {
-    "version": "7.8.2",
-    "date": null,
-    "notes": [
-      "Exportação: \"Cancelar\" (e a seta ‹) param na hora — o ecrã fecha logo e o trabalho para no frame seguinte, também durante a mistura do áudio.",
-      "Ecrã de exportação ajustado ao telemóvel: título em duas linhas, vídeo do tamanho certo para qualquer formato (vertical ou horizontal), detalhes num cartão com valores…"
     ]
   }
 ]

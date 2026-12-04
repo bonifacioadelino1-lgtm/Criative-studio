@@ -2,9 +2,10 @@
 
 Este repositório só guarda as atualizações das apps (sem código). As apps leem `update.json`.
 
-Versão atual: **8.3.9** (2026-12-04)
+Versão atual: **8.3.11** (2026-12-04)
 
-- Reagir: durante a gravação podes tocar no vídeo para o pausar e voltar a tocar para continuar; a tua gravação nunca para.
-- Reagir: as partes em pausa aparecem na linha do tempo como foto (o fotograma onde pausaste) com a duração exata da pausa, e o vídeo continua logo a…
-- Reagir: botão "Pausar vídeo / Continuar vídeo" ao lado do botão de gravar e aviso "Vídeo em pausa" no ecrã.
-- Reagir: ao trocar de modelo, as partes do vídeo e as fotos das pausas mudam todas juntas; gravar outra vez começa limpo.
+- Pré-visualização com dois vídeos ao mesmo tempo (Reagir, sobreposições) sem colar: quando um vídeo se atrasa ou adianta um pouco, recupera aceleran…
+- Reagir: vídeos pesados (1080p ou mais) usam automaticamente a cópia leve na pré-visualização; a exportação lê sempre os originais.
+- As miniaturas da linha do tempo já não são geradas enquanto o vídeo toca, para não disputarem o descodificador.
+- Som: o limitador final passa a controlar também os picos entre amostras (true peak), por isso o ficheiro exportado não satura depois da codificação…
+- Reagir: corrigida a gravação alternativa (aparelhos sem WebCodecs).
