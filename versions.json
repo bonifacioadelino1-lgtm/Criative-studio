@@ -1,5 +1,16 @@
 [
   {
+    "version": "8.4.0 — 10 de dezembro de 2026",
+    "date": null,
+    "notes": [
+      "Dobragem com IA (nova): transcreve a fala, traduz para 19 línguas (incluindo changana, suaíli e zulu) e gera uma voz natural frase a frase, no tempo de cada frase.",
+      "Chroma key (Ultra Key):",
+      "Efeitos: 48 efeitos novos e originais (movimento, luz, partículas, TV/digital, arte, ecrã dividido), com demonstração animada.",
+      "Transições e Looks: botão \"Nenhum\" para voltar ao original.",
+      "Texto: separadores \"Adicionar texto\" e \"Editar texto\"; Créditos iniciais e finais com 12 modelos de cinema."
+    ]
+  },
+  {
     "version": "8.3.15",
     "date": "2026-12-04",
     "notes": [
@@ -131,16 +142,6 @@
     "date": null,
     "notes": [
       "Android · galeria: corrigidas as miniaturas \"esmagadas\" em riscas ao abrir — cada quadrado tem agora tamanho fixo desde o início."
-    ]
-  },
-  {
-    "version": "8.3.1",
-    "date": null,
-    "notes": [
-      "Android: \"Novo projeto\" abre logo a galeria do telemóvel dentro da app (como no CapCut) — separadores Tudo · Vídeos · Fotos, seleção numerada de vários ficheiros e dur…",
-      "Android mais leve: a voz realista já não vem dentro do APK; descarrega-se uma vez (≈120 MB) para os ficheiros da própria app na primeira utilização e depois funciona s…",
-      "Voz realista na versão web: corrigido o erro \"Failed to fetch\" — os ficheiros da voz passam a estar na própria página.",
-      "Definições: removidos Armazenamento e Diagnóstico; no Android as definições são mais simples (Idioma, Aparência, Edição, Voz realista, Versão, Ajuda)."
     ]
   }
 ]
