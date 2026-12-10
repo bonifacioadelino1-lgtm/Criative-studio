@@ -1,5 +1,13 @@
 [
   {
+    "version": "8.4.1 — 10 de dezembro de 2026",
+    "date": null,
+    "notes": [
+      "A Dobragem com IA passa a existir só na versão Windows (e na versão de computador); foi retirada da app Android.",
+      "Dobragem: lista de línguas com voz em todos os computadores (17 línguas)."
+    ]
+  },
+  {
     "version": "8.4.0 — 10 de dezembro de 2026",
     "date": null,
     "notes": [
@@ -135,13 +143,6 @@
     "notes": [
       "Voz realista: já não congela a app.",
       "Música e Efeitos sonoros (telemóvel): as categorias (Cinematográfica, Comercial, Humor, Emocional · Armas, Fogo, Arrastar, Vento…) estavam esmagadas e invisíveis — ago…"
-    ]
-  },
-  {
-    "version": "8.3.2",
-    "date": null,
-    "notes": [
-      "Android · galeria: corrigidas as miniaturas \"esmagadas\" em riscas ao abrir — cada quadrado tem agora tamanho fixo desde o início."
     ]
   }
 ]

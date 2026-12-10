@@ -1,57 +1,53 @@
 {
   "app": "Creative Studio",
-  "version": "8.4.0",
+  "version": "8.4.1",
   "date": "2026-12-10",
   "notes": [
-    "Dobragem com IA (nova): transcreve a fala, traduz para 19 línguas (incluindo changana, suaíli e zulu) e gera uma voz natural frase a frase, no temp…",
-    "Chroma key (Ultra Key):",
-    "Efeitos: 48 efeitos novos e originais (movimento, luz, partículas, TV/digital, arte, ecrã dividido), com demonstração animada.",
-    "Transições e Looks: botão \"Nenhum\" para voltar ao original.",
-    "Texto: separadores \"Adicionar texto\" e \"Editar texto\"; Créditos iniciais e finais com 12 modelos de cinema.",
-    "Reagir: modelos e zonas com demonstrações animadas (vídeo a tocar e pessoa a reagir)."
+    "A Dobragem com IA passa a existir só na versão Windows (e na versão de computador); foi retirada da app Android.",
+    "Dobragem: lista de línguas com voz em todos os computadores (17 línguas)."
   ],
   "apk": {
-    "versionCode": 80400,
-    "versionName": "8.4.0",
+    "versionCode": 80401,
+    "versionName": "8.4.1",
     "parts": [
-      "android/8.4.0/CreativeStudio.apk.part0",
-      "android/8.4.0/CreativeStudio.apk.part1",
-      "android/8.4.0/CreativeStudio.apk.part2",
-      "android/8.4.0/CreativeStudio.apk.part3"
+      "android/8.4.1/CreativeStudio.apk.part0",
+      "android/8.4.1/CreativeStudio.apk.part1",
+      "android/8.4.1/CreativeStudio.apk.part2",
+      "android/8.4.1/CreativeStudio.apk.part3"
     ],
     "size": 97504518,
-    "sha256": "62eaa3123b7489d5231a2edc97b527cdf020e5659d65154dcff75881a1f70ec0"
+    "sha256": "75c022a16be43b3afd0737a63aa5163b71f024b4950b28575193953a41f9f755"
   },
   "web": {
-    "version": "8.4.0",
-    "minShell": 80400,
-    "url": "web/android/8.4.0/index.html",
-    "sha256": "dc5a604acbcbcc054f937c0dd249252016dc7c29d7c394253189689097fed2a9",
-    "size": 2707027
+    "version": "8.4.1",
+    "minShell": 80401,
+    "url": "web/android/8.4.1/index.html",
+    "sha256": "5f462c25703dbd01cc15c4ef1010f43aba61a3917def985680c5c9110af9192e",
+    "size": 2705925
   },
   "windows": {
-    "version": "8.4.0",
+    "version": "8.4.1",
     "parts": [
-      "windows/8.4.0/CreativeStudio-Setup.exe.part0",
-      "windows/8.4.0/CreativeStudio-Setup.exe.part1",
-      "windows/8.4.0/CreativeStudio-Setup.exe.part2",
-      "windows/8.4.0/CreativeStudio-Setup.exe.part3",
-      "windows/8.4.0/CreativeStudio-Setup.exe.part4",
-      "windows/8.4.0/CreativeStudio-Setup.exe.part5",
-      "windows/8.4.0/CreativeStudio-Setup.exe.part6",
-      "windows/8.4.0/CreativeStudio-Setup.exe.part7",
-      "windows/8.4.0/CreativeStudio-Setup.exe.part8",
-      "windows/8.4.0/CreativeStudio-Setup.exe.part9",
-      "windows/8.4.0/CreativeStudio-Setup.exe.part10"
+      "windows/8.4.1/CreativeStudio-Setup.exe.part0",
+      "windows/8.4.1/CreativeStudio-Setup.exe.part1",
+      "windows/8.4.1/CreativeStudio-Setup.exe.part2",
+      "windows/8.4.1/CreativeStudio-Setup.exe.part3",
+      "windows/8.4.1/CreativeStudio-Setup.exe.part4",
+      "windows/8.4.1/CreativeStudio-Setup.exe.part5",
+      "windows/8.4.1/CreativeStudio-Setup.exe.part6",
+      "windows/8.4.1/CreativeStudio-Setup.exe.part7",
+      "windows/8.4.1/CreativeStudio-Setup.exe.part8",
+      "windows/8.4.1/CreativeStudio-Setup.exe.part9",
+      "windows/8.4.1/CreativeStudio-Setup.exe.part10"
     ],
-    "size": 270084447,
-    "sha256": "429e993213ae13c7100015515ace2ae57290c0ea7b746c54c5935a5447eb9f40",
+    "size": 269957944,
+    "sha256": "4d84c8b92aa0cdbe6e6ccf560b5589c3ce97d378358208347d02831f48f0f4fc",
     "web": {
-      "version": "8.4.0",
-      "minShell": "8.4.0",
-      "url": "web/windows/8.4.0/index.html",
-      "sha256": "667de36d377aa9a211a60aa62e04dca20abecaa8b6aa95a9c3f485055a75dd58",
-      "size": 2706769
+      "version": "8.4.1",
+      "minShell": "8.4.1",
+      "url": "web/windows/8.4.1/index.html",
+      "sha256": "d50e0e2bc95e9361f08dc957c775d4012f1bfc29254794d1d743e67f3c3c8c1a",
+      "size": 2705667
     }
   }
 }
