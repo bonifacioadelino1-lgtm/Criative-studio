@@ -1,5 +1,14 @@
 [
   {
+    "version": "8.4.2 — 10 de dezembro de 2026",
+    "date": null,
+    "notes": [
+      "Dobragem online (Windows): a tradução e as vozes passam a ser feitas online.",
+      "Vozes: vozes neurais Microsoft, muito naturais, masculinas e femininas, em 18 línguas.",
+      "Internet: a dobragem precisa de internet."
+    ]
+  },
+  {
     "version": "8.4.1 — 10 de dezembro de 2026",
     "date": null,
     "notes": [
@@ -135,14 +144,6 @@
       "Masterização de áudio (Áudio › Masterização): processamento de toda a mistura, na pré-visualização e na exportação — equalizador (Graves, Médios, Presença, Brilho), co…",
       "Reverberação por clip com tipo de sala: Sala pequena, Estúdio, Hall, Sala de concerto, Catedral, Placa, Estádio, Casa de banho, Gruta e Mola vintage (Inspector › Áudio…",
       "Definições: a lista volta a deslizar (dedo no Android, roda do rato no computador)."
-    ]
-  },
-  {
-    "version": "8.3.3",
-    "date": null,
-    "notes": [
-      "Voz realista: já não congela a app.",
-      "Música e Efeitos sonoros (telemóvel): as categorias (Cinematográfica, Comercial, Humor, Emocional · Armas, Fogo, Arrastar, Vento…) estavam esmagadas e invisíveis — ago…"
     ]
   }
 ]
