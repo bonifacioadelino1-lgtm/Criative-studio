@@ -1,5 +1,14 @@
 [
   {
+    "version": "8.4.3 — 11 de dezembro de 2026",
+    "date": null,
+    "notes": [
+      "Texto (computador): \"Adicionar texto\" volta a funcionar como antes.",
+      "Estilos de letra: 28 estilos novos (contorno duplo, 3D, 3D cor, dourado, cromado, néon, fogo, gelo, retro, banda desenhada, sombra longa, vazado néon…).",
+      "Dobragem com voz real (Windows, em teste): a frase traduzida passa para a voz da própria pessoa do vídeo (OpenVoice V2, grátis, sem conta, no computador)."
+    ]
+  },
+  {
     "version": "8.4.2 — 10 de dezembro de 2026",
     "date": null,
     "notes": [
@@ -135,15 +144,6 @@
       "Logótipo animado de abertura com 5 segundos.",
       "O tour abre outra vez, uma vez, depois de cada atualização da app (com \"Atualizado para a versão…\"), no Android e no computador.",
       "Tour atualizado (10 passos, textos próprios para telemóvel e computador): novo projeto pela galeria (Android) / importar e arrastar (computador), cortar, títulos e leg…"
-    ]
-  },
-  {
-    "version": "8.3.4",
-    "date": null,
-    "notes": [
-      "Masterização de áudio (Áudio › Masterização): processamento de toda a mistura, na pré-visualização e na exportação — equalizador (Graves, Médios, Presença, Brilho), co…",
-      "Reverberação por clip com tipo de sala: Sala pequena, Estúdio, Hall, Sala de concerto, Catedral, Placa, Estádio, Casa de banho, Gruta e Mola vintage (Inspector › Áudio…",
-      "Definições: a lista volta a deslizar (dedo no Android, roda do rato no computador)."
     ]
   }
 ]

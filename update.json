@@ -1,54 +1,55 @@
 {
   "app": "Creative Studio",
-  "version": "8.4.2",
-  "date": "2026-12-10",
+  "version": "8.4.3",
+  "date": "2026-12-11",
   "notes": [
-    "Dobragem online (Windows): a tradução e as vozes passam a ser feitas online.",
-    "Vozes: vozes neurais Microsoft, muito naturais, masculinas e femininas, em 18 línguas.",
-    "Internet: a dobragem precisa de internet."
+    "Texto (computador): \"Adicionar texto\" volta a funcionar como antes.",
+    "Estilos de letra: 28 estilos novos (contorno duplo, 3D, 3D cor, dourado, cromado, néon, fogo, gelo, retro, banda desenhada, sombra longa, vazado né…",
+    "Dobragem com voz real (Windows, em teste): a frase traduzida passa para a voz da própria pessoa do vídeo (OpenVoice V2, grátis, sem conta, no compu…"
   ],
   "apk": {
-    "versionCode": 80402,
-    "versionName": "8.4.2",
+    "versionCode": 80403,
+    "versionName": "8.4.3",
     "parts": [
-      "android/8.4.2/CreativeStudio.apk.part0",
-      "android/8.4.2/CreativeStudio.apk.part1",
-      "android/8.4.2/CreativeStudio.apk.part2",
-      "android/8.4.2/CreativeStudio.apk.part3"
+      "android/8.4.3/CreativeStudio.apk.part0",
+      "android/8.4.3/CreativeStudio.apk.part1",
+      "android/8.4.3/CreativeStudio.apk.part2",
+      "android/8.4.3/CreativeStudio.apk.part3"
     ],
-    "size": 97504518,
-    "sha256": "6eb46c70701f198bf5249d04c4f2bf933908d3d97e1c5bd88098d2c15feb69fc"
+    "size": 97508614,
+    "sha256": "8927c255bb37d4874a520af8a14e36c435c5f6156ab5a4168912d92ebdfc46ec"
   },
   "web": {
-    "version": "8.4.2",
-    "minShell": 80402,
-    "url": "web/android/8.4.2/index.html",
-    "sha256": "51e10fc8c3c01a3ca6053d96c3a4410256fb001a371eb0877b8cd510bc281483",
-    "size": 2707667
+    "version": "8.4.3",
+    "minShell": 80403,
+    "url": "web/android/8.4.3/index.html",
+    "sha256": "a633ab7720183a396c1f890ac3c1df0dd6d0ae61e481015eba00a3eac89a34da",
+    "size": 2716396
   },
   "windows": {
-    "version": "8.4.2",
+    "version": "8.4.3",
     "parts": [
-      "windows/8.4.2/CreativeStudio-Setup.exe.part0",
-      "windows/8.4.2/CreativeStudio-Setup.exe.part1",
-      "windows/8.4.2/CreativeStudio-Setup.exe.part2",
-      "windows/8.4.2/CreativeStudio-Setup.exe.part3",
-      "windows/8.4.2/CreativeStudio-Setup.exe.part4",
-      "windows/8.4.2/CreativeStudio-Setup.exe.part5",
-      "windows/8.4.2/CreativeStudio-Setup.exe.part6",
-      "windows/8.4.2/CreativeStudio-Setup.exe.part7",
-      "windows/8.4.2/CreativeStudio-Setup.exe.part8",
-      "windows/8.4.2/CreativeStudio-Setup.exe.part9",
-      "windows/8.4.2/CreativeStudio-Setup.exe.part10"
+      "windows/8.4.3/CreativeStudio-Setup.exe.part0",
+      "windows/8.4.3/CreativeStudio-Setup.exe.part1",
+      "windows/8.4.3/CreativeStudio-Setup.exe.part2",
+      "windows/8.4.3/CreativeStudio-Setup.exe.part3",
+      "windows/8.4.3/CreativeStudio-Setup.exe.part4",
+      "windows/8.4.3/CreativeStudio-Setup.exe.part5",
+      "windows/8.4.3/CreativeStudio-Setup.exe.part6",
+      "windows/8.4.3/CreativeStudio-Setup.exe.part7",
+      "windows/8.4.3/CreativeStudio-Setup.exe.part8",
+      "windows/8.4.3/CreativeStudio-Setup.exe.part9",
+      "windows/8.4.3/CreativeStudio-Setup.exe.part10",
+      "windows/8.4.3/CreativeStudio-Setup.exe.part11"
     ],
-    "size": 270129260,
-    "sha256": "16f66788fa610b2eb9194fe328655cb5719e067607dedd0113a6daf6eb7a80d8",
+    "size": 292729737,
+    "sha256": "5709d81268720ad8e10405d6824a9d726c4b696157b79eeb0db8dcdc835cc276",
     "web": {
-      "version": "8.4.2",
-      "minShell": "8.4.2",
-      "url": "web/windows/8.4.2/index.html",
-      "sha256": "3410ba23e4830d17db77651fc17aabd073adef13b7fd3143eca243b721da352c",
-      "size": 2707409
+      "version": "8.4.3",
+      "minShell": "8.4.3",
+      "url": "web/windows/8.4.3/index.html",
+      "sha256": "33bb4eb5a6f9d98b7532aab3eb5d92b91aba4d21e940a35fbbc6e208b143200c",
+      "size": 2716138
     }
   }
 }

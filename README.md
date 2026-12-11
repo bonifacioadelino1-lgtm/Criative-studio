@@ -2,8 +2,8 @@
 
 Este repositório só guarda as atualizações das apps (sem código). As apps leem `update.json`.
 
-Versão atual: **8.4.2** (2026-12-10)
+Versão atual: **8.4.3** (2026-12-11)
 
-- Dobragem online (Windows): a tradução e as vozes passam a ser feitas online.
-- Vozes: vozes neurais Microsoft, muito naturais, masculinas e femininas, em 18 línguas.
-- Internet: a dobragem precisa de internet.
+- Texto (computador): "Adicionar texto" volta a funcionar como antes.
+- Estilos de letra: 28 estilos novos (contorno duplo, 3D, 3D cor, dourado, cromado, néon, fogo, gelo, retro, banda desenhada, sombra longa, vazado né…
+- Dobragem com voz real (Windows, em teste): a frase traduzida passa para a voz da própria pessoa do vídeo (OpenVoice V2, grátis, sem conta, no compu…
