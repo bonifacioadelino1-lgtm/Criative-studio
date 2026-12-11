@@ -1,5 +1,16 @@
 [
   {
+    "version": "8.5.0 — 11 de dezembro de 2026",
+    "date": null,
+    "notes": [
+      "Biblioteca completa de 260 transições (todas as da lista A–L): 153 novas implementações próprias (cinematográficas, câmara, deslizar, zoom, glitch, luz, desfoque, divi…",
+      "250 efeitos visuais da lista (A–K): 79 efeitos novos (película, anamórfica, halação, ordenação de pixels, ondulação, torção, rasto de movimento, eco, fantasma, dupla e…",
+      "Biblioteca nas Transições e nos Efeitos: ★ Favoritos, Recentes, Mais usados, 20 categorias, ordenação A–Z, Catálogo (pela ordem da lista) e Combinações de efeitos guar…",
+      "Ajustes avançados das transições: direção (8 direções nas novas), espelhar, inverter o sentido, zoom, rotação e deslocamento extra.",
+      "Efeitos com tempo (rasto, eco, fantasma, stop motion) usam os fotogramas anteriores do clip durante a reprodução e a exportação."
+    ]
+  },
+  {
     "version": "8.4.4 — 11 de dezembro de 2026",
     "date": null,
     "notes": [
@@ -133,16 +144,6 @@
       "Reagir: toca em cada parte do ecrã para escolher o vídeo; o vídeo enche a sua zona sozinho (sem barras), com cantos redondos ou em círculo.",
       "Reagir: gravar a reação em tempo real com a câmara enquanto o vídeo toca, com contagem 3-2-1, escolha do ponto de início, espelho e troca de câmara; a gravação fica si…",
       "Reagir: o resultado são dois clips normais na linha do tempo — corta, ajusta e troca de modelo quando quiseres (Reagir outra vez)."
-    ]
-  },
-  {
-    "version": "8.3.6",
-    "date": "2026-12-03",
-    "notes": [
-      "Atualizações automáticas a sério: quando sai uma nova versão, a app mostra \"Nova versão disponível\" com as novidades e os botões Atualizar agora / Mais tarde.",
-      "Atualizações pequenas (só o editor, ≈2 MB) descarregam-se sozinhas em segundo plano e aplicam-se com \"Reiniciar agora\".",
-      "Animações de texto organizadas de forma profissional: categorias em botões (Em alta, Letra a letra, Palavra a palavra, Luz/néon, Glitch, Efeitos especiais, Rotação e 3…",
-      "O Inspector › Animação usa as mesmas categorias."
     ]
   }
 ]

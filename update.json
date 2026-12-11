@@ -1,54 +1,58 @@
 {
   "app": "Creative Studio",
-  "version": "8.4.4",
+  "version": "8.5.0",
   "date": "2026-12-11",
   "notes": [
-    "45 efeitos novos e originais, em 7 categorias (129 no total):",
-    "Todos têm demonstração animada na lista e ficam iguais na exportação."
+    "Biblioteca completa de 260 transições (todas as da lista A–L): 153 novas implementações próprias (cinematográficas, câmara, deslizar, zoom, glitch,…",
+    "250 efeitos visuais da lista (A–K): 79 efeitos novos (película, anamórfica, halação, ordenação de pixels, ondulação, torção, rasto de movimento, ec…",
+    "Biblioteca nas Transições e nos Efeitos: ★ Favoritos, Recentes, Mais usados, 20 categorias, ordenação A–Z, Catálogo (pela ordem da lista) e Combina…",
+    "Ajustes avançados das transições: direção (8 direções nas novas), espelhar, inverter o sentido, zoom, rotação e deslocamento extra.",
+    "Efeitos com tempo (rasto, eco, fantasma, stop motion) usam os fotogramas anteriores do clip durante a reprodução e a exportação.",
+    "14 entradas da lista que precisam de um modelo de IA ainda não incluído (maquilhagem, cor do cabelo e dos olhos, afinar o rosto, seguimento de rost…"
   ],
   "apk": {
-    "versionCode": 80404,
-    "versionName": "8.4.4",
+    "versionCode": 80500,
+    "versionName": "8.5.0",
     "parts": [
-      "android/8.4.4/CreativeStudio.apk.part0",
-      "android/8.4.4/CreativeStudio.apk.part1",
-      "android/8.4.4/CreativeStudio.apk.part2",
-      "android/8.4.4/CreativeStudio.apk.part3"
+      "android/8.5.0/CreativeStudio.apk.part0",
+      "android/8.5.0/CreativeStudio.apk.part1",
+      "android/8.5.0/CreativeStudio.apk.part2",
+      "android/8.5.0/CreativeStudio.apk.part3"
     ],
-    "size": 97516806,
-    "sha256": "4b7bee5d7433c35030ba9c2b94f776b878d9dd4108a6bac63f82292d4014442a"
+    "size": 97565958,
+    "sha256": "037ef53ee5d95ce6666f81571555e4096b33dacf511c00ddeeddd99f475a2c22"
   },
   "web": {
-    "version": "8.4.4",
-    "minShell": 80404,
-    "url": "web/android/8.4.4/index.html",
-    "sha256": "60460426c49add9ce7b51605625534e62e801f6861f97ba0987ebccb3c3195f3",
-    "size": 2741893
+    "version": "8.5.0",
+    "minShell": 80500,
+    "url": "web/android/8.5.0/index.html",
+    "sha256": "c07450b3176d4875c9d184c38894c44b4f3596936d15cb0bcc29156cf3161e75",
+    "size": 2895434
   },
   "windows": {
-    "version": "8.4.4",
+    "version": "8.5.0",
     "parts": [
-      "windows/8.4.4/CreativeStudio-Setup.exe.part0",
-      "windows/8.4.4/CreativeStudio-Setup.exe.part1",
-      "windows/8.4.4/CreativeStudio-Setup.exe.part2",
-      "windows/8.4.4/CreativeStudio-Setup.exe.part3",
-      "windows/8.4.4/CreativeStudio-Setup.exe.part4",
-      "windows/8.4.4/CreativeStudio-Setup.exe.part5",
-      "windows/8.4.4/CreativeStudio-Setup.exe.part6",
-      "windows/8.4.4/CreativeStudio-Setup.exe.part7",
-      "windows/8.4.4/CreativeStudio-Setup.exe.part8",
-      "windows/8.4.4/CreativeStudio-Setup.exe.part9",
-      "windows/8.4.4/CreativeStudio-Setup.exe.part10",
-      "windows/8.4.4/CreativeStudio-Setup.exe.part11"
+      "windows/8.5.0/CreativeStudio-Setup.exe.part0",
+      "windows/8.5.0/CreativeStudio-Setup.exe.part1",
+      "windows/8.5.0/CreativeStudio-Setup.exe.part2",
+      "windows/8.5.0/CreativeStudio-Setup.exe.part3",
+      "windows/8.5.0/CreativeStudio-Setup.exe.part4",
+      "windows/8.5.0/CreativeStudio-Setup.exe.part5",
+      "windows/8.5.0/CreativeStudio-Setup.exe.part6",
+      "windows/8.5.0/CreativeStudio-Setup.exe.part7",
+      "windows/8.5.0/CreativeStudio-Setup.exe.part8",
+      "windows/8.5.0/CreativeStudio-Setup.exe.part9",
+      "windows/8.5.0/CreativeStudio-Setup.exe.part10",
+      "windows/8.5.0/CreativeStudio-Setup.exe.part11"
     ],
-    "size": 292777269,
-    "sha256": "8b2334ef8c994e789250b186528e0123551a763a1fd09f71d28307edd543ff4b",
+    "size": 292804847,
+    "sha256": "571e64064a8987744403033ad346046622d699c1bf08fae92e36cb1dadd270f3",
     "web": {
-      "version": "8.4.4",
-      "minShell": "8.4.4",
-      "url": "web/windows/8.4.4/index.html",
-      "sha256": "73e0c40170dac7367a4174b71f37393bb777c82aef7010f1cff151f6a663cd47",
-      "size": 2741635
+      "version": "8.5.0",
+      "minShell": "8.5.0",
+      "url": "web/windows/8.5.0/index.html",
+      "sha256": "d3f093e50f2c111485cc0317c3a07cd9e08eaba50026c3a5337ee498696cc9db",
+      "size": 2895176
     }
   }
 }

@@ -2,7 +2,11 @@
 
 Este repositório só guarda as atualizações das apps (sem código). As apps leem `update.json`.
 
-Versão atual: **8.4.4** (2026-12-11)
+Versão atual: **8.5.0** (2026-12-11)
 
-- 45 efeitos novos e originais, em 7 categorias (129 no total):
-- Todos têm demonstração animada na lista e ficam iguais na exportação.
+- Biblioteca completa de 260 transições (todas as da lista A–L): 153 novas implementações próprias (cinematográficas, câmara, deslizar, zoom, glitch,…
+- 250 efeitos visuais da lista (A–K): 79 efeitos novos (película, anamórfica, halação, ordenação de pixels, ondulação, torção, rasto de movimento, ec…
+- Biblioteca nas Transições e nos Efeitos: ★ Favoritos, Recentes, Mais usados, 20 categorias, ordenação A–Z, Catálogo (pela ordem da lista) e Combina…
+- Ajustes avançados das transições: direção (8 direções nas novas), espelhar, inverter o sentido, zoom, rotação e deslocamento extra.
+- Efeitos com tempo (rasto, eco, fantasma, stop motion) usam os fotogramas anteriores do clip durante a reprodução e a exportação.
+- 14 entradas da lista que precisam de um modelo de IA ainda não incluído (maquilhagem, cor do cabelo e dos olhos, afinar o rosto, seguimento de rost…
