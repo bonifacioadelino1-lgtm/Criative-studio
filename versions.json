@@ -1,5 +1,13 @@
 [
   {
+    "version": "8.4.4 — 11 de dezembro de 2026",
+    "date": null,
+    "notes": [
+      "45 efeitos novos e originais, em 7 categorias (129 no total):",
+      "Todos têm demonstração animada na lista e ficam iguais na exportação."
+    ]
+  },
+  {
     "version": "8.4.3 — 11 de dezembro de 2026",
     "date": null,
     "notes": [
@@ -135,15 +143,6 @@
       "Atualizações pequenas (só o editor, ≈2 MB) descarregam-se sozinhas em segundo plano e aplicam-se com \"Reiniciar agora\".",
       "Animações de texto organizadas de forma profissional: categorias em botões (Em alta, Letra a letra, Palavra a palavra, Luz/néon, Glitch, Efeitos especiais, Rotação e 3…",
       "O Inspector › Animação usa as mesmas categorias."
-    ]
-  },
-  {
-    "version": "8.3.5",
-    "date": null,
-    "notes": [
-      "Logótipo animado de abertura com 5 segundos.",
-      "O tour abre outra vez, uma vez, depois de cada atualização da app (com \"Atualizado para a versão…\"), no Android e no computador.",
-      "Tour atualizado (10 passos, textos próprios para telemóvel e computador): novo projeto pela galeria (Android) / importar e arrastar (computador), cortar, títulos e leg…"
     ]
   }
 ]
