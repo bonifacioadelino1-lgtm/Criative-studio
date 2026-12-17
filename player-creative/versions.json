@@ -1,0 +1,50 @@
+[
+  {
+    "version": "6.0.6",
+    "date": "2026-12-17",
+    "notes": [
+      "O site agora tem o Player Creative: leitor de áudio (telemóvel) e de vídeo e áudio (computador), com transferência direta",
+      "Atualizações sempre com a mesma assinatura (a APK nova instala por cima da antiga)",
+      "Pequenas melhorias nas atualizações automáticas"
+    ]
+  },
+  {
+    "version": "6.0.5",
+    "date": "2026-12-17",
+    "notes": [
+      "Atualizações automáticas: o Player Creative avisa quando há versão nova e atualiza-se sozinho (Android e Windows)",
+      "Volume a 100 % por omissão (Android, leitor e mini player)",
+      "Dynamic Spot aparece ao fim de 10 s",
+      "Capa e fundo trocam sem piscar; Formatos de áudio escondidos das Definições"
+    ]
+  },
+  {
+    "version": "6.0.4",
+    "date": "2026-12-17",
+    "notes": [
+      "Volume a 100 % no leitor de vídeo e no mini player",
+      "Dynamic Spot aparece ao fim de 10 s"
+    ]
+  },
+  {
+    "version": "6.0.3",
+    "date": "2026-12-17",
+    "notes": [
+      "Removido tudo o que era só do website; o mini player abre já pronto, sem falhas"
+    ]
+  },
+  {
+    "version": "6.0.2",
+    "date": "2026-12-17",
+    "notes": [
+      "O tema dourado não mexe no Mini Player nem no ícone dele"
+    ]
+  },
+  {
+    "version": "6.0.1",
+    "date": "2026-12-17",
+    "notes": [
+      "Leitor de vídeo dourado definitivo, volume em escada até 125 %, título e capa clicáveis"
+    ]
+  }
+]

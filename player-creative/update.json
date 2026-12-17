@@ -1,30 +1,29 @@
 {
   "app": "Player Creative",
-  "version": "6.0.5",
+  "version": "6.0.6",
   "date": "2026-12-17",
   "notes": [
-    "Atualizações automáticas: o Player Creative avisa quando há versão nova e atualiza-se sozinho (Android e Windows)",
-    "Volume a 100 % por omissão (Android, leitor e mini player)",
-    "Dynamic Spot aparece ao fim de 10 s",
-    "Capa e fundo trocam sem piscar; Formatos de áudio escondidos das Definições"
+    "O site agora tem o Player Creative: leitor de áudio (telemóvel) e de vídeo e áudio (computador), com transferência direta",
+    "Atualizações sempre com a mesma assinatura (a APK nova instala por cima da antiga)",
+    "Pequenas melhorias nas atualizações automáticas"
   ],
   "android": {
-    "versionCode": 60005,
-    "versionName": "6.0.5",
+    "versionCode": 60006,
+    "versionName": "6.0.6",
     "parts": [
-      "android/6.0.5/PlayerCreative.apk.part0"
+      "android/6.0.6/PlayerCreative.apk.part0"
     ],
     "size": 12914536,
-    "sha256": "68f8654fa34c48c3d3b2334607fd84a5521452764068499f6760557c3f3b49e6"
+    "sha256": "5a2e5bbb59df5d08a69227355814bb613c6ee349f93422b44666ff58e9e427b5"
   },
   "windows": {
-    "version": "6.0.5",
+    "version": "6.0.6",
     "parts": [
-      "windows/6.0.5/PlayerCreative-Setup.exe.part0",
-      "windows/6.0.5/PlayerCreative-Setup.exe.part1",
-      "windows/6.0.5/PlayerCreative-Setup.exe.part2"
+      "windows/6.0.6/PlayerCreative-Setup.exe.part0",
+      "windows/6.0.6/PlayerCreative-Setup.exe.part1",
+      "windows/6.0.6/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 52679961,
-    "sha256": "0d9d1f05312e29eacd24ef7740d64a2f1332bbea416e513148e995d1abfb05ab"
+    "size": 52694166,
+    "sha256": "7106e7b2eeaf0679deb7be18b537d30eb369e42f021fcf82304bf84a824c4b6e"
   }
 }
