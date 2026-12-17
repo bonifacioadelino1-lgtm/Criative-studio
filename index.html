@@ -198,15 +198,31 @@ footer a { text-decoration: none; } footer a:hover { color: var(--text); }
   .tools { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .scene, .title span { transition: none; } .scene.ocean .wave { animation: none; } }
+
+/* ── dois produtos: editor de vídeo e leitor de vídeo/áudio ── */
+.prod { display: flex; gap: 4px; padding: 4px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,.03); }
+.prod button { font: 600 14px var(--body); color: var(--soft); background: transparent; border: 0; border-radius: 10px; padding: 8px 14px; cursor: pointer; display: flex; align-items: center; gap: 8px; white-space: nowrap; }
+.prod button svg { flex: none; }
+.prod button[aria-pressed="true"] { color: #fff; background: var(--rail); box-shadow: inset 0 0 0 1px var(--line), 0 6px 18px -8px rgba(0,0,0,.6); }
+[data-prod][hidden] { display: none !important; }
+.pc-logo { width: 30px; height: 30px; flex: none; }
+.hero .shot { margin: 0; border-radius: 18px; overflow: hidden; border: 1px solid rgba(247,213,126,.28); box-shadow: 0 60px 120px -40px rgba(0,0,0,.9), 0 0 0 6px rgba(247,213,126,.04); }
+.gold-grad { background: linear-gradient(110deg, #fff1c2, #f2cd72 40%, #c08a2b); -webkit-background-clip: text; background-clip: text; color: transparent; }
+[data-prod="leitor"] .btn.main { background: linear-gradient(110deg, #22d3ee, #7c6cff 55%, #a855f7); }
+.plat { display: inline-flex; gap: 6px; flex-wrap: wrap; margin-top: 10px; }
+.plat span { font: 600 12.5px var(--body); color: var(--soft); border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; }
+@media (max-width: 900px) { nav .wrap { flex-wrap: wrap; height: auto; padding: 10px 0; gap: 10px 16px; } .prod { order: 3; width: 100%; } .prod button { flex: 1; justify-content: center; padding: 9px 8px; font-size: 13.5px; } }
 </style>
 </head>
 <body>
 <nav aria-label="Principal"><div class="wrap">
-  <a class="brand" href="#top"><svg width="30" height="30" aria-hidden="true" class="cs-logo " viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="wslb" gradientUnits="userSpaceOnUse" x1="3" y1="0" x2="29" y2="0"><stop offset="0" stop-color="#ff5ea8"/><stop offset=".5" stop-color="#7c6cff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient><linearGradient id="wsls" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5ea8"/><stop offset="1" stop-color="#7c6cff"/></linearGradient></defs><rect class="cs-tile" x="0.5" y="0.5" width="31" height="31" rx="7.5" fill="#fff"/><g transform="translate(0 .6)"><g class="cs-pl"><rect x="3.2" y="17.4" width="11.6" height="7.6" rx="1.9" fill="url(#wslb)"/><g fill="#fff" opacity=".92"><rect x="4.9" y="18.5" width="1.6" height="1.1" rx=".35"/><rect x="4.9" y="22.8" width="1.6" height="1.1" rx=".35"/><rect x="8.100000000000001" y="18.5" width="1.6" height="1.1" rx=".35"/><rect x="8.100000000000001" y="22.8" width="1.6" height="1.1" rx=".35"/><rect x="11.3" y="18.5" width="1.6" height="1.1" rx=".35"/><rect x="11.3" y="22.8" width="1.6" height="1.1" rx=".35"/></g><path d="M9.9 20.2v2.2l1.9-1.1z" fill="#fff"/></g><g class="cs-pr"><rect x="17.2" y="17.4" width="11.6" height="7.6" rx="1.9" fill="url(#wslb)"/><g fill="#fff" opacity=".92"><rect x="18.9" y="18.5" width="1.6" height="1.1" rx=".35"/><rect x="18.9" y="22.8" width="1.6" height="1.1" rx=".35"/><rect x="22.099999999999998" y="18.5" width="1.6" height="1.1" rx=".35"/><rect x="22.099999999999998" y="22.8" width="1.6" height="1.1" rx=".35"/><rect x="25.299999999999997" y="18.5" width="1.6" height="1.1" rx=".35"/><rect x="25.299999999999997" y="22.8" width="1.6" height="1.1" rx=".35"/></g></g><path class="cs-cut" d="M16 15.2v11.4" stroke="#12141c" stroke-width=".9" stroke-dasharray="1.3 1.1" stroke-linecap="round" fill="none"/><g class="cs-sc"><g class="cs-h1"><path d="M17.1 11.7L14.6 18.6 13.4 18.1 15.3 11z" fill="#12141c"/><circle cx="19.8" cy="7" r="2.9" fill="none" stroke="url(#wsls)" stroke-width="1.7"/><path d="M18.1 9.3L16.6 11.3" stroke="#12141c" stroke-width="1.5" stroke-linecap="round"/></g><g class="cs-h2"><path d="M14.9 11.7L17.4 18.6 18.6 18.1 16.7 11z" fill="#12141c"/><circle cx="12.2" cy="7" r="2.9" fill="none" stroke="url(#wsls)" stroke-width="1.7"/><path d="M13.9 9.3L15.4 11.3" stroke="#12141c" stroke-width="1.5" stroke-linecap="round"/></g><circle cx="16" cy="11.6" r="1" fill="#12141c"/><circle cx="16" cy="11.6" r=".38" fill="#fff"/></g></g></svg>Creative Studio</a>
-  <div class="menu"><a href="#funcionalidades">Funcionalidades</a><a href="#telemovel">Telemóvel</a><a href="#versoes">Versões</a><a href="#ajuda">Ajuda</a></div>
-  <a class="btn main compact" href="#descarregar">Descarregar</a>
+  <a class="brand" href="#top"><svg width="30" height="30" aria-hidden="true" class="cs-logo " viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="wslb" gradientUnits="userSpaceOnUse" x1="3" y1="0" x2="29" y2="0"><stop offset="0" stop-color="#ff5ea8"/><stop offset=".5" stop-color="#7c6cff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient><linearGradient id="wsls" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5ea8"/><stop offset="1" stop-color="#7c6cff"/></linearGradient></defs><rect class="cs-tile" x="0.5" y="0.5" width="31" height="31" rx="7.5" fill="#fff"/><g transform="translate(0 .6)"><g class="cs-pl"><rect x="3.2" y="17.4" width="11.6" height="7.6" rx="1.9" fill="url(#wslb)"/><g fill="#fff" opacity=".92"><rect x="4.9" y="18.5" width="1.6" height="1.1" rx=".35"/><rect x="4.9" y="22.8" width="1.6" height="1.1" rx=".35"/><rect x="8.100000000000001" y="18.5" width="1.6" height="1.1" rx=".35"/><rect x="8.100000000000001" y="22.8" width="1.6" height="1.1" rx=".35"/><rect x="11.3" y="18.5" width="1.6" height="1.1" rx=".35"/><rect x="11.3" y="22.8" width="1.6" height="1.1" rx=".35"/></g><path d="M9.9 20.2v2.2l1.9-1.1z" fill="#fff"/></g><g class="cs-pr"><rect x="17.2" y="17.4" width="11.6" height="7.6" rx="1.9" fill="url(#wslb)"/><g fill="#fff" opacity=".92"><rect x="18.9" y="18.5" width="1.6" height="1.1" rx=".35"/><rect x="18.9" y="22.8" width="1.6" height="1.1" rx=".35"/><rect x="22.099999999999998" y="18.5" width="1.6" height="1.1" rx=".35"/><rect x="22.099999999999998" y="22.8" width="1.6" height="1.1" rx=".35"/><rect x="25.299999999999997" y="18.5" width="1.6" height="1.1" rx=".35"/><rect x="25.299999999999997" y="22.8" width="1.6" height="1.1" rx=".35"/></g></g><path class="cs-cut" d="M16 15.2v11.4" stroke="#12141c" stroke-width=".9" stroke-dasharray="1.3 1.1" stroke-linecap="round" fill="none"/><g class="cs-sc"><g class="cs-h1"><path d="M17.1 11.7L14.6 18.6 13.4 18.1 15.3 11z" fill="#12141c"/><circle cx="19.8" cy="7" r="2.9" fill="none" stroke="url(#wsls)" stroke-width="1.7"/><path d="M18.1 9.3L16.6 11.3" stroke="#12141c" stroke-width="1.5" stroke-linecap="round"/></g><g class="cs-h2"><path d="M14.9 11.7L17.4 18.6 18.6 18.1 16.7 11z" fill="#12141c"/><circle cx="12.2" cy="7" r="2.9" fill="none" stroke="url(#wsls)" stroke-width="1.7"/><path d="M13.9 9.3L15.4 11.3" stroke="#12141c" stroke-width="1.5" stroke-linecap="round"/></g><circle cx="16" cy="11.6" r="1" fill="#12141c"/><circle cx="16" cy="11.6" r=".38" fill="#fff"/></g></g></svg><svg class="pc-logo" viewBox="0 0 40 40" aria-hidden="true" hidden><defs><linearGradient id="pclg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a855f7"/></linearGradient></defs><rect x="1" y="1" width="38" height="38" rx="10" fill="#fff"/><circle cx="20" cy="21" r="10.5" fill="none" stroke="url(#pclg)" stroke-width="3.2"/><path d="M17.4 15.6v10.8l8.6-5.4z" fill="url(#pclg)"/><path d="M28.6 9.6l1.6-2.6M30.8 12.4l2.8-1.4" stroke="url(#pclg)" stroke-width="2.4" stroke-linecap="round"/></svg><span class="bname">Creative Studio</span></a>
+  <div class="prod" role="group" aria-label="Escolher a aplicação"><button type="button" data-goto="editor" aria-pressed="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M7 5v14M17 5v14M2 12h5M17 12h5"/></svg>Editor de vídeo</button><button type="button" data-goto="leitor" aria-pressed="false"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z" fill="currentColor"/></svg>Leitor de vídeo e áudio</button></div>
+  <div class="menu" data-prod="editor"><a href="#funcionalidades">Funcionalidades</a><a href="#telemovel">Telemóvel</a><a href="#versoes">Versões</a><a href="#ajuda">Ajuda</a></div><div class="menu" data-prod="leitor" hidden><a href="#l-funcionalidades">Funcionalidades</a><a href="#l-telemovel">Telemóvel</a><a href="#l-versoes">Versões</a><a href="#l-ajuda">Ajuda</a></div>
+  <a class="btn main compact" href="#descarregar" data-prod="editor">Descarregar</a><a class="btn main compact" href="#l-descarregar" data-prod="leitor" hidden>Descarregar</a>
 </div></nav>
 
+<div data-prod="editor">
 <header class="hero" id="top"><div class="wrap hero-grid">
   <div>
     <a class="ver" href="#versoes">Nova versão <strong class="v">—</strong> disponível</a>
@@ -350,7 +366,128 @@ footer a { text-decoration: none; } footer a:hover { color: var(--text); }
   </div>
 </div></section>
 
-<footer><div class="wrap"><span>© <span id="year"></span> Creative Studio</span><span><a href="#descarregar">Descarregar</a> &nbsp; <a href="#versoes">Versões</a> &nbsp; <a href="#ajuda">Ajuda</a></span></div></footer>
+</div>
+
+<div data-prod="leitor" hidden>
+<header class="hero" id="l-top"><div class="wrap hero-grid">
+  <div>
+    <a class="ver" href="#l-versoes">Nova versão <strong class="lv">—</strong> disponível</a>
+    <h1>Música e vídeo <span class="gold-grad">sem internet</span>, no telemóvel e no computador.</h1>
+    <p class="lede">Player Creative é um leitor de áudio e vídeo para Android e Windows: biblioteca organizada, equalizador de 10 bandas, letras, mini player com Dynamic Spot e quase todos os formatos de música e vídeo.</p>
+    <div class="cta" id="l-cta"></div>
+    <div class="dl" id="l-dl" role="status" aria-live="polite"><strong class="dl-title">A descarregar</strong><div class="meter"><i></i></div><div class="row"><span class="dl-msg">A preparar</span><span class="dl-pct">0%</span></div></div>
+    <ul class="facts"><li>Grátis e sem anúncios</li><li>Funciona sem internet</li><li>Atualiza-se sozinho</li></ul>
+  </div>
+  <figure class="shot"><img src="assets/pc-leitor-desktop.webp" alt="Player Creative no Windows a tocar uma música, com a barra de volume em escada" width="1600" height="978"></figure>
+</div>
+<div class="strip"><div class="wrap">
+  <div><b>Android</b><span>Leitor de áudio para o telemóvel</span></div>
+  <div><b>Windows</b><span>Leitor de vídeo e áudio + mini player</span></div>
+  <div><b>Todos os formatos</b><span>MP3, FLAC, WAV, AAC, OGG, MKV, MP4…</span></div>
+  <div><b>Os teus ficheiros</b><span>Nada é enviado para servidores</span></div>
+</div></div>
+</header>
+
+<section id="l-funcionalidades"><div class="wrap">
+  <div class="tour-head"><div><h2>Um leitor completo, simples de usar</h2><p class="lede">Escolhe uma área para ver como funciona no computador.</p></div></div>
+  <div class="tabs" aria-label="Funcionalidades do leitor">
+    <button type="button" data-ltab="lp-leitor" aria-pressed="true">Leitor</button>
+    <button type="button" data-ltab="lp-lib" aria-pressed="false">Biblioteca</button>
+    <button type="button" data-ltab="lp-eq" aria-pressed="false">Equalizador</button>
+    <button type="button" data-ltab="lp-mini" aria-pressed="false">Mini player</button>
+  </div>
+  <div class="panel" id="lp-leitor">
+    <figure><img src="assets/pc-leitor-desktop.webp" alt="Leitor dourado com a capa, o formato do ficheiro e o volume em escada" width="1600" height="978" loading="lazy"></figure>
+    <div><h3>O leitor de vídeo e áudio</h3><p>Visual dourado, capa em destaque e tudo à mão na barra de baixo.</p>
+      <ul><li><b>Volume em escada</b> como no VLC, até 125 %</li><li><b>Vídeo</b> em ecrã inteiro, legendas e várias faixas de áudio</li><li><b>Formato e qualidade</b> do ficheiro sempre à vista</li><li><b>Clicar no título</b> salta entre o leitor e a biblioteca</li></ul></div>
+  </div>
+  <div class="panel" id="lp-lib" hidden>
+    <figure><img src="assets/pc-biblioteca-desktop.webp" alt="Biblioteca de músicas do Player Creative" width="1600" height="978" loading="lazy"></figure>
+    <div><h3>A tua música, arrumada</h3><p>Junta as pastas uma vez e encontra tudo em segundos.</p>
+      <ul><li><b>Artistas, álbuns, géneros</b> e formatos</li><li><b>Favoritos, histórico</b> e listas de reprodução</li><li><b>Pesquisa</b> por título, artista ou formato</li><li><b>Capas e etiquetas</b> lidas dos próprios ficheiros</li></ul></div>
+  </div>
+  <div class="panel" id="lp-eq" hidden>
+    <figure><img src="assets/pc-eq-desktop.webp" alt="Equalizador gráfico de 10 bandas" width="1600" height="978" loading="lazy"></figure>
+    <div><h3>Som à tua medida</h3><p>Equalizador de 10 bandas com predefinições e controlos de som.</p>
+      <ul><li><b>Rock, Pop, Jazz, Graves+</b> e outras predefinições</li><li><b>Graves, agudos e balanço</b></li><li><b>Transição entre músicas</b> (crossfade) e reprodução sem intervalos</li><li><b>Normalização</b> para músicas com volumes diferentes</li></ul></div>
+  </div>
+  <div class="panel" id="lp-mini" hidden>
+    <figure><img src="assets/pc-mini-desktop.webp" alt="Mini player e Dynamic Spot no ambiente de trabalho" width="1600" height="978" loading="lazy"></figure>
+    <div><h3>Mini player e Dynamic Spot</h3><p>Ouve música enquanto trabalhas, num leitor pequeno que fica por cima das outras janelas.</p>
+      <ul><li><b>Dynamic Spot</b>: sem usar, o mini passa a uma ilha no cimo do ecrã</li><li><b>Clica na ilha</b> para o mini voltar onde estava</li><li><b>Lista de músicas</b> e fila no próprio mini</li><li><b>Modo claro e escuro</b></li></ul></div>
+  </div>
+</div></section>
+
+<section class="phone-sec" id="l-telemovel"><div class="wrap phone-grid">
+  <div>
+    <h2>O leitor de áudio no teu telemóvel</h2>
+    <p class="lede">No Android, a música do telemóvel aparece sozinha. Toca com o ecrã desligado e controla tudo a partir da notificação.</p>
+    <ul class="list">
+      <li><span class="ic" aria-hidden="true">🎧</span><div><b>Leitor em ecrã inteiro</b><span>Capa, letras, fila e animações que seguem a música.</span></div></li>
+      <li><span class="ic" aria-hidden="true">🏝️</span><div><b>Ilha dinâmica</b><span>Uma cápsula no cimo do ecrã com a música a tocar.</span></div></li>
+      <li><span class="ic" aria-hidden="true">🎚️</span><div><b>Equalizador de 10 bandas</b><span>E transição suave entre músicas.</span></div></li>
+      <li><span class="ic" aria-hidden="true">📱</span><div><b>Widgets</b><span>Cinco widgets para o ecrã inicial.</span></div></li>
+    </ul>
+  </div>
+  <div class="phones">
+    <img src="assets/pc-home-mobile.webp" alt="Músicas no Player Creative para Android" width="600" height="1298" loading="lazy">
+    <img src="assets/pc-player-mobile.webp" alt="Leitor em ecrã inteiro no Android" width="600" height="1298" loading="lazy">
+    <img src="assets/pc-eq-mobile.webp" alt="Equalizador no Android" width="600" height="1298" loading="lazy">
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>E ainda</h2>
+  <div class="all">
+    <div><h3>Quase todos os formatos</h3><p>Os ficheiros que o sistema não toca são convertidos sozinhos, uma vez, e ficam guardados.</p></div>
+    <div><h3>Letras das músicas</h3><p>Letras sincronizadas que acompanham a música (opcional, com internet).</p></div>
+    <div><h3>Capas e etiquetas</h3><p>Muda a capa, o título e o artista de qualquer música.</p></div>
+    <div><h3>Temporizador</h3><p>Para a música sozinho ao fim de um tempo ou no fim da faixa.</p></div>
+    <div><h3>Volume a 100 %</h3><p>Som completo por omissão, como em qualquer leitor profissional.</p></div>
+    <div><h3>Atualizações sozinhas</h3><p>Avisa quando há versão nova e atualiza-se com um toque.</p></div>
+  </div>
+</div></section>
+
+<section id="l-versoes"><div class="wrap">
+  <h2>Cada versão, aqui</h2>
+  <p class="lede">O Player Creative avisa quando sai uma versão nova e atualiza-se com um toque. Esta lista acompanha cada atualização.</p>
+  <div class="versions" id="l-versions"><article><h3>A carregar as versões</h3></article></div>
+</div></section>
+
+<section id="l-descarregar"><div class="wrap">
+  <h2>Descarregar o Player Creative</h2>
+  <p class="lede">Instala uma vez. Depois disso, o leitor avisa-te sozinho das novas versões.</p>
+  <div class="get">
+    <article>
+      <h3><svg width="28" height="28" viewBox="0 0 24 24" fill="#3ddc84" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18a.38.38 0 00-.66-.38l-1.86 3.22a11.5 11.5 0 00-9.84 0L5.22 5.92a.38.38 0 10-.66.38L6.4 9.48A10.8 10.8 0 001 18h22a10.8 10.8 0 00-5.4-8.52zM7 15.25a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5zm10 0a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5z"/></svg>Telemóvel (Android)</h3>
+      <p class="req">Leitor de áudio. Android 8 ou mais recente. <span class="ls-apk"></span></p>
+      <button class="btn main" data-ldl="apk">Descarregar o APK</button>
+      <ol><li>Abre o ficheiro descarregado.</li><li>Se o Android pedir, permite "Instalar apps desconhecidas" para o navegador.</li><li>Toca em Instalar e abre o Player Creative.</li></ol>
+    </article>
+    <article>
+      <h3><svg width="26" height="26" viewBox="0 0 24 24" fill="#38bdf8" aria-hidden="true"><path d="M3 5.5l7.4-1v7.1H3V5.5zm0 13l7.4 1v-7H3v6zm8.3 1.1L21 21v-8.4h-9.7v7zM11.3 4.4v7.2H21V3l-9.7 1.4z"/></svg>Computador (Windows)</h3>
+      <p class="req">Leitor de vídeo e áudio + Mini Player. Windows 10 ou 11, 64 bits. <span class="ls-exe"></span></p>
+      <button class="btn main" data-ldl="exe">Descarregar o instalador</button>
+      <ol><li>Abre o instalador descarregado.</li><li>Se aparecer o aviso do SmartScreen, escolhe "Mais informações" e depois "Executar mesmo assim".</li><li>Segue o instalador; ficam dois atalhos: Player Creative e Mini Player.</li></ol>
+    </article>
+  </div>
+</div></section>
+
+<section id="l-ajuda" style="padding-top:0"><div class="wrap">
+  <h2>Perguntas frequentes</h2>
+  <div class="faq">
+    <details><summary>Quanto custa?</summary><p>Nada. O Player Creative é grátis e não tem anúncios.</p></details>
+    <details><summary>Preciso de internet?</summary><p>Não. A música e os vídeos tocam sem internet. Só as letras das músicas e as atualizações usam a internet.</p></details>
+    <details><summary>Como recebo as atualizações?</summary><p>O leitor verifica sozinho. Quando há uma versão nova, mostra as novidades e o botão "Atualizar agora". As tuas músicas, listas e definições ficam como estão.</p></details>
+    <details><summary>Que diferença há entre o telemóvel e o computador?</summary><p>No Android é um leitor de áudio (música do telemóvel, ilha dinâmica, widgets). No Windows é um leitor de vídeo e áudio, com biblioteca completa e o Mini Player para música.</p></details>
+    <details><summary>Porque aparece um aviso ao instalar?</summary><p>Porque o leitor não vem da Play Store nem da Microsoft Store. É normal: no Android permite a instalação; no Windows escolhe "Executar mesmo assim".</p></details>
+    <details><summary>Onde ficam as minhas músicas?</summary><p>No teu aparelho. O Player Creative não envia músicas, vídeos nem listas para servidores.</p></details>
+  </div>
+</div></section>
+</div>
+
+
+<footer><div class="wrap"><span>© <span id="year"></span> Creative Studio · Player Creative</span><span><a href="#descarregar">Descarregar</a> &nbsp; <a href="#versoes">Versões</a> &nbsp; <a href="#ajuda">Ajuda</a></span></div></footer>
 
 <script>
 (() => {
@@ -449,6 +586,93 @@ footer a { text-decoration: none; } footer a:hover { color: var(--text); }
     finally { busy = false; }
   }
   document.addEventListener('click', e => { const b = e.target.closest('[data-dl]'); if (b) download(b.dataset.dl); });
+})();
+</script>
+<script>
+(() => {
+  // ── dois produtos no mesmo site: Editor de vídeo (Creative Studio) e Leitor de vídeo e áudio (Player Creative) ──
+  const $ = (s, el = document) => el.querySelector(s), $$ = (s, el = document) => [...el.querySelectorAll(s)];
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const show = (p, scroll) => {
+    $$('[data-prod]').forEach(el => { el.hidden = el.dataset.prod !== p; });
+    $$('[data-goto]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.goto === p)));
+    $('.bname').textContent = p === 'leitor' ? 'Player Creative' : 'Creative Studio';
+    $('.brand .cs-logo').style.display = p === 'leitor' ? 'none' : ''; $('.brand .pc-logo').hidden = p !== 'leitor'; $('.brand').setAttribute('href', p === 'leitor' ? '#l-top' : '#top');
+    document.title = p === 'leitor' ? 'Player Creative — leitor de vídeo e áudio' : 'Creative Studio';
+    if (scroll) { try { history.replaceState(null, '', p === 'leitor' ? '#leitor' : '#editor'); } catch {} scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }); }
+  };
+  const fromHash = () => /^#(leitor|l-)/.test(location.hash) ? 'leitor' : 'editor';
+  $$('[data-goto]').forEach(b => b.addEventListener('click', () => show(b.dataset.goto, true)));
+  addEventListener('hashchange', () => { const p = fromHash(); if (!$(`[data-prod="${p}"]:not(.menu):not(.btn)`).hidden) return; show(p, false); });
+  show(fromHash(), false);
+  if (/^#l-/.test(location.hash)) setTimeout(() => { const t = $(location.hash); t && t.scrollIntoView(); }, 50);
+
+  // ── separadores das funcionalidades do leitor ──
+  const lt = $$('[data-ltab]');
+  lt.forEach(b => b.addEventListener('click', () => lt.forEach(x => { const on = x === b; x.setAttribute('aria-pressed', String(on)); x.setAttribute('aria-selected', String(on)); $('#' + x.dataset.ltab).hidden = !on; })));
+  lt.forEach(x => x.setAttribute('aria-selected', x.getAttribute('aria-pressed')));
+
+  // ── dados do Player Creative: os mesmos ficheiros que as aplicações leem ──
+  const DATA = 'https://raw.githubusercontent.com/bonifacioadelino1-lgtm/Criative-studio/main/player-creative/';
+  const MB = n => `${Math.round(n / 1048576)} MB`;
+  const ua = navigator.userAgent, isAndroid = /Android/i.test(ua), isWin = /Windows/i.test(ua);
+  const ICON = { apk: '<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18a.38.38 0 00-.66-.38l-1.86 3.22a11.5 11.5 0 00-9.84 0L5.22 5.92a.38.38 0 10-.66.38L6.4 9.48A10.8 10.8 0 001 18h22a10.8 10.8 0 00-5.4-8.52zM7 15.25a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5zm10 0a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5z"/></svg>', exe: '<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5l7.4-1v7.1H3V5.5zm0 13l7.4 1v-7H3v6zm8.3 1.1L21 21v-8.4h-9.7v7zM11.3 4.4v7.2H21V3l-9.7 1.4z"/></svg>' };
+  const order = isWin && !isAndroid ? ['exe', 'apk'] : ['apk', 'exe'];
+  $('#l-cta').innerHTML = order.map((k, i) => `<button class="btn ${i ? 'alt' : 'main'}" data-ldl="${k}">${ICON[k]}<span class="two">${k === 'apk' ? 'Descarregar para o telemóvel' : 'Descarregar para o computador'}<small class="ls-${k}">${k === 'apk' ? 'Android · leitor de áudio' : 'Windows · leitor de vídeo e áudio'}</small></span></button>`).join('');
+  let feed = null;
+  const fmtDate = d => (d ? new Date(d).toLocaleDateString('pt-PT', { day: 'numeric', month: 'long', year: 'numeric' }) : '');
+  const esc = t => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+  const renderVersions = list => {
+    const box = $('#l-versions');
+    const render = all => {
+      box.innerHTML = (all ? list : list.slice(0, 4)).map((v, i) => `<article><h3>Versão ${esc(v.version)}${i === 0 ? '<span class="now">Atual</span>' : ''}<time>${fmtDate(v.date)}</time></h3><ul>${(v.notes || []).map(n => `<li>${esc(n)}</li>`).join('')}</ul></article>`).join('')
+        + (!all && list.length > 4 ? '<button class="more" type="button">Ver versões anteriores</button>' : '');
+      $('.more', box)?.addEventListener('click', () => render(true));
+    };
+    render(false);
+  };
+  fetch(`${DATA}update.json?t=${Date.now()}`, { cache: 'no-store' }).then(r => r.json()).then(f => {
+    feed = f;
+    $$('.lv').forEach(e => { e.textContent = f.version; });
+    if (f.android) $$('.ls-apk').forEach(e => { e.textContent = `APK, ${MB(f.android.size)}, versão ${f.android.versionName}`; });
+    if (f.windows) $$('.ls-exe').forEach(e => { e.textContent = `Instalador, ${MB(f.windows.size)}, versão ${f.windows.version}`; });
+    return fetch(`${DATA}versions.json?t=${Date.now()}`, { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null)
+      .then(list => renderVersions(Array.isArray(list) && list.length ? list : [{ version: f.version, date: f.date, notes: f.notes }]));
+  }).catch(() => { $('#l-versions').innerHTML = '<article><h3>Não foi possível carregar as versões</h3><ul><li>Verifica a ligação à internet e recarrega a página.</li></ul></article>'; });
+
+  // ── transferência: as partes são juntas no navegador e verificadas antes de guardar ──
+  const box = $('#l-dl'), meter = $('.meter i', box), msg = $('.dl-msg', box), pct = $('.dl-pct', box), head = $('.dl-title', box);
+  let busy = false;
+  async function download(kind) {
+    if (busy) return;
+    if (!feed) { head.textContent = 'A obter a versão mais recente'; box.className = 'dl on'; msg.textContent = 'Tenta outra vez dentro de segundos.'; return; }
+    const spec = kind === 'apk' ? feed.android : feed.windows;
+    if (!spec) return;
+    const ver = spec.versionName || spec.version;
+    const name = kind === 'apk' ? `PlayerCreative-${ver}.apk` : `PlayerCreative-Setup-${ver}.exe`;
+    busy = true; box.className = 'dl on'; head.textContent = `A descarregar ${name}`; box.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
+    try {
+      const chunks = []; let got = 0;
+      for (const u of spec.parts) {
+        const r = await fetch(DATA + u, { cache: 'no-store' });
+        if (!r.ok || !r.body) throw new Error(`O servidor respondeu ${r.status}. Tenta outra vez.`);
+        const rd = r.body.getReader();
+        for (;;) { const { done, value } = await rd.read(); if (done) break; chunks.push(value); got += value.length; const p = spec.size ? got / spec.size : 0; meter.style.width = `${Math.round(p * 100)}%`; pct.textContent = `${Math.round(p * 100)}%`; msg.textContent = `${MB(got)} de ${MB(spec.size)}`; }
+      }
+      msg.textContent = 'A verificar o ficheiro';
+      const blob = new Blob(chunks, { type: kind === 'apk' ? 'application/vnd.android.package-archive' : 'application/octet-stream' });
+      if (crypto.subtle && spec.sha256) {
+        const h = [...new Uint8Array(await crypto.subtle.digest('SHA-256', await blob.arrayBuffer()))].map(b => b.toString(16).padStart(2, '0')).join('');
+        if (h !== spec.sha256) throw new Error('O ficheiro chegou incompleto. Tenta outra vez.');
+      }
+      const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(blob), download: name });
+      document.body.append(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 60000);
+      meter.style.width = '100%'; pct.textContent = '100%'; head.textContent = 'Transferência concluída';
+      msg.textContent = kind === 'apk' ? 'Abre o ficheiro para instalar.' : 'Abre o instalador para começar.';
+    } catch (e) { box.className = 'dl on fail'; head.textContent = 'A transferência falhou'; msg.textContent = String(e.message || e); }
+    finally { busy = false; }
+  }
+  document.addEventListener('click', e => { const b = e.target.closest('[data-ldl]'); if (b) download(b.dataset.ldl); });
 })();
 </script>
 </body>
