@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.5",
+    "date": "2026-12-18",
+    "notes": [
+      "Músicas sem capa: sem ícone de imagem partida",
+      "Editar etiquetas e capa grava definitivamente no ficheiro"
+    ]
+  },
+  {
     "version": "6.1.4",
     "date": "2026-12-18",
     "notes": [
