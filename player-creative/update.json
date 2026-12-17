@@ -1,28 +1,28 @@
 {
   "app": "Player Creative",
-  "version": "6.1.6",
+  "version": "6.1.7",
   "date": "2026-12-18",
   "notes": [
-    "Ícone de Definições: engrenagem profissional"
+    "Engrenagem das Definições gira ao tocar"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60106,
-    "versionName": "6.1.6",
+    "versionCode": 60107,
+    "versionName": "6.1.7",
     "parts": [
-      "android/6.1.6/PlayerCreative.apk.part0"
+      "android/6.1.7/PlayerCreative.apk.part0"
     ],
     "size": 12128035,
-    "sha256": "81b257c867a69f1627a3cc2b3791d9898c2100233861645d3f53d1c1692f8085"
+    "sha256": "fc077253652a7c0cc99f341183d168f837e7029b2ff07e0f6f9f379dd1b5217e"
   },
   "windows": {
-    "version": "6.1.6",
+    "version": "6.1.7",
     "parts": [
-      "windows/6.1.6/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.6/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.6/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.7/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.7/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.7/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 52691619,
-    "sha256": "a0006a785161280632af6de95d34faa8d33f8c916b0af1c8e7e2390b3210bc9e"
+    "size": 52702862,
+    "sha256": "1d4a019db695c5c17cfe88719d9f477a7d53bed2362aa8d4b81b07c75895347b"
   }
 }
