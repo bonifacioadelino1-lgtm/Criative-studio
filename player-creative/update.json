@@ -1,28 +1,28 @@
 {
   "app": "Player Creative",
-  "version": "6.1.7",
+  "version": "6.1.8",
   "date": "2026-12-18",
   "notes": [
-    "Engrenagem das Definições gira ao tocar"
+    "Depois de atualizar, a aplicação volta a abrir sozinha"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60107,
-    "versionName": "6.1.7",
+    "versionCode": 60108,
+    "versionName": "6.1.8",
     "parts": [
-      "android/6.1.7/PlayerCreative.apk.part0"
+      "android/6.1.8/PlayerCreative.apk.part0"
     ],
     "size": 12128035,
-    "sha256": "fc077253652a7c0cc99f341183d168f837e7029b2ff07e0f6f9f379dd1b5217e"
+    "sha256": "67c00c6445e45f32c8a3ace677951f8f7a059d5acbc806c221e36665b4e02ce6"
   },
   "windows": {
-    "version": "6.1.7",
+    "version": "6.1.8",
     "parts": [
-      "windows/6.1.7/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.7/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.7/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.8/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.8/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.8/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 52702862,
-    "sha256": "1d4a019db695c5c17cfe88719d9f477a7d53bed2362aa8d4b81b07c75895347b"
+    "size": 52701428,
+    "sha256": "cc978b8d86386d94b79ea65a4877caca9c5476157d0842677ac1c3a57220e375"
   }
 }

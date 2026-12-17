@@ -1,5 +1,12 @@
 [
   {
+    "version": "6.1.8",
+    "date": "2026-12-18",
+    "notes": [
+      "Depois de atualizar, a aplicação volta a abrir sozinha"
+    ]
+  },
+  {
     "version": "6.1.7",
     "date": "2026-12-18",
     "notes": [
