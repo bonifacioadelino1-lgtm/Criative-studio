@@ -1,29 +1,29 @@
 {
   "app": "Player Creative",
-  "version": "6.0.6",
+  "version": "6.0.8",
   "date": "2026-12-17",
   "notes": [
-    "O site agora tem o Player Creative: leitor de áudio (telemóvel) e de vídeo e áudio (computador), com transferência direta",
-    "Atualizações sempre com a mesma assinatura (a APK nova instala por cima da antiga)",
-    "Pequenas melhorias nas atualizações automáticas"
+    "Android: corrigida a barra do leitor que desaparecia e o leitor que congelava",
+    "Fundos desfocados muito mais leves para o telemóvel (mesmo aspeto)",
+    "O telemóvel reduz sozinho as animações se ficar lento"
   ],
   "android": {
-    "versionCode": 60006,
-    "versionName": "6.0.6",
+    "versionCode": 60008,
+    "versionName": "6.0.8",
     "parts": [
-      "android/6.0.6/PlayerCreative.apk.part0"
+      "android/6.0.8/PlayerCreative.apk.part0"
     ],
     "size": 12914536,
-    "sha256": "5a2e5bbb59df5d08a69227355814bb613c6ee349f93422b44666ff58e9e427b5"
+    "sha256": "ea7ede824f0dd98f79e9d9035021ebf0e406a97ab1a8a4bad3f5bb4ef7cf9faf"
   },
   "windows": {
-    "version": "6.0.6",
+    "version": "6.0.8",
     "parts": [
-      "windows/6.0.6/PlayerCreative-Setup.exe.part0",
-      "windows/6.0.6/PlayerCreative-Setup.exe.part1",
-      "windows/6.0.6/PlayerCreative-Setup.exe.part2"
+      "windows/6.0.8/PlayerCreative-Setup.exe.part0",
+      "windows/6.0.8/PlayerCreative-Setup.exe.part1",
+      "windows/6.0.8/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 52694166,
-    "sha256": "7106e7b2eeaf0679deb7be18b537d30eb369e42f021fcf82304bf84a824c4b6e"
+    "size": 52685917,
+    "sha256": "079a6177af84290722377d1630376dee83a274ac4102606febb3bcc6c3d52ca9"
   }
 }

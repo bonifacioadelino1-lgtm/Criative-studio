@@ -1,5 +1,14 @@
 [
   {
+    "version": "6.0.8",
+    "date": "2026-12-17",
+    "notes": [
+      "Android: corrigida a barra do leitor que desaparecia e o leitor que congelava",
+      "Fundos desfocados muito mais leves para o telemóvel (mesmo aspeto)",
+      "O telemóvel reduz sozinho as animações se ficar lento"
+    ]
+  },
+  {
     "version": "6.0.6",
     "date": "2026-12-17",
     "notes": [
