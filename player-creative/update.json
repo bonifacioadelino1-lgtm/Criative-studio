@@ -1,28 +1,29 @@
 {
   "app": "Player Creative",
-  "version": "6.1.3",
+  "version": "6.1.4",
   "date": "2026-12-18",
   "notes": [
-    "Apagar definitivamente do telemóvel: músicas e vídeos (pressão longa ou seleção)"
+    "Widget: botão de reproduzir sem cor",
+    "Linha de reprodução (lombas) suave, sem atrasos nem saltos"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60103,
-    "versionName": "6.1.3",
+    "versionCode": 60104,
+    "versionName": "6.1.4",
     "parts": [
-      "android/6.1.3/PlayerCreative.apk.part0"
+      "android/6.1.4/PlayerCreative.apk.part0"
     ],
     "size": 12087075,
-    "sha256": "b9d9cdee70f80eacfb787f7ff597feda4bd9680f4adbdb7c4b1a6ace2fa59985"
+    "sha256": "9babcc938a43499c5411d16cfce921032905be11b7ff974d2273bf67da7227c2"
   },
   "windows": {
-    "version": "6.1.3",
+    "version": "6.1.4",
     "parts": [
-      "windows/6.1.3/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.3/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.3/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.4/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.4/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.4/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 52697501,
-    "sha256": "462850d65c3f581aaef5a0abd9a21d8b56d20699c4a8d6824fd24b415d2003ad"
+    "size": 52698826,
+    "sha256": "d23c55c16415c036e3355d092b719db7727b267422fb1abca5fa26c5f2be9fa0"
   }
 }
