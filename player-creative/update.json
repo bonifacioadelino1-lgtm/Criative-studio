@@ -1,29 +1,31 @@
 {
   "app": "Player Creative",
-  "version": "6.0.8",
+  "version": "6.1.1",
   "date": "2026-12-17",
   "notes": [
-    "Android: corrigida a barra do leitor que desaparecia e o leitor que congelava",
-    "Fundos desfocados muito mais leves para o telemóvel (mesmo aspeto)",
-    "O telemóvel reduz sozinho as animações se ficar lento"
+    "Novo leitor de vídeo no Android (separador Vídeos)",
+    "Todos os formatos de vídeo, legendas e faixas de áudio",
+    "Botão de reproduzir sem cor",
+    "Avisos de atualização mais rápidos"
   ],
+  "urgent": false,
   "android": {
-    "versionCode": 60008,
-    "versionName": "6.0.8",
+    "versionCode": 60101,
+    "versionName": "6.1.1",
     "parts": [
-      "android/6.0.8/PlayerCreative.apk.part0"
+      "android/6.1.1/PlayerCreative.apk.part0"
     ],
-    "size": 12914536,
-    "sha256": "ea7ede824f0dd98f79e9d9035021ebf0e406a97ab1a8a4bad3f5bb4ef7cf9faf"
+    "size": 12082979,
+    "sha256": "6b3a4bfaed6f7d9128ea8322dec6596eeebff11d5831ebd9562f59d458d2e6bd"
   },
   "windows": {
-    "version": "6.0.8",
+    "version": "6.1.1",
     "parts": [
-      "windows/6.0.8/PlayerCreative-Setup.exe.part0",
-      "windows/6.0.8/PlayerCreative-Setup.exe.part1",
-      "windows/6.0.8/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.1/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.1/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.1/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 52685917,
-    "sha256": "079a6177af84290722377d1630376dee83a274ac4102606febb3bcc6c3d52ca9"
+    "size": 52697521,
+    "sha256": "ccf80d4a694cc00a09781acd050f1d01784d50397d571f98c603cdbd6d3c6301"
   }
 }

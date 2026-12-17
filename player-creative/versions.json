@@ -1,5 +1,15 @@
 [
   {
+    "version": "6.1.1",
+    "date": "2026-12-17",
+    "notes": [
+      "Novo leitor de vídeo no Android (separador Vídeos)",
+      "Todos os formatos de vídeo, legendas e faixas de áudio",
+      "Botão de reproduzir sem cor",
+      "Avisos de atualização mais rápidos"
+    ]
+  },
+  {
     "version": "6.0.8",
     "date": "2026-12-17",
     "notes": [
