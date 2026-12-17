@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.2",
+    "date": "2026-12-18",
+    "notes": [
+      "Mais espaço no leitor de áudio do Android: sem o nome no cimo, engrenagem no canto",
+      "Botão de reproduzir sem cor no Android e no Windows"
+    ]
+  },
+  {
     "version": "6.1.1",
     "date": "2026-12-17",
     "notes": [

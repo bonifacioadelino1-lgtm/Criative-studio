@@ -1,31 +1,29 @@
 {
   "app": "Player Creative",
-  "version": "6.1.1",
-  "date": "2026-12-17",
+  "version": "6.1.2",
+  "date": "2026-12-18",
   "notes": [
-    "Novo leitor de vídeo no Android (separador Vídeos)",
-    "Todos os formatos de vídeo, legendas e faixas de áudio",
-    "Botão de reproduzir sem cor",
-    "Avisos de atualização mais rápidos"
+    "Mais espaço no leitor de áudio do Android: sem o nome no cimo, engrenagem no canto",
+    "Botão de reproduzir sem cor no Android e no Windows"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60101,
-    "versionName": "6.1.1",
+    "versionCode": 60102,
+    "versionName": "6.1.2",
     "parts": [
-      "android/6.1.1/PlayerCreative.apk.part0"
+      "android/6.1.2/PlayerCreative.apk.part0"
     ],
     "size": 12082979,
-    "sha256": "6b3a4bfaed6f7d9128ea8322dec6596eeebff11d5831ebd9562f59d458d2e6bd"
+    "sha256": "38d846bd757d7fa725c9233f21a455f79a2ff3f1b4b9ae494037e7dec0b16f84"
   },
   "windows": {
-    "version": "6.1.1",
+    "version": "6.1.2",
     "parts": [
-      "windows/6.1.1/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.1/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.1/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.2/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.2/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.2/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 52697521,
-    "sha256": "ccf80d4a694cc00a09781acd050f1d01784d50397d571f98c603cdbd6d3c6301"
+    "size": 52704199,
+    "sha256": "74ce53dd790db6a01efcf67b7ee000e3f921c698e7d3a0777c3c88f8d295b1a8"
   }
 }
