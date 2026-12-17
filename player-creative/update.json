@@ -1,29 +1,28 @@
 {
   "app": "Player Creative",
-  "version": "6.1.5",
+  "version": "6.1.6",
   "date": "2026-12-18",
   "notes": [
-    "Músicas sem capa: sem ícone de imagem partida",
-    "Editar etiquetas e capa grava definitivamente no ficheiro"
+    "Ícone de Definições: engrenagem profissional"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60105,
-    "versionName": "6.1.5",
+    "versionCode": 60106,
+    "versionName": "6.1.6",
     "parts": [
-      "android/6.1.5/PlayerCreative.apk.part0"
+      "android/6.1.6/PlayerCreative.apk.part0"
     ],
     "size": 12128035,
-    "sha256": "21fffeafd7897476d8245a62196224b8c11c98142498ef380dda80027a2474b5"
+    "sha256": "81b257c867a69f1627a3cc2b3791d9898c2100233861645d3f53d1c1692f8085"
   },
   "windows": {
-    "version": "6.1.5",
+    "version": "6.1.6",
     "parts": [
-      "windows/6.1.5/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.5/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.5/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.6/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.6/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.6/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 52696530,
-    "sha256": "6bd2471777a8b43fecec82e80794c9fb8e67ccb30b356418ea851eee096110fd"
+    "size": 52691619,
+    "sha256": "a0006a785161280632af6de95d34faa8d33f8c916b0af1c8e7e2390b3210bc9e"
   }
 }
