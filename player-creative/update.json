@@ -1,28 +1,29 @@
 {
   "app": "Player Creative",
-  "version": "6.1.8",
+  "version": "6.1.9",
   "date": "2026-12-18",
   "notes": [
-    "Depois de atualizar, a aplicação volta a abrir sozinha"
+    "Vídeos no Android: imagem com cor, brilho e nitidez corretos (HDR incluído)",
+    "Conversões de vídeo com muito mais qualidade"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60108,
-    "versionName": "6.1.8",
+    "versionCode": 60109,
+    "versionName": "6.1.9",
     "parts": [
-      "android/6.1.8/PlayerCreative.apk.part0"
+      "android/6.1.9/PlayerCreative.apk.part0"
     ],
     "size": 12128035,
-    "sha256": "67c00c6445e45f32c8a3ace677951f8f7a059d5acbc806c221e36665b4e02ce6"
+    "sha256": "f3b33f535d7dec9609f592432e69b7e4a7af2d6ddc78f81bfdba585f7ad61b7d"
   },
   "windows": {
-    "version": "6.1.8",
+    "version": "6.1.9",
     "parts": [
-      "windows/6.1.8/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.8/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.8/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.9/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.9/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.9/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 52701428,
-    "sha256": "cc978b8d86386d94b79ea65a4877caca9c5476157d0842677ac1c3a57220e375"
+    "size": 52697220,
+    "sha256": "13a6edd8168297a7caa034f64d8b4533a68fc0271b1af7c193136fcb0ff41581"
   }
 }
