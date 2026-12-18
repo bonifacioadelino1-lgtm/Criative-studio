@@ -1,29 +1,29 @@
 {
   "app": "Player Creative",
-  "version": "6.1.11",
+  "version": "6.1.12",
   "date": "2026-12-18",
   "notes": [
-    "Windows: leitor sem dourado, só vidro transparente",
-    "Windows: volume compacto em quadradinhos"
+    "Windows: som e imagem dos vídeos sincronizados",
+    "Windows: vidro com um toque de azul"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60111,
-    "versionName": "6.1.11",
+    "versionCode": 60112,
+    "versionName": "6.1.12",
     "parts": [
-      "android/6.1.11/PlayerCreative.apk.part0"
+      "android/6.1.12/PlayerCreative.apk.part0"
     ],
     "size": 12132131,
-    "sha256": "c2c84d9032e0f1daf2e9dc27b167038bf9eac0af1c30ed45a24a35e32779008f"
+    "sha256": "896c348b53bb36ec1b6753c9f8ffc6fc371204537406c562db3ed36ba57d3001"
   },
   "windows": {
-    "version": "6.1.11",
+    "version": "6.1.12",
     "parts": [
-      "windows/6.1.11/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.11/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.11/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.12/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.12/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.12/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 52703412,
-    "sha256": "586f67d524536e1ad4733115164b3eb594fa838dc0dce21dc9deccd24369f0ba"
+    "size": 52695727,
+    "sha256": "bff46df51a793b184d7ac28ffb4407686a5cc0cdf562bdd3d4fa2e93188d1987"
   }
 }
