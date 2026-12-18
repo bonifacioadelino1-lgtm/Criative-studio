@@ -1,29 +1,28 @@
 {
   "app": "Player Creative",
-  "version": "6.1.12",
+  "version": "6.1.13",
   "date": "2026-12-18",
   "notes": [
-    "Windows: som e imagem dos vídeos sincronizados",
-    "Windows: vidro com um toque de azul"
+    "Windows: som e imagem dos vídeos sincronizados (som direto pelo leitor de vídeo)"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60112,
-    "versionName": "6.1.12",
+    "versionCode": 60113,
+    "versionName": "6.1.13",
     "parts": [
-      "android/6.1.12/PlayerCreative.apk.part0"
+      "android/6.1.13/PlayerCreative.apk.part0"
     ],
     "size": 12132131,
-    "sha256": "896c348b53bb36ec1b6753c9f8ffc6fc371204537406c562db3ed36ba57d3001"
+    "sha256": "340d6b764077f3feab0d2fe80054d32a2e0428c09507e4c94cf43b6bbf91c5e6"
   },
   "windows": {
-    "version": "6.1.12",
+    "version": "6.1.13",
     "parts": [
-      "windows/6.1.12/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.12/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.12/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.13/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.13/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.13/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 52695727,
-    "sha256": "bff46df51a793b184d7ac28ffb4407686a5cc0cdf562bdd3d4fa2e93188d1987"
+    "size": 52705043,
+    "sha256": "2056ec8284efbe46a4a929d10231b521bc094028904166eea766fd160a33262b"
   }
 }
