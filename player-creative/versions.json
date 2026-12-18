@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.11",
+    "date": "2026-12-18",
+    "notes": [
+      "Windows: leitor sem dourado, só vidro transparente",
+      "Windows: volume compacto em quadradinhos"
+    ]
+  },
+  {
     "version": "6.1.10",
     "date": "2026-12-18",
     "notes": [

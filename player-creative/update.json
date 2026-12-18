@@ -1,28 +1,29 @@
 {
   "app": "Player Creative",
-  "version": "6.1.10",
+  "version": "6.1.11",
   "date": "2026-12-18",
   "notes": [
-    "Avançar e recuar nos vídeos sem a imagem colar"
+    "Windows: leitor sem dourado, só vidro transparente",
+    "Windows: volume compacto em quadradinhos"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60110,
-    "versionName": "6.1.10",
+    "versionCode": 60111,
+    "versionName": "6.1.11",
     "parts": [
-      "android/6.1.10/PlayerCreative.apk.part0"
+      "android/6.1.11/PlayerCreative.apk.part0"
     ],
-    "size": 12128035,
-    "sha256": "1c0d347b734570b0486aa201d1c5f6006ddd8f22acccc41f03a77f8584c98632"
+    "size": 12132131,
+    "sha256": "c2c84d9032e0f1daf2e9dc27b167038bf9eac0af1c30ed45a24a35e32779008f"
   },
   "windows": {
-    "version": "6.1.10",
+    "version": "6.1.11",
     "parts": [
-      "windows/6.1.10/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.10/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.10/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.11/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.11/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.11/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 52694720,
-    "sha256": "22e42e7c4834106738293115a99258874ffd7765a48b1c8ed78505dfb3c6ea13"
+    "size": 52703412,
+    "sha256": "586f67d524536e1ad4733115164b3eb594fa838dc0dce21dc9deccd24369f0ba"
   }
 }
