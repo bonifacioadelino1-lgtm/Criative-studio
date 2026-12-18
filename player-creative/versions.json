@@ -1,5 +1,12 @@
 [
   {
+    "version": "6.1.10",
+    "date": "2026-12-18",
+    "notes": [
+      "Avançar e recuar nos vídeos sem a imagem colar"
+    ]
+  },
+  {
     "version": "6.1.9",
     "date": "2026-12-18",
     "notes": [

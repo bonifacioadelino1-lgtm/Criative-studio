@@ -1,29 +1,28 @@
 {
   "app": "Player Creative",
-  "version": "6.1.9",
+  "version": "6.1.10",
   "date": "2026-12-18",
   "notes": [
-    "Vídeos no Android: imagem com cor, brilho e nitidez corretos (HDR incluído)",
-    "Conversões de vídeo com muito mais qualidade"
+    "Avançar e recuar nos vídeos sem a imagem colar"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60109,
-    "versionName": "6.1.9",
+    "versionCode": 60110,
+    "versionName": "6.1.10",
     "parts": [
-      "android/6.1.9/PlayerCreative.apk.part0"
+      "android/6.1.10/PlayerCreative.apk.part0"
     ],
     "size": 12128035,
-    "sha256": "f3b33f535d7dec9609f592432e69b7e4a7af2d6ddc78f81bfdba585f7ad61b7d"
+    "sha256": "1c0d347b734570b0486aa201d1c5f6006ddd8f22acccc41f03a77f8584c98632"
   },
   "windows": {
-    "version": "6.1.9",
+    "version": "6.1.10",
     "parts": [
-      "windows/6.1.9/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.9/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.9/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.10/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.10/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.10/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 52697220,
-    "sha256": "13a6edd8168297a7caa034f64d8b4533a68fc0271b1af7c193136fcb0ff41581"
+    "size": 52694720,
+    "sha256": "22e42e7c4834106738293115a99258874ffd7765a48b1c8ed78505dfb3c6ea13"
   }
 }
