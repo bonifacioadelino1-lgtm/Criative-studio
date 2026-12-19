@@ -1,9 +1,9 @@
 {
   "app": "Player Creative",
-  "version": "6.1.30",
+  "version": "6.1.31",
   "date": "2026-12-19",
   "notes": [
-    "Corrigido: ao fechar o leitor, o som do vídeo continuava sozinho ou aparecia outra janela de vídeo"
+    "Clicar no vídeo traz o leitor para a frente das outras janelas"
   ],
   "urgent": false,
   "android": {
@@ -16,17 +16,17 @@
     "sha256": "46052d18d0c14fed0a4c5ceb20c352e3d6370d13250c652adddc2540e50b38d4"
   },
   "windows": {
-    "version": "6.1.30",
+    "version": "6.1.31",
     "parts": [
-      "windows/6.1.30/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.30/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.30/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.31/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.31/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.31/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61187077,
-    "sha256": "4ffe5c47e3ab6c3560698b733441edde0d9f93254c4004ec9106c3fa4e4fef34",
+    "size": 61177487,
+    "sha256": "30858eff3570da86b16eb08fb4b035f8c5472d56251fd38ce312936a3b5d8fa9",
     "date": "2026-12-19",
     "notes": [
-      "Corrigido: ao fechar o leitor, o som do vídeo continuava sozinho ou aparecia outra janela de vídeo"
+      "Clicar no vídeo traz o leitor para a frente das outras janelas"
     ],
     "urgent": false
   }

@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.31",
+    "date": "2026-12-19",
+    "notes": [
+      "Clicar no vídeo traz o leitor para a frente das outras janelas"
+    ],
+    "platform": "windows"
+  },
+  {
     "version": "6.1.30",
     "date": "2026-12-19",
     "notes": [
