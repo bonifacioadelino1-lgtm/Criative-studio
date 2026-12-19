@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.14",
+    "date": "2026-12-19",
+    "notes": [
+      "Funciona 100 por cento offline: sem pedidos automáticos à internet",
+      "Windows: corrigido o esgotamento de memória (erro 0xc000012d)"
+    ]
+  },
+  {
     "version": "6.1.13",
     "date": "2026-12-18",
     "notes": [

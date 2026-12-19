@@ -1,28 +1,29 @@
 {
   "app": "Player Creative",
-  "version": "6.1.13",
-  "date": "2026-12-18",
+  "version": "6.1.14",
+  "date": "2026-12-19",
   "notes": [
-    "Windows: som e imagem dos vídeos sincronizados (som direto pelo leitor de vídeo)"
+    "Funciona 100 por cento offline: sem pedidos automáticos à internet",
+    "Windows: corrigido o esgotamento de memória (erro 0xc000012d)"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60113,
-    "versionName": "6.1.13",
+    "versionCode": 60114,
+    "versionName": "6.1.14",
     "parts": [
-      "android/6.1.13/PlayerCreative.apk.part0"
+      "android/6.1.14/PlayerCreative.apk.part0"
     ],
     "size": 12132131,
-    "sha256": "340d6b764077f3feab0d2fe80054d32a2e0428c09507e4c94cf43b6bbf91c5e6"
+    "sha256": "cfaa051a795b394f1b21895a47a697d6d4f808c2a6710f7bfc1fb45e8e4c4775"
   },
   "windows": {
-    "version": "6.1.13",
+    "version": "6.1.14",
     "parts": [
-      "windows/6.1.13/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.13/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.13/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.14/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.14/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.14/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 52705043,
-    "sha256": "2056ec8284efbe46a4a929d10231b521bc094028904166eea766fd160a33262b"
+    "size": 52717483,
+    "sha256": "42a2907fa0b1876ca71510c5c1cd35d48d1ec1ac0754bfef4743bd17103c214e"
   }
 }
