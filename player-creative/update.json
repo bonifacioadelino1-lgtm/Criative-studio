@@ -1,29 +1,29 @@
 {
   "app": "Player Creative",
-  "version": "6.1.24",
+  "version": "6.1.25",
   "date": "2026-12-19",
   "notes": [
-    "Windows: abrir os menus (Média, Reprodução, Áudio, Vídeo…) já não esconde o vídeo",
-    "Windows: um clique pausa e volta a tocar; dois cliques abrem e fecham o ecrã inteiro"
+    "Windows: novo leitor de vídeo — o vídeo ocupa a janela toda",
+    "Windows: menus e controlos em faixas escuras que se escondem com o rato parado e voltam ao mexer o rato"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60124,
-    "versionName": "6.1.24",
+    "versionCode": 60125,
+    "versionName": "6.1.25",
     "parts": [
-      "android/6.1.24/PlayerCreative.apk.part0"
+      "android/6.1.25/PlayerCreative.apk.part0"
     ],
     "size": 12136227,
-    "sha256": "1238e857b2dda26e8bc9cf13bff5e77e7edb2960357820395364a2d091d38879"
+    "sha256": "3d270ebab12394665bb711afe907ceff9a056de2b3237e729016a2de949f14eb"
   },
   "windows": {
-    "version": "6.1.24",
+    "version": "6.1.25",
     "parts": [
-      "windows/6.1.24/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.24/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.24/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.25/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.25/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.25/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61179799,
-    "sha256": "77b8396fcb35fbe427fdf849ba1991476ae9af4a1c72ca49a30cc8b73dfcc3ce"
+    "size": 61176042,
+    "sha256": "e99e8989b3b6aa6163c9b2336794b95e31820d5baf249c30981737ae154ad67a"
   }
 }

@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.25",
+    "date": "2026-12-19",
+    "notes": [
+      "Windows: novo leitor de vídeo — o vídeo ocupa a janela toda",
+      "Windows: menus e controlos em faixas escuras que se escondem com o rato parado e voltam ao mexer o rato"
+    ]
+  },
+  {
     "version": "6.1.24",
     "date": "2026-12-19",
     "notes": [
