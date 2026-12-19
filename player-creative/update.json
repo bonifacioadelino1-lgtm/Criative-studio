@@ -1,30 +1,29 @@
 {
   "app": "Player Creative",
-  "version": "6.1.21",
+  "version": "6.1.22",
   "date": "2026-12-19",
   "notes": [
-    "Windows: corrigido o vídeo sem imagem (agora a imagem fica sempre por cima da área do leitor)",
-    "Windows: todos os formatos de vídeo (MP4, MKV, AVI, TS, WMV…) abrem diretamente no mesmo leitor",
-    "Windows: botão para abrir os vídeos sempre com o Player Creative"
+    "Windows: ecrã inteiro do leitor de vídeo volta a funcionar (duplo clique, tecla F, botão; ESC sai)",
+    "Windows: melhor qualidade de imagem (ampliação nítida e remoção de blocos em vídeos fracos)"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60121,
-    "versionName": "6.1.21",
+    "versionCode": 60122,
+    "versionName": "6.1.22",
     "parts": [
-      "android/6.1.21/PlayerCreative.apk.part0"
+      "android/6.1.22/PlayerCreative.apk.part0"
     ],
     "size": 12136227,
-    "sha256": "81f387682635970c34d9447e73bc2f886bad8c5206d694bca852ec4c4e83f909"
+    "sha256": "e738cd0508f4d38a0963174572efe50e75d4253416338ccf0c06aa03e831c800"
   },
   "windows": {
-    "version": "6.1.21",
+    "version": "6.1.22",
     "parts": [
-      "windows/6.1.21/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.21/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.21/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.22/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.22/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.22/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61178835,
-    "sha256": "92b65d5177d58858ac56730ef28567bd01f66f54f65efa811abdac9896f8c612"
+    "size": 61172862,
+    "sha256": "33b4e54e28f00087e09663c758b3ff367cb70e09963bd6b64fb76f51ca45f5c1"
   }
 }

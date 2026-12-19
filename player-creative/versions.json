@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.22",
+    "date": "2026-12-19",
+    "notes": [
+      "Windows: ecrã inteiro do leitor de vídeo volta a funcionar (duplo clique, tecla F, botão; ESC sai)",
+      "Windows: melhor qualidade de imagem (ampliação nítida e remoção de blocos em vídeos fracos)"
+    ]
+  },
+  {
     "version": "6.1.21",
     "date": "2026-12-19",
     "notes": [
