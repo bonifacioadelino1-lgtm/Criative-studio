@@ -1,10 +1,9 @@
 {
   "app": "Player Creative",
-  "version": "6.1.29",
+  "version": "6.1.30",
   "date": "2026-12-19",
   "notes": [
-    "Janela pequena: os menus (Média, Reprodução… Ajuda) escondem-se",
-    "Windows 11: rato em cima de Maximizar mostra as opções de dividir a janela (Ajustar)"
+    "Corrigido: ao fechar o leitor, o som do vídeo continuava sozinho ou aparecia outra janela de vídeo"
   ],
   "urgent": false,
   "android": {
@@ -17,18 +16,17 @@
     "sha256": "46052d18d0c14fed0a4c5ceb20c352e3d6370d13250c652adddc2540e50b38d4"
   },
   "windows": {
-    "version": "6.1.29",
+    "version": "6.1.30",
     "parts": [
-      "windows/6.1.29/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.29/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.29/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.30/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.30/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.30/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61172379,
-    "sha256": "d181a5607362d71bec53ca1ee2d74040c936994a81ba6dde96d6e31d3b837ab0",
+    "size": 61187077,
+    "sha256": "4ffe5c47e3ab6c3560698b733441edde0d9f93254c4004ec9106c3fa4e4fef34",
     "date": "2026-12-19",
     "notes": [
-      "Janela pequena: os menus (Média, Reprodução… Ajuda) escondem-se",
-      "Windows 11: rato em cima de Maximizar mostra as opções de dividir a janela (Ajustar)"
+      "Corrigido: ao fechar o leitor, o som do vídeo continuava sozinho ou aparecia outra janela de vídeo"
     ],
     "urgent": false
   }

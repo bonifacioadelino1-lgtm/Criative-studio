@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.30",
+    "date": "2026-12-19",
+    "notes": [
+      "Corrigido: ao fechar o leitor, o som do vídeo continuava sozinho ou aparecia outra janela de vídeo"
+    ],
+    "platform": "windows"
+  },
+  {
     "version": "6.1.29",
     "date": "2026-12-19",
     "notes": [
