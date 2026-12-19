@@ -1,5 +1,16 @@
 [
   {
+    "version": "6.1.28",
+    "date": "2026-12-19",
+    "notes": [
+      "Cantos redondos no vídeo, como a janela",
+      "A janela abre num tamanho médio; o botão maximizar põe-na grande",
+      "Removido o ecrã inteiro com 2 cliques (1 clique pausa e continua)",
+      "Biblioteca ajustada à janela pequena (menu lateral só com ícones)"
+    ],
+    "platform": "windows"
+  },
+  {
     "version": "6.1.27",
     "date": "2026-12-19",
     "notes": [

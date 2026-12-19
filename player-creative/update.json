@@ -1,9 +1,12 @@
 {
   "app": "Player Creative",
-  "version": "6.1.27",
+  "version": "6.1.28",
   "date": "2026-12-19",
   "notes": [
-    "Ecrã inteiro com 2 cliques sem piscar"
+    "Cantos redondos no vídeo, como a janela",
+    "A janela abre num tamanho médio; o botão maximizar põe-na grande",
+    "Removido o ecrã inteiro com 2 cliques (1 clique pausa e continua)",
+    "Biblioteca ajustada à janela pequena (menu lateral só com ícones)"
   ],
   "urgent": false,
   "android": {
@@ -16,17 +19,20 @@
     "sha256": "46052d18d0c14fed0a4c5ceb20c352e3d6370d13250c652adddc2540e50b38d4"
   },
   "windows": {
-    "version": "6.1.27",
+    "version": "6.1.28",
     "parts": [
-      "windows/6.1.27/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.27/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.27/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.28/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.28/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.28/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61166710,
-    "sha256": "183b72759d794ad90cfbd17ed02fae6f6b3111c73689b1f795e9b73816b915a0",
+    "size": 61180956,
+    "sha256": "d7c2481d00ca0411e61e3b124ee4ed508dc4f9ab0df5129365b483e9c6912375",
     "date": "2026-12-19",
     "notes": [
-      "Ecrã inteiro com 2 cliques sem piscar"
+      "Cantos redondos no vídeo, como a janela",
+      "A janela abre num tamanho médio; o botão maximizar põe-na grande",
+      "Removido o ecrã inteiro com 2 cliques (1 clique pausa e continua)",
+      "Biblioteca ajustada à janela pequena (menu lateral só com ícones)"
     ],
     "urgent": false
   }
