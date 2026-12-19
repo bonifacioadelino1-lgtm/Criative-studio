@@ -1,28 +1,30 @@
 {
   "app": "Player Creative",
-  "version": "6.1.18",
+  "version": "6.1.19",
   "date": "2026-12-19",
   "notes": [
-    "Windows: motor de vídeo mpv atualizado para a versão mais recente (0.40)"
+    "Windows: o vídeo fica sempre ajustado ao reduzir/aumentar a janela",
+    "Windows: volume mais estreito e discreto",
+    "Windows: removido o seletor de velocidade da barra"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60118,
-    "versionName": "6.1.18",
+    "versionCode": 60119,
+    "versionName": "6.1.19",
     "parts": [
-      "android/6.1.18/PlayerCreative.apk.part0"
+      "android/6.1.19/PlayerCreative.apk.part0"
     ],
     "size": 12136227,
-    "sha256": "9266af80de63a5e716ff4d30427009b871ea93d93590a24af4e425bfd5144218"
+    "sha256": "d38c932493d729b6734a9a7be8db45a19394abf341d1c01befdadbeac202db44"
   },
   "windows": {
-    "version": "6.1.18",
+    "version": "6.1.19",
     "parts": [
-      "windows/6.1.18/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.18/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.18/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.19/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.19/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.19/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61178697,
-    "sha256": "8a5a0e85f52472dff087f3bf177441814466fa634ff5eca69b8151ffdc9b90f6"
+    "size": 61173856,
+    "sha256": "a4b87a3173d1dd21cc344136a468d293ed0636c8e0b7819f3ca360b7b643c3fd"
   }
 }
