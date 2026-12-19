@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.27",
+    "date": "2026-12-19",
+    "notes": [
+      "Ecrã inteiro com 2 cliques sem piscar"
+    ],
+    "platform": "windows"
+  },
+  {
     "version": "6.1.26",
     "date": "2026-12-19",
     "notes": [

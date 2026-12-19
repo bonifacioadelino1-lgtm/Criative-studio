@@ -1,11 +1,9 @@
 {
   "app": "Player Creative",
-  "version": "6.1.26",
+  "version": "6.1.27",
   "date": "2026-12-19",
   "notes": [
-    "Windows: em ecrã inteiro voltam a aparecer as setas anterior/seguinte",
-    "Windows: ícones do menu lateral com cor e fundo sem as linhas quadradas",
-    "Windows: com a janela pequena, a lista da biblioteca fica com mais espaço"
+    "Ecrã inteiro com 2 cliques sem piscar"
   ],
   "urgent": false,
   "android": {
@@ -18,13 +16,18 @@
     "sha256": "46052d18d0c14fed0a4c5ceb20c352e3d6370d13250c652adddc2540e50b38d4"
   },
   "windows": {
-    "version": "6.1.26",
+    "version": "6.1.27",
     "parts": [
-      "windows/6.1.26/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.26/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.26/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.27/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.27/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.27/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61162356,
-    "sha256": "d75908742730c455f4672836f388d657ed216441773cc8b427c085f9c6af15b5"
+    "size": 61166710,
+    "sha256": "183b72759d794ad90cfbd17ed02fae6f6b3111c73689b1f795e9b73816b915a0",
+    "date": "2026-12-19",
+    "notes": [
+      "Ecrã inteiro com 2 cliques sem piscar"
+    ],
+    "urgent": false
   }
 }
