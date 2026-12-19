@@ -1,12 +1,10 @@
 {
   "app": "Player Creative",
-  "version": "6.1.28",
+  "version": "6.1.29",
   "date": "2026-12-19",
   "notes": [
-    "Cantos redondos no vídeo, como a janela",
-    "A janela abre num tamanho médio; o botão maximizar põe-na grande",
-    "Removido o ecrã inteiro com 2 cliques (1 clique pausa e continua)",
-    "Biblioteca ajustada à janela pequena (menu lateral só com ícones)"
+    "Janela pequena: os menus (Média, Reprodução… Ajuda) escondem-se",
+    "Windows 11: rato em cima de Maximizar mostra as opções de dividir a janela (Ajustar)"
   ],
   "urgent": false,
   "android": {
@@ -19,20 +17,18 @@
     "sha256": "46052d18d0c14fed0a4c5ceb20c352e3d6370d13250c652adddc2540e50b38d4"
   },
   "windows": {
-    "version": "6.1.28",
+    "version": "6.1.29",
     "parts": [
-      "windows/6.1.28/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.28/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.28/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.29/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.29/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.29/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61180956,
-    "sha256": "d7c2481d00ca0411e61e3b124ee4ed508dc4f9ab0df5129365b483e9c6912375",
+    "size": 61172379,
+    "sha256": "d181a5607362d71bec53ca1ee2d74040c936994a81ba6dde96d6e31d3b837ab0",
     "date": "2026-12-19",
     "notes": [
-      "Cantos redondos no vídeo, como a janela",
-      "A janela abre num tamanho médio; o botão maximizar põe-na grande",
-      "Removido o ecrã inteiro com 2 cliques (1 clique pausa e continua)",
-      "Biblioteca ajustada à janela pequena (menu lateral só com ícones)"
+      "Janela pequena: os menus (Média, Reprodução… Ajuda) escondem-se",
+      "Windows 11: rato em cima de Maximizar mostra as opções de dividir a janela (Ajustar)"
     ],
     "urgent": false
   }

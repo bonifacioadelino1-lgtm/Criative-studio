@@ -1,5 +1,14 @@
 [
   {
+    "version": "6.1.29",
+    "date": "2026-12-19",
+    "notes": [
+      "Janela pequena: os menus (Média, Reprodução… Ajuda) escondem-se",
+      "Windows 11: rato em cima de Maximizar mostra as opções de dividir a janela (Ajustar)"
+    ],
+    "platform": "windows"
+  },
+  {
     "version": "6.1.28",
     "date": "2026-12-19",
     "notes": [
