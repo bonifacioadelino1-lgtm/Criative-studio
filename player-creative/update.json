@@ -1,30 +1,29 @@
 {
   "app": "Player Creative",
-  "version": "6.1.23",
+  "version": "6.1.24",
   "date": "2026-12-19",
   "notes": [
-    "Windows: dois cliques no vídeo voltam a abrir e fechar o ecrã inteiro",
-    "Windows: em ecrã inteiro, mexer o rato mostra os controlos para sair (e ESC também sai)",
-    "Windows: removida a linha transparente que aparecia a subir sobre o vídeo"
+    "Windows: abrir os menus (Média, Reprodução, Áudio, Vídeo…) já não esconde o vídeo",
+    "Windows: um clique pausa e volta a tocar; dois cliques abrem e fecham o ecrã inteiro"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60123,
-    "versionName": "6.1.23",
+    "versionCode": 60124,
+    "versionName": "6.1.24",
     "parts": [
-      "android/6.1.23/PlayerCreative.apk.part0"
+      "android/6.1.24/PlayerCreative.apk.part0"
     ],
     "size": 12136227,
-    "sha256": "f175fd8a18c046c8968e13083e3cba9fd713cff97f898d2bfa7f01e6a4a7c832"
+    "sha256": "1238e857b2dda26e8bc9cf13bff5e77e7edb2960357820395364a2d091d38879"
   },
   "windows": {
-    "version": "6.1.23",
+    "version": "6.1.24",
     "parts": [
-      "windows/6.1.23/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.23/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.23/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.24/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.24/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.24/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61173401,
-    "sha256": "3275910e34b6b1dec26c90ba4a51c3c3c78bd81c487096f22a9443bb7a28bf3b"
+    "size": 61179799,
+    "sha256": "77b8396fcb35fbe427fdf849ba1991476ae9af4a1c72ca49a30cc8b73dfcc3ce"
   }
 }
