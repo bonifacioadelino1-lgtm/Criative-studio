@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.15",
+    "date": "2026-12-19",
+    "notes": [
+      "Interruptor: procurar atualizações sozinho",
+      "Menos memória nas listas (miniaturas leves)"
+    ]
+  },
+  {
     "version": "6.1.14",
     "date": "2026-12-19",
     "notes": [
