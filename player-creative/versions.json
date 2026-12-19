@@ -1,5 +1,12 @@
 [
   {
+    "version": "6.1.20",
+    "date": "2026-12-19",
+    "notes": [
+      "Windows: corrigido o vídeo que aparecia sem imagem (só som)"
+    ]
+  },
+  {
     "version": "6.1.19",
     "date": "2026-12-19",
     "notes": [
