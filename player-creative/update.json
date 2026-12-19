@@ -1,29 +1,30 @@
 {
   "app": "Player Creative",
-  "version": "6.1.25",
+  "version": "6.1.26",
   "date": "2026-12-19",
   "notes": [
-    "Windows: novo leitor de vídeo — o vídeo ocupa a janela toda",
-    "Windows: menus e controlos em faixas escuras que se escondem com o rato parado e voltam ao mexer o rato"
+    "Windows: em ecrã inteiro voltam a aparecer as setas anterior/seguinte",
+    "Windows: ícones do menu lateral com cor e fundo sem as linhas quadradas",
+    "Windows: com a janela pequena, a lista da biblioteca fica com mais espaço"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60125,
-    "versionName": "6.1.25",
+    "versionCode": 60126,
+    "versionName": "6.1.26",
     "parts": [
-      "android/6.1.25/PlayerCreative.apk.part0"
+      "android/6.1.26/PlayerCreative.apk.part0"
     ],
-    "size": 12136227,
-    "sha256": "3d270ebab12394665bb711afe907ceff9a056de2b3237e729016a2de949f14eb"
+    "size": 12140323,
+    "sha256": "46052d18d0c14fed0a4c5ceb20c352e3d6370d13250c652adddc2540e50b38d4"
   },
   "windows": {
-    "version": "6.1.25",
+    "version": "6.1.26",
     "parts": [
-      "windows/6.1.25/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.25/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.25/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.26/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.26/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.26/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61176042,
-    "sha256": "e99e8989b3b6aa6163c9b2336794b95e31820d5baf249c30981737ae154ad67a"
+    "size": 61162356,
+    "sha256": "d75908742730c455f4672836f388d657ed216441773cc8b427c085f9c6af15b5"
   }
 }

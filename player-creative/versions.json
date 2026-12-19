@@ -1,5 +1,14 @@
 [
   {
+    "version": "6.1.26",
+    "date": "2026-12-19",
+    "notes": [
+      "Windows: em ecrã inteiro voltam a aparecer as setas anterior/seguinte",
+      "Windows: ícones do menu lateral com cor e fundo sem as linhas quadradas",
+      "Windows: com a janela pequena, a lista da biblioteca fica com mais espaço"
+    ]
+  },
+  {
     "version": "6.1.25",
     "date": "2026-12-19",
     "notes": [
