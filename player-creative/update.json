@@ -1,29 +1,30 @@
 {
   "app": "Player Creative",
-  "version": "6.1.22",
+  "version": "6.1.23",
   "date": "2026-12-19",
   "notes": [
-    "Windows: ecrã inteiro do leitor de vídeo volta a funcionar (duplo clique, tecla F, botão; ESC sai)",
-    "Windows: melhor qualidade de imagem (ampliação nítida e remoção de blocos em vídeos fracos)"
+    "Windows: dois cliques no vídeo voltam a abrir e fechar o ecrã inteiro",
+    "Windows: em ecrã inteiro, mexer o rato mostra os controlos para sair (e ESC também sai)",
+    "Windows: removida a linha transparente que aparecia a subir sobre o vídeo"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60122,
-    "versionName": "6.1.22",
+    "versionCode": 60123,
+    "versionName": "6.1.23",
     "parts": [
-      "android/6.1.22/PlayerCreative.apk.part0"
+      "android/6.1.23/PlayerCreative.apk.part0"
     ],
     "size": 12136227,
-    "sha256": "e738cd0508f4d38a0963174572efe50e75d4253416338ccf0c06aa03e831c800"
+    "sha256": "f175fd8a18c046c8968e13083e3cba9fd713cff97f898d2bfa7f01e6a4a7c832"
   },
   "windows": {
-    "version": "6.1.22",
+    "version": "6.1.23",
     "parts": [
-      "windows/6.1.22/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.22/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.22/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.23/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.23/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.23/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61172862,
-    "sha256": "33b4e54e28f00087e09663c758b3ff367cb70e09963bd6b64fb76f51ca45f5c1"
+    "size": 61173401,
+    "sha256": "3275910e34b6b1dec26c90ba4a51c3c3c78bd81c487096f22a9443bb7a28bf3b"
   }
 }

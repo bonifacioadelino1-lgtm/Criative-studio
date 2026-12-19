@@ -1,5 +1,14 @@
 [
   {
+    "version": "6.1.23",
+    "date": "2026-12-19",
+    "notes": [
+      "Windows: dois cliques no vídeo voltam a abrir e fechar o ecrã inteiro",
+      "Windows: em ecrã inteiro, mexer o rato mostra os controlos para sair (e ESC também sai)",
+      "Windows: removida a linha transparente que aparecia a subir sobre o vídeo"
+    ]
+  },
+  {
     "version": "6.1.22",
     "date": "2026-12-19",
     "notes": [
