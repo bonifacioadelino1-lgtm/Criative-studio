@@ -1,29 +1,29 @@
 {
   "app": "Player Creative",
-  "version": "6.1.15",
+  "version": "6.1.16",
   "date": "2026-12-19",
   "notes": [
-    "Interruptor: procurar atualizações sozinho",
-    "Menos memória nas listas (miniaturas leves)"
+    "Windows: novo motor de vídeo (mpv) — AVI, WMV, MKV e outros tocam sem conversão"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60115,
-    "versionName": "6.1.15",
+    "versionCode": 60116,
+    "versionName": "6.1.16",
     "parts": [
-      "android/6.1.15/PlayerCreative.apk.part0"
+      "android/6.1.16/PlayerCreative.apk.part0"
     ],
-    "size": 12132131,
-    "sha256": "59b362019d85fa649227f8079d516f8e96ffa71f4dd0582264942a755af8e5a2"
+    "size": 12136227,
+    "sha256": "2fac7d3ca8b0f52ebbc0b1615ee0860ae5e75570cce39ab9ab495f5db4b77a43"
   },
   "windows": {
-    "version": "6.1.15",
+    "version": "6.1.16",
     "parts": [
-      "windows/6.1.15/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.15/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.15/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.16/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.16/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.16/PlayerCreative-Setup.exe.part2",
+      "windows/6.1.16/PlayerCreative-Setup.exe.part3"
     ],
-    "size": 52697607,
-    "sha256": "a379d2889b28fa302d753afed3cc9df3d78f2ca6e999e276370ce7aa6d147db9"
+    "size": 72661020,
+    "sha256": "684c48e1b094440037e78c67a2f22c664808481d25d6502fef85f8f6a5ffa10c"
   }
 }

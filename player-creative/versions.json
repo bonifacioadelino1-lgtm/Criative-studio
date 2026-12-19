@@ -1,5 +1,12 @@
 [
   {
+    "version": "6.1.16",
+    "date": "2026-12-19",
+    "notes": [
+      "Windows: novo motor de vídeo (mpv) — AVI, WMV, MKV e outros tocam sem conversão"
+    ]
+  },
+  {
     "version": "6.1.15",
     "date": "2026-12-19",
     "notes": [
