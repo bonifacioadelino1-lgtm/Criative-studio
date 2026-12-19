@@ -1,5 +1,12 @@
 [
   {
+    "version": "6.1.18",
+    "date": "2026-12-19",
+    "notes": [
+      "Windows: motor de vídeo mpv atualizado para a versão mais recente (0.40)"
+    ]
+  },
+  {
     "version": "6.1.17",
     "date": "2026-12-19",
     "notes": [
