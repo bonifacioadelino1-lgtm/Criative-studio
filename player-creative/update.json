@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.52",
+  "version": "6.1.53",
   "date": "2026-12-20",
   "notes": [
-    "Capa do leitor de áudio já não pisca ao mudar de música: a capa nova só aparece depois de estar pronta, por baixo da antiga, que depois desaparece suavemente (leitor, ecrã principal e barra de baixo)"
+    "Capa do leitor em ecrã inteiro volta a seguir o batimento da música"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60152,
-    "versionName": "6.1.52",
+    "versionCode": 60153,
+    "versionName": "6.1.53",
     "parts": [
-      "android/6.1.52/PlayerCreative.apk.part0"
+      "android/6.1.53/PlayerCreative.apk.part0"
     ],
     "size": 12189475,
-    "sha256": "cfd45bc0fdd14b0a8ab9a358fea47cd43c0a67ce8a158f71d2c6a40dd6a78ea5",
+    "sha256": "85b94e66e4ebfaebdb3a701a8e7e33f85b9023f5c44d8f9853fbf0121336dc4e",
     "date": "2026-12-20",
     "notes": [
-      "Capa do leitor de áudio já não pisca ao mudar de música: a capa nova só aparece depois de estar pronta, por baixo da antiga, que depois desaparece suavemente (leitor, ecrã principal e barra de baixo)"
+      "Capa do leitor em ecrã inteiro volta a seguir o batimento da música"
     ],
     "urgent": false
   },

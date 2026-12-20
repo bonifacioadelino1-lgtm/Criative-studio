@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.53",
+    "date": "2026-12-20",
+    "notes": [
+      "Capa do leitor em ecrã inteiro volta a seguir o batimento da música"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.52",
     "date": "2026-12-20",
     "notes": [
