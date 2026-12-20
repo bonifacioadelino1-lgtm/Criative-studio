@@ -1,9 +1,10 @@
 {
   "app": "Player Creative",
-  "version": "6.1.42",
+  "version": "6.1.43",
   "date": "2026-12-20",
   "notes": [
-    "Leitor de vídeo: a animação das lombas à volta do botão play volta a mexer ao ritmo"
+    "Rodar a roda do rato sobre o vídeo já não faz aparecer as barras",
+    "O volume aparece no meio do ecrã, grande e com barra"
   ],
   "urgent": false,
   "android": {
@@ -21,17 +22,18 @@
     "urgent": false
   },
   "windows": {
-    "version": "6.1.42",
+    "version": "6.1.43",
     "parts": [
-      "windows/6.1.42/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.42/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.42/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.43/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.43/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.43/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61181312,
-    "sha256": "497fc6f2f16810b6f0b004636066169a17fa4f3e6bf7ea507de4e91b1443e3ee",
+    "size": 61183802,
+    "sha256": "1eea4ba0378792e92ce7dd5f5c3225730f96a47c8e9e8782d3313b03ef74d147",
     "date": "2026-12-20",
     "notes": [
-      "Leitor de vídeo: a animação das lombas à volta do botão play volta a mexer ao ritmo"
+      "Rodar a roda do rato sobre o vídeo já não faz aparecer as barras",
+      "O volume aparece no meio do ecrã, grande e com barra"
     ],
     "urgent": false
   }
