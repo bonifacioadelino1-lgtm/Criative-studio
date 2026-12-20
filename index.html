@@ -270,7 +270,7 @@ footer a { text-decoration: none; } footer a:hover { color: var(--text); }
   <div class="panel" role="tabpanel" id="p-edit" aria-labelledby="t-edit">
     <figure><img src="assets/editor-desktop.webp" alt="Linha do tempo do Creative Studio com pistas de texto, vídeo e áudio" width="1600" height="978"></figure>
     <div><h3>Uma linha do tempo a sério</h3><p>Monta o vídeo com várias pistas, corta onde quiseres e anima qualquer propriedade.</p>
-      <ul><li><b>Cortar e aparar</b> com a lâmina, atalhos de teclado ou um toque</li><li><b>Keyframes</b> em escala, posição, rotação, opacidade e efeitos</li><li><b>Velocidade</b> de 0,1× a 16× com curvas suaves</li><li><b>Transições</b>, máscaras, stickers e formas</li></ul></div>
+      <ul><li><b>Cortar e aparar</b> com a lâmina, atalhos de teclado ou um toque</li><li><b>Keyframes</b> em escala, posição, rotação, opacidade e efeitos</li><li><b>Velocidade</b> de 0,1× a 16× com curvas suaves</li><li><b>260 transições</b> com direção, espelho, zoom e rotação; máscaras, stickers e formas</li></ul></div>
   </div>
   <div class="panel" role="tabpanel" id="p-key" aria-labelledby="t-key" hidden>
     <figure><img src="assets/chroma-desktop.webp" alt="Painel de chroma key com geração e limpeza da máscara" width="1600" height="978" loading="lazy"></figure>
@@ -320,7 +320,8 @@ footer a { text-decoration: none; } footer a:hover { color: var(--text); }
 <section><div class="wrap">
   <h2>E ainda</h2>
   <div class="all">
-    <div><h3>Efeitos visuais</h3><p>Filtros, ajustes de cor, desfoque, brilho, VHS, glitch e muito mais, com pré-visualização real.</p></div>
+    <div><h3>250 efeitos visuais</h3><p>Película, anamórfica, halação, VHS, glitch, rasto de movimento e muito mais, com pré-visualização real.</p></div>
+    <div><h3>260 transições</h3><p>Cinematográficas, câmara, deslizar, zoom e glitch, com Favoritos, Recentes e 20 categorias.</p></div>
     <div><h3>Mudar a voz</h3><p>Robô, monstro, hélio, rádio, eco e outros efeitos de voz.</p></div>
     <div><h3>Batidas</h3><p>Deteta o ritmo da música e encaixa os cortes nas batidas.</p></div>
     <div><h3>Projetos seguros</h3><p>Guardado automático, recuperação depois de falhas e localizar ficheiros movidos.</p></div>
@@ -373,17 +374,17 @@ footer a { text-decoration: none; } footer a:hover { color: var(--text); }
   <div>
     <a class="ver" href="#l-versoes">Nova versão <strong class="lv">—</strong> disponível</a>
     <h1>Música e vídeo <span class="gold-grad">sem internet</span>, no telemóvel e no computador.</h1>
-    <p class="lede">Player Creative é um leitor de áudio e vídeo para Android e Windows: biblioteca organizada, equalizador de 10 bandas, letras, mini player com Dynamic Spot e quase todos os formatos de música e vídeo.</p>
+    <p class="lede">Player Creative é um leitor de áudio e vídeo para Android e Windows: abre MP4, MKV, AVI, TS e quase todos os formatos sem escolher nada, com biblioteca organizada, equalizador de 10 bandas, letras automáticas, ilha dinâmica e mini player.</p>
     <div class="cta" id="l-cta"></div>
     <div class="dl" id="l-dl" role="status" aria-live="polite"><strong class="dl-title">A descarregar</strong><div class="meter"><i></i></div><div class="row"><span class="dl-msg">A preparar</span><span class="dl-pct">0%</span></div></div>
     <ul class="facts"><li>Grátis e sem anúncios</li><li>Funciona sem internet</li><li>Atualiza-se sozinho</li></ul>
   </div>
-  <figure class="shot"><img src="assets/pc-leitor-desktop.webp" alt="Player Creative no Windows a tocar uma música, com a barra de volume em escada" width="1600" height="978"></figure>
+  <figure class="shot"><img src="assets/pc-leitor-desktop.webp" alt="Player Creative no Windows a tocar a música Te Amo, de Bonifácio Dickson" width="1600" height="978"></figure>
 </div>
 <div class="strip"><div class="wrap">
-  <div><b>Android</b><span>Leitor de áudio para o telemóvel</span></div>
-  <div><b>Windows</b><span>Leitor de vídeo e áudio + mini player</span></div>
-  <div><b>Todos os formatos</b><span>MP3, FLAC, WAV, AAC, OGG, MKV, MP4…</span></div>
+  <div><b>Android</b><span>Leitor de áudio e vídeo para o telemóvel</span></div>
+  <div><b>Windows</b><span>Leitor de vídeo (motor mpv) e áudio + mini player</span></div>
+  <div><b>Todos os formatos</b><span>MP3, FLAC, WAV, AAC, OGG, MP4, MKV, AVI, TS…</span></div>
   <div><b>Os teus ficheiros</b><span>Nada é enviado para servidores</span></div>
 </div></div>
 </header>
@@ -392,14 +393,20 @@ footer a { text-decoration: none; } footer a:hover { color: var(--text); }
   <div class="tour-head"><div><h2>Um leitor completo, simples de usar</h2><p class="lede">Escolhe uma área para ver como funciona no computador.</p></div></div>
   <div class="tabs" aria-label="Funcionalidades do leitor">
     <button type="button" data-ltab="lp-leitor" aria-pressed="true">Leitor</button>
+    <button type="button" data-ltab="lp-video" aria-pressed="false">Vídeo</button>
     <button type="button" data-ltab="lp-lib" aria-pressed="false">Biblioteca</button>
     <button type="button" data-ltab="lp-eq" aria-pressed="false">Equalizador</button>
     <button type="button" data-ltab="lp-mini" aria-pressed="false">Mini player</button>
   </div>
   <div class="panel" id="lp-leitor">
-    <figure><img src="assets/pc-leitor-desktop.webp" alt="Leitor dourado com a capa, o formato do ficheiro e o volume em escada" width="1600" height="978" loading="lazy"></figure>
-    <div><h3>O leitor de vídeo e áudio</h3><p>Visual dourado, capa em destaque e tudo à mão na barra de baixo.</p>
-      <ul><li><b>Volume em escada</b> como no VLC, até 125 %</li><li><b>Vídeo</b> em ecrã inteiro, legendas e várias faixas de áudio</li><li><b>Formato e qualidade</b> do ficheiro sempre à vista</li><li><b>Clicar no título</b> salta entre o leitor e a biblioteca</li></ul></div>
+    <figure><img src="assets/pc-leitor-desktop.webp" alt="Leitor de áudio com a capa da música Te Amo, a linha de reprodução com lombas e o volume compacto" width="1600" height="978" loading="lazy"></figure>
+    <div><h3>O leitor de áudio</h3><p>Capa em destaque, animações que seguem a música e tudo à mão na barra de baixo.</p>
+      <ul><li><b>Linha de reprodução com lombas</b> que mostra a forma da música</li><li><b>Volume compacto</b> e preciso, até 125 %</li><li><b>Formato e qualidade</b> do ficheiro sempre à vista</li><li><b>Letras automáticas</b>, sem avisos: se não houver, a procura para sozinha</li></ul></div>
+  </div>
+  <div class="panel" id="lp-video" hidden>
+    <figure><img src="assets/pc-video-desktop.webp" alt="Leitor de vídeo do Player Creative no Windows" width="1600" height="978" loading="lazy"></figure>
+    <div><h3>O leitor de vídeo</h3><p>Com o motor mpv (o mesmo de leitores profissionais), abre qualquer vídeo sem conversões.</p>
+      <ul><li><b>MP4, MKV, AVI, TS, WMV, MOV</b> e muito mais, com descodificação pela placa gráfica</li><li><b>O vídeo ocupa a janela</b>: os menus e controlos escondem-se com o rato parado</li><li><b>Legendas e várias faixas de áudio</b></li><li><b>Janela redonda e ajustável</b>, maximizar e ecrã inteiro; no Windows 11, os esquemas de Ajustar</li></ul></div>
   </div>
   <div class="panel" id="lp-lib" hidden>
     <figure><img src="assets/pc-biblioteca-desktop.webp" alt="Biblioteca de músicas do Player Creative" width="1600" height="978" loading="lazy"></figure>
@@ -409,7 +416,7 @@ footer a { text-decoration: none; } footer a:hover { color: var(--text); }
   <div class="panel" id="lp-eq" hidden>
     <figure><img src="assets/pc-eq-desktop.webp" alt="Equalizador gráfico de 10 bandas" width="1600" height="978" loading="lazy"></figure>
     <div><h3>Som à tua medida</h3><p>Equalizador de 10 bandas com predefinições e controlos de som.</p>
-      <ul><li><b>Rock, Pop, Jazz, Graves+</b> e outras predefinições</li><li><b>Graves, agudos e balanço</b></li><li><b>Transição entre músicas</b> (crossfade) e reprodução sem intervalos</li><li><b>Normalização</b> para músicas com volumes diferentes</li></ul></div>
+      <ul><li><b>Rock, Pop, Jazz, Graves+</b> e outras predefinições</li><li><b>Graves, agudos e balanço</b> estéreo</li><li><b>Transição cruzada</b> (crossfade) e reprodução sem intervalos</li><li><b>Normalização</b> para músicas com volumes diferentes</li></ul></div>
   </div>
   <div class="panel" id="lp-mini" hidden>
     <figure><img src="assets/pc-mini-desktop.webp" alt="Mini player e Dynamic Spot no ambiente de trabalho" width="1600" height="978" loading="lazy"></figure>
@@ -420,19 +427,20 @@ footer a { text-decoration: none; } footer a:hover { color: var(--text); }
 
 <section class="phone-sec" id="l-telemovel"><div class="wrap phone-grid">
   <div>
-    <h2>O leitor de áudio no teu telemóvel</h2>
-    <p class="lede">No Android, a música do telemóvel aparece sozinha. Toca com o ecrã desligado e controla tudo a partir da notificação.</p>
+    <h2>O leitor de áudio e vídeo no teu telemóvel</h2>
+    <p class="lede">No Android, as músicas e os vídeos do telemóvel aparecem sozinhos. Toca com o ecrã desligado e controla tudo a partir da notificação.</p>
     <ul class="list">
-      <li><span class="ic" aria-hidden="true">🎧</span><div><b>Leitor em ecrã inteiro</b><span>Capa, letras, fila e animações que seguem a música.</span></div></li>
-      <li><span class="ic" aria-hidden="true">🏝️</span><div><b>Ilha dinâmica</b><span>Uma cápsula no cimo do ecrã com a música a tocar.</span></div></li>
-      <li><span class="ic" aria-hidden="true">🎚️</span><div><b>Equalizador de 10 bandas</b><span>E transição suave entre músicas.</span></div></li>
-      <li><span class="ic" aria-hidden="true">📱</span><div><b>Widgets</b><span>Cinco widgets para o ecrã inicial.</span></div></li>
+      <li><span class="ic" aria-hidden="true">🎧</span><div><b>Leitor de música em ecrã inteiro</b><span>Capa, letras, fila e animações que seguem a música.</span></div></li>
+      <li><span class="ic" aria-hidden="true">🎬</span><div><b>Leitor de vídeo</b><span>Descodificação pelo telemóvel, gestos de brilho e volume, legendas, "Só áudio" e janela flutuante.</span></div></li>
+      <li><span class="ic" aria-hidden="true">🏝️</span><div><b>Ilha dinâmica</b><span>Uma cápsula no cimo do ecrã com a música a tocar, ajustável e com demonstração.</span></div></li>
+      <li><span class="ic" aria-hidden="true">🎚️</span><div><b>Equalizador de 10 bandas</b><span>Graves, agudos e balanço em botões de roda que não se mexem sem querer.</span></div></li>
+      <li><span class="ic" aria-hidden="true">📱</span><div><b>Widgets</b><span>Cinco widgets para o ecrã inicial, que seguem o tema da aplicação.</span></div></li>
     </ul>
   </div>
   <div class="phones">
-    <img src="assets/pc-home-mobile.webp" alt="Músicas no Player Creative para Android" width="600" height="1298" loading="lazy">
-    <img src="assets/pc-player-mobile.webp" alt="Leitor em ecrã inteiro no Android" width="600" height="1298" loading="lazy">
-    <img src="assets/pc-eq-mobile.webp" alt="Equalizador no Android" width="600" height="1298" loading="lazy">
+    <img src="assets/pc-home-mobile.webp" alt="Músicas no Player Creative para Android, a tocar Te Amo" width="600" height="1299" loading="lazy">
+    <img src="assets/pc-player-mobile.webp" alt="Leitor de música em ecrã inteiro no Android, com a capa de Te Amo" width="600" height="1299" loading="lazy">
+    <img src="assets/pc-video-mobile.webp" alt="Leitor de vídeo no Android" width="600" height="1299" loading="lazy">
   </div>
 </div></section>
 
@@ -440,10 +448,10 @@ footer a { text-decoration: none; } footer a:hover { color: var(--text); }
   <h2>E ainda</h2>
   <div class="all">
     <div><h3>Quase todos os formatos</h3><p>Os ficheiros que o sistema não toca são convertidos sozinhos, uma vez, e ficam guardados.</p></div>
-    <div><h3>Letras das músicas</h3><p>Letras sincronizadas que acompanham a música (opcional, com internet).</p></div>
+    <div><h3>Letras das músicas</h3><p>Procuradas sozinhas e sem avisos; se não houver letra, a procura para.</p></div>
     <div><h3>Capas e etiquetas</h3><p>Muda a capa, o título e o artista de qualquer música.</p></div>
     <div><h3>Temporizador</h3><p>Para a música sozinho ao fim de um tempo ou no fim da faixa.</p></div>
-    <div><h3>Volume a 100 %</h3><p>Som completo por omissão, como em qualquer leitor profissional.</p></div>
+    <div><h3>Tempo de reprodução</h3><p>Vê quanto tempo de música ouviste hoje (no Android); recomeça à meia-noite.</p></div>
     <div><h3>Atualizações sozinhas</h3><p>Avisa quando há versão nova e atualiza-se com um toque.</p></div>
   </div>
 </div></section>
@@ -479,7 +487,7 @@ footer a { text-decoration: none; } footer a:hover { color: var(--text); }
     <details><summary>Quanto custa?</summary><p>Nada. O Player Creative é grátis e não tem anúncios.</p></details>
     <details><summary>Preciso de internet?</summary><p>Não. A música e os vídeos tocam sem internet. Só as letras das músicas e as atualizações usam a internet.</p></details>
     <details><summary>Como recebo as atualizações?</summary><p>O leitor verifica sozinho. Quando há uma versão nova, mostra as novidades e o botão "Atualizar agora". As tuas músicas, listas e definições ficam como estão.</p></details>
-    <details><summary>Que diferença há entre o telemóvel e o computador?</summary><p>No Android é um leitor de áudio (música do telemóvel, ilha dinâmica, widgets). No Windows é um leitor de vídeo e áudio, com biblioteca completa e o Mini Player para música.</p></details>
+    <details><summary>Que diferença há entre o telemóvel e o computador?</summary><p>Os dois tocam música e vídeo. No Android tens a música e os vídeos do telemóvel, a ilha dinâmica e os widgets. No Windows tens o motor de vídeo mpv, a biblioteca completa e o Mini Player para música.</p></details>
     <details><summary>Porque aparece um aviso ao instalar?</summary><p>Porque o leitor não vem da Play Store nem da Microsoft Store. É normal: no Android permite a instalação; no Windows escolhe "Executar mesmo assim".</p></details>
     <details><summary>Onde ficam as minhas músicas?</summary><p>No teu aparelho. O Player Creative não envia músicas, vídeos nem listas para servidores.</p></details>
   </div>
@@ -618,14 +626,14 @@ footer a { text-decoration: none; } footer a:hover { color: var(--text); }
   const ua = navigator.userAgent, isAndroid = /Android/i.test(ua), isWin = /Windows/i.test(ua);
   const ICON = { apk: '<svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18a.38.38 0 00-.66-.38l-1.86 3.22a11.5 11.5 0 00-9.84 0L5.22 5.92a.38.38 0 10-.66.38L6.4 9.48A10.8 10.8 0 001 18h22a10.8 10.8 0 00-5.4-8.52zM7 15.25a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5zm10 0a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5z"/></svg>', exe: '<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5l7.4-1v7.1H3V5.5zm0 13l7.4 1v-7H3v6zm8.3 1.1L21 21v-8.4h-9.7v7zM11.3 4.4v7.2H21V3l-9.7 1.4z"/></svg>' };
   const order = isWin && !isAndroid ? ['exe', 'apk'] : ['apk', 'exe'];
-  $('#l-cta').innerHTML = order.map((k, i) => `<button class="btn ${i ? 'alt' : 'main'}" data-ldl="${k}">${ICON[k]}<span class="two">${k === 'apk' ? 'Descarregar para o telemóvel' : 'Descarregar para o computador'}<small class="ls-${k}">${k === 'apk' ? 'Android · leitor de áudio' : 'Windows · leitor de vídeo e áudio'}</small></span></button>`).join('');
+  $('#l-cta').innerHTML = order.map((k, i) => `<button class="btn ${i ? 'alt' : 'main'}" data-ldl="${k}">${ICON[k]}<span class="two">${k === 'apk' ? 'Descarregar para o telemóvel' : 'Descarregar para o computador'}<small class="ls-${k}">${k === 'apk' ? 'Android · leitor de áudio e vídeo' : 'Windows · leitor de vídeo e áudio'}</small></span></button>`).join('');
   let feed = null;
   const fmtDate = d => (d ? new Date(d).toLocaleDateString('pt-PT', { day: 'numeric', month: 'long', year: 'numeric' }) : '');
   const esc = t => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;');
   const renderVersions = list => {
     const box = $('#l-versions');
     const render = all => {
-      box.innerHTML = (all ? list : list.slice(0, 4)).map((v, i) => `<article><h3>Versão ${esc(v.version)}${i === 0 ? '<span class="now">Atual</span>' : ''}<time>${fmtDate(v.date)}</time></h3><ul>${(v.notes || []).map(n => `<li>${esc(n)}</li>`).join('')}</ul></article>`).join('')
+      box.innerHTML = (all ? list : list.slice(0, 4)).map((v, i) => `<article><h3>Versão ${esc(v.version)}${i === 0 ? '<span class="now">Atual</span>' : ''}${v.platform === 'windows' ? '<span class="now" style="opacity:.8">Windows</span>' : v.platform === 'android' ? '<span class="now" style="opacity:.8">Android</span>' : ''}<time>${fmtDate(v.date)}</time></h3><ul>${(v.notes || []).map(n => `<li>${esc(n)}</li>`).join('')}</ul></article>`).join('')
         + (!all && list.length > 4 ? '<button class="more" type="button">Ver versões anteriores</button>' : '');
       $('.more', box)?.addEventListener('click', () => render(true));
     };
