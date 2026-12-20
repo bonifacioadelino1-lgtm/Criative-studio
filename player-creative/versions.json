@@ -1,5 +1,14 @@
 [
   {
+    "version": "6.1.48",
+    "date": "2026-12-20",
+    "notes": [
+      "Deslizar a capa: dedo da direita para a esquerda = música seguinte; da esquerda para a direita = música anterior",
+      "Transição da capa ao deslizar mais suave: a capa nova fica no lugar sem ir e voltar"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.47",
     "date": "2026-12-20",
     "notes": [

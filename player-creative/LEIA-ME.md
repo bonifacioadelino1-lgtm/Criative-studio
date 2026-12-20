@@ -3,7 +3,7 @@
 Esta pasta só guarda as atualizações do Player Creative (Windows e Android).
 As aplicações leem `update.json`. Não apagar nem mudar o nome desta pasta.
 
-Versão atual: **6.1.47** (2026-12-20)
+Versão atual: **6.1.48** (2026-12-20)
 
-- Pasta segura: bloqueia-se sozinha logo que sai dela (seta ou botão de voltar) ou da aplicação; ao entrar de novo pede o PIN ou a impressão digital
-- Pasta segura: botão Bloquear retirado; Trocar PIN fica nas opções (engrenagem)
+- Deslizar a capa: dedo da direita para a esquerda = música seguinte; da esquerda para a direita = música anterior
+- Transição da capa ao deslizar mais suave: a capa nova fica no lugar sem ir e voltar

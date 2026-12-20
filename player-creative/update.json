@@ -1,24 +1,24 @@
 {
   "app": "Player Creative",
-  "version": "6.1.47",
+  "version": "6.1.48",
   "date": "2026-12-20",
   "notes": [
-    "Pasta segura: bloqueia-se sozinha logo que sai dela (seta ou botão de voltar) ou da aplicação; ao entrar de novo pede o PIN ou a impressão digital",
-    "Pasta segura: botão Bloquear retirado; Trocar PIN fica nas opções (engrenagem)"
+    "Deslizar a capa: dedo da direita para a esquerda = música seguinte; da esquerda para a direita = música anterior",
+    "Transição da capa ao deslizar mais suave: a capa nova fica no lugar sem ir e voltar"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60147,
-    "versionName": "6.1.47",
+    "versionCode": 60148,
+    "versionName": "6.1.48",
     "parts": [
-      "android/6.1.47/PlayerCreative.apk.part0"
+      "android/6.1.48/PlayerCreative.apk.part0"
     ],
     "size": 12185379,
-    "sha256": "9301e0542ce712fc7b15dfc9766b313a9cc045e022431d1df4f7fe594cfcc545",
+    "sha256": "2809e12640435b09f4cc7c4bce9f570b60cd9064299cf57a9380e31e0dafdae2",
     "date": "2026-12-20",
     "notes": [
-      "Pasta segura: bloqueia-se sozinha logo que sai dela (seta ou botão de voltar) ou da aplicação; ao entrar de novo pede o PIN ou a impressão digital",
-      "Pasta segura: botão Bloquear retirado; Trocar PIN fica nas opções (engrenagem)"
+      "Deslizar a capa: dedo da direita para a esquerda = música seguinte; da esquerda para a direita = música anterior",
+      "Transição da capa ao deslizar mais suave: a capa nova fica no lugar sem ir e voltar"
     ],
     "urgent": false
   },
