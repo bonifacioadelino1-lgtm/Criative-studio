@@ -1,41 +1,52 @@
 {
   "app": "Player Creative",
-  "version": "6.1.33",
+  "version": "6.1.34",
   "date": "2026-12-20",
   "notes": [
-    "Interruptores: só mudam ao tocar no próprio interruptor",
-    "Definições: Player Creative à esquerda e atualizações à direita; Suporte no fim",
-    "Transição cruzada com demonstração"
+    "A animação de abertura só aparece na primeira vez e depois de cada atualização",
+    "Android: tempo de reprodução de hoje nas Definições (recomeça à meia-noite)",
+    "Android: demonstração da ilha; repor pede confirmação",
+    "Android: interruptores só mudam ao tocar no próprio interruptor",
+    "Android: botão para permitir o acesso aos vídeos (Definições e opções do vídeo)",
+    "Android: transição cruzada com demonstração no equalizador; widget segue o tema"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60133,
-    "versionName": "6.1.33",
+    "versionCode": 60134,
+    "versionName": "6.1.34",
     "parts": [
-      "android/6.1.33/PlayerCreative.apk.part0"
+      "android/6.1.34/PlayerCreative.apk.part0"
     ],
     "size": 12148515,
-    "sha256": "402a05cb238b450fd93dc473ac13cc30e1962c721feecedc7e8becaad94b43b8",
+    "sha256": "a14162eca4522e715d22dda085f36a35ba262a3c0e955b90f588f416626343a5",
     "date": "2026-12-20",
     "notes": [
-      "Interruptores: só mudam ao tocar no próprio interruptor",
-      "Definições: Player Creative à esquerda e atualizações à direita; Suporte no fim",
-      "Transição cruzada com demonstração"
+      "A animação de abertura só aparece na primeira vez e depois de cada atualização",
+      "Android: tempo de reprodução de hoje nas Definições (recomeça à meia-noite)",
+      "Android: demonstração da ilha; repor pede confirmação",
+      "Android: interruptores só mudam ao tocar no próprio interruptor",
+      "Android: botão para permitir o acesso aos vídeos (Definições e opções do vídeo)",
+      "Android: transição cruzada com demonstração no equalizador; widget segue o tema"
     ],
     "urgent": false
   },
   "windows": {
-    "version": "6.1.31",
+    "version": "6.1.34",
     "parts": [
-      "windows/6.1.31/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.31/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.31/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.34/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.34/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.34/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61177487,
-    "sha256": "30858eff3570da86b16eb08fb4b035f8c5472d56251fd38ce312936a3b5d8fa9",
-    "date": "2026-12-19",
+    "size": 61179522,
+    "sha256": "2bc272e8bbcfa3d1d77e7ed753c9eadfbb3c9f7e6f37f13128f0252d3f7584bb",
+    "date": "2026-12-20",
     "notes": [
-      "Clicar no vídeo traz o leitor para a frente das outras janelas"
+      "A animação de abertura só aparece na primeira vez e depois de cada atualização",
+      "Android: tempo de reprodução de hoje nas Definições (recomeça à meia-noite)",
+      "Android: demonstração da ilha; repor pede confirmação",
+      "Android: interruptores só mudam ao tocar no próprio interruptor",
+      "Android: botão para permitir o acesso aos vídeos (Definições e opções do vídeo)",
+      "Android: transição cruzada com demonstração no equalizador; widget segue o tema"
     ],
     "urgent": false
   }
