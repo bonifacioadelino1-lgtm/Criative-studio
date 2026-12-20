@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.36",
+    "date": "2026-12-20",
+    "notes": [
+      "Capa do ecrã principal: um toque toca, outro toque pausa (sem o aviso de ecrã inteiro)"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.35",
     "date": "2026-12-20",
     "notes": [

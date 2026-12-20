@@ -1,24 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.35",
+  "version": "6.1.36",
   "date": "2026-12-20",
   "notes": [
-    "Ao abrir já não aparece por instantes o aspeto do Windows",
-    "Leitor de áudio: as bolhas e ondas ficam sempre coloridas em todos os telemóveis (sem manchas pretas)"
+    "Capa do ecrã principal: um toque toca, outro toque pausa (sem o aviso de ecrã inteiro)"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60135,
-    "versionName": "6.1.35",
+    "versionCode": 60136,
+    "versionName": "6.1.36",
     "parts": [
-      "android/6.1.35/PlayerCreative.apk.part0"
+      "android/6.1.36/PlayerCreative.apk.part0"
     ],
     "size": 12152611,
-    "sha256": "3a07e0b612c29cca86570e8e5fe3508a8d2252132f32d9171e216a368cb4a1c3",
+    "sha256": "a43d827020815dc6b000fbb298663d7791778d9492d86bac8e348c46735cfa10",
     "date": "2026-12-20",
     "notes": [
-      "Ao abrir já não aparece por instantes o aspeto do Windows",
-      "Leitor de áudio: as bolhas e ondas ficam sempre coloridas em todos os telemóveis (sem manchas pretas)"
+      "Capa do ecrã principal: um toque toca, outro toque pausa (sem o aviso de ecrã inteiro)"
     ],
     "urgent": false
   },
