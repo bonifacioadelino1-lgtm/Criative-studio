@@ -3,7 +3,8 @@
 Esta pasta só guarda as atualizações do Player Creative (Windows e Android).
 As aplicações leem `update.json`. Não apagar nem mudar o nome desta pasta.
 
-Versão atual: **6.1.49** (2026-12-20)
+Versão atual: **6.1.50** (2026-12-20)
 
-- Barra de reprodução já não pisca: sem efeito de vidro desfocado no Android (o WebView de muitos telemóveis redesenhava-o mal por cima do fundo animado)
-- Pasta segura: ecrã do PIN sem piscar — abre já opaco (o fundo nunca transparece) e cada número só acende o ponto, sem refazer o ecrã
+- Pasta segura: ao tirar um ficheiro, volta para a pasta exata de onde veio (nunca cria outra pasta); se o Android pedir autorização para essa pasta (ex.: WhatsApp), a aplicação abre-a para autorizar uma vez
+- Pasta segura: cartão com espaço em relação aos separadores das pastas
+- Músicas começam sempre do início (sem retomar); vídeos continuam de onde pararam com aviso 'A continuar de …' e botão 'Desde o início', e opção no menu ⋮ do vídeo

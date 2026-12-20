@@ -1,24 +1,26 @@
 {
   "app": "Player Creative",
-  "version": "6.1.49",
+  "version": "6.1.50",
   "date": "2026-12-20",
   "notes": [
-    "Barra de reprodução já não pisca: sem efeito de vidro desfocado no Android (o WebView de muitos telemóveis redesenhava-o mal por cima do fundo animado)",
-    "Pasta segura: ecrã do PIN sem piscar — abre já opaco (o fundo nunca transparece) e cada número só acende o ponto, sem refazer o ecrã"
+    "Pasta segura: ao tirar um ficheiro, volta para a pasta exata de onde veio (nunca cria outra pasta); se o Android pedir autorização para essa pasta (ex.: WhatsApp), a aplicação abre-a para autorizar uma vez",
+    "Pasta segura: cartão com espaço em relação aos separadores das pastas",
+    "Músicas começam sempre do início (sem retomar); vídeos continuam de onde pararam com aviso 'A continuar de …' e botão 'Desde o início', e opção no menu ⋮ do vídeo"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60149,
-    "versionName": "6.1.49",
+    "versionCode": 60150,
+    "versionName": "6.1.50",
     "parts": [
-      "android/6.1.49/PlayerCreative.apk.part0"
+      "android/6.1.50/PlayerCreative.apk.part0"
     ],
-    "size": 12185379,
-    "sha256": "c136af1683aa210b52d6e42db0f3f094c14929cc1f89d3afad90a048bba3cea4",
+    "size": 12189475,
+    "sha256": "f7ce3f51e85109886786d8742103ff570b3d41bcde808500d6a8df622719d7a6",
     "date": "2026-12-20",
     "notes": [
-      "Barra de reprodução já não pisca: sem efeito de vidro desfocado no Android (o WebView de muitos telemóveis redesenhava-o mal por cima do fundo animado)",
-      "Pasta segura: ecrã do PIN sem piscar — abre já opaco (o fundo nunca transparece) e cada número só acende o ponto, sem refazer o ecrã"
+      "Pasta segura: ao tirar um ficheiro, volta para a pasta exata de onde veio (nunca cria outra pasta); se o Android pedir autorização para essa pasta (ex.: WhatsApp), a aplicação abre-a para autorizar uma vez",
+      "Pasta segura: cartão com espaço em relação aos separadores das pastas",
+      "Músicas começam sempre do início (sem retomar); vídeos continuam de onde pararam com aviso 'A continuar de …' e botão 'Desde o início', e opção no menu ⋮ do vídeo"
     ],
     "urgent": false
   },
