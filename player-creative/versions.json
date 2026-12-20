@@ -3,7 +3,7 @@
     "version": "6.1.38",
     "date": "2026-12-20",
     "notes": [
-      "Ao abrir, aparece logo o leitor principal (a lista já não aparece antes) e sem demora"
+      "Equalizador: as barras das bandas só se mexem depois de ativar o equalizador"
     ],
     "platform": "android"
   },
