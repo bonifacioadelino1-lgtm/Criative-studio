@@ -1,5 +1,15 @@
 [
   {
+    "version": "6.1.41",
+    "date": "2026-12-20",
+    "notes": [
+      "Mini player: equalizador novo, igual ao do Android (bandas, botões de roda e transição cruzada com demonstração)",
+      "Mini player: volume pequeno ao lado do altifalante, sem cor (o altifalante silencia)",
+      "Mini player: ao voltar do player completo abre como estava, com ou sem a lista"
+    ],
+    "platform": "windows"
+  },
+  {
     "version": "6.1.40",
     "date": "2026-12-20",
     "notes": [

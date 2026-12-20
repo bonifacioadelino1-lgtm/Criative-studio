@@ -1,10 +1,11 @@
 {
   "app": "Player Creative",
-  "version": "6.1.40",
+  "version": "6.1.41",
   "date": "2026-12-20",
   "notes": [
-    "Os painéis abertos pelos menus (Equalizador, Faixa de áudio, Imagem, Legendas, Informação…) ficam visíveis por cima do vídeo",
-    "Troca entre a biblioteca e o leitor mais suave, sem a imagem tremer"
+    "Mini player: equalizador novo, igual ao do Android (bandas, botões de roda e transição cruzada com demonstração)",
+    "Mini player: volume pequeno ao lado do altifalante, sem cor (o altifalante silencia)",
+    "Mini player: ao voltar do player completo abre como estava, com ou sem a lista"
   ],
   "urgent": false,
   "android": {
@@ -22,18 +23,19 @@
     "urgent": false
   },
   "windows": {
-    "version": "6.1.40",
+    "version": "6.1.41",
     "parts": [
-      "windows/6.1.40/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.40/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.40/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.41/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.41/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.41/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61187621,
-    "sha256": "083a3646fb117c4f67e6baa7c913db41e45e9d4fc0de99399f68e7476cb568e2",
+    "size": 61172408,
+    "sha256": "0c9a0dddbbcc2e6da7e6e3bf9d467b099f5e83bff4e4ba5ea281d2008494a00b",
     "date": "2026-12-20",
     "notes": [
-      "Os painéis abertos pelos menus (Equalizador, Faixa de áudio, Imagem, Legendas, Informação…) ficam visíveis por cima do vídeo",
-      "Troca entre a biblioteca e o leitor mais suave, sem a imagem tremer"
+      "Mini player: equalizador novo, igual ao do Android (bandas, botões de roda e transição cruzada com demonstração)",
+      "Mini player: volume pequeno ao lado do altifalante, sem cor (o altifalante silencia)",
+      "Mini player: ao voltar do player completo abre como estava, com ou sem a lista"
     ],
     "urgent": false
   }
