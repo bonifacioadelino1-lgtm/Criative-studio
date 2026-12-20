@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.52",
+    "date": "2026-12-20",
+    "notes": [
+      "Capa do leitor de áudio já não pisca ao mudar de música: a capa nova só aparece depois de estar pronta, por baixo da antiga, que depois desaparece suavemente (leitor, ecrã principal e barra de baixo)"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.51",
     "date": "2026-12-20",
     "notes": [
