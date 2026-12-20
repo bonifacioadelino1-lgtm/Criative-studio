@@ -1,22 +1,28 @@
 {
   "app": "Player Creative",
-  "version": "6.1.45",
+  "version": "6.1.46",
   "date": "2026-12-20",
   "notes": [
-    "Leitor de vídeo: volume novo em círculo no meio do ecrã (roda do rato, setas e silenciar)"
+    "Deslizar a capa para mudar de música: para a direita passa à seguinte, para a esquerda volta à anterior, com transição suave (no ecrã principal e no leitor)",
+    "Nova Pasta segura nos Vídeos: vídeos, áudio, fotos e documentos protegidos com PIN de 4 números ou impressão digital",
+    "Pasta segura: adicionar do telemóvel, mover vídeos selecionados, ver fotos e PDF, tocar vídeos e músicas, tirar de volta ao sítio original",
+    "Pasta segura: opção Trocar PIN (PIN atual e PIN novo) e Esqueci-me do PIN com a impressão digital"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60139,
-    "versionName": "6.1.39",
+    "versionCode": 60146,
+    "versionName": "6.1.46",
     "parts": [
-      "android/6.1.39/PlayerCreative.apk.part0"
+      "android/6.1.46/PlayerCreative.apk.part0"
     ],
-    "size": 12152611,
-    "sha256": "2e8d3ea187f4848143dd4d5aa6025f45c1209bf345af1735b7ca91777d17b3eb",
+    "size": 12185379,
+    "sha256": "9ce5c4df08bb1b593f9444d9c6300853716a72623a22e57afe658f901a20f0e7",
     "date": "2026-12-20",
     "notes": [
-      "Equalizador: as barras das bandas só se mexem depois de ativar o equalizador"
+      "Deslizar a capa para mudar de música: para a direita passa à seguinte, para a esquerda volta à anterior, com transição suave (no ecrã principal e no leitor)",
+      "Nova Pasta segura nos Vídeos: vídeos, áudio, fotos e documentos protegidos com PIN de 4 números ou impressão digital",
+      "Pasta segura: adicionar do telemóvel, mover vídeos selecionados, ver fotos e PDF, tocar vídeos e músicas, tirar de volta ao sítio original",
+      "Pasta segura: opção Trocar PIN (PIN atual e PIN novo) e Esqueci-me do PIN com a impressão digital"
     ],
     "urgent": false
   },
