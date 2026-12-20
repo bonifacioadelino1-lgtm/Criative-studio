@@ -1,10 +1,11 @@
 {
   "app": "Player Creative",
-  "version": "6.1.43",
+  "version": "6.1.44",
   "date": "2026-12-20",
   "notes": [
-    "Rodar a roda do rato sobre o vídeo já não faz aparecer as barras",
-    "O volume aparece no meio do ecrã, grande e com barra"
+    "Menus e painéis por cima do vídeo com os cantos redondos (sem o quadrado nos cantos)",
+    "Listas de escolha dos painéis (faixa de áudio, canais, saída) com cantos redondos",
+    "Mini player: retirado \"Abrir o player completo\""
   ],
   "urgent": false,
   "android": {
@@ -22,18 +23,19 @@
     "urgent": false
   },
   "windows": {
-    "version": "6.1.43",
+    "version": "6.1.44",
     "parts": [
-      "windows/6.1.43/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.43/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.43/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.44/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.44/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.44/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61183802,
-    "sha256": "1eea4ba0378792e92ce7dd5f5c3225730f96a47c8e9e8782d3313b03ef74d147",
+    "size": 61198097,
+    "sha256": "8750fb079eaf5a3feacc2814b14bf1a582934b6bc92c9ad7feabd5948e44e67f",
     "date": "2026-12-20",
     "notes": [
-      "Rodar a roda do rato sobre o vídeo já não faz aparecer as barras",
-      "O volume aparece no meio do ecrã, grande e com barra"
+      "Menus e painéis por cima do vídeo com os cantos redondos (sem o quadrado nos cantos)",
+      "Listas de escolha dos painéis (faixa de áudio, canais, saída) com cantos redondos",
+      "Mini player: retirado \"Abrir o player completo\""
     ],
     "urgent": false
   }
