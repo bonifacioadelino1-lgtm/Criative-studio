@@ -1,26 +1,30 @@
 {
   "app": "Player Creative",
-  "version": "6.1.31",
+  "version": "6.1.32",
   "date": "2026-12-20",
   "notes": [
-    "Corrigido: a aplicação fechava sozinha quando o telemóvel ficava sem memória",
-    "Leitor de vídeo: sem botões repetidos (ficam Velocidade, Só áudio e Repetir)",
-    "Widget: a linha da música acompanha a reprodução ao segundo"
+    "Equalizador: o balanço, o EQ e o volume passam sempre para o som (antes podiam não ser aplicados)",
+    "Botões de roda nos ajustes da ilha e do equalizador: não se mexem sem querer",
+    "Interruptores sem cor, como o equalizador",
+    "\"A tocar\" muda para \"Pausado\" quando a música está em pausa",
+    "Definições: demonstrações do fundo e do visualizador mais pequenas e organizadas"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60131,
-    "versionName": "6.1.31",
+    "versionCode": 60132,
+    "versionName": "6.1.32",
     "parts": [
-      "android/6.1.31/PlayerCreative.apk.part0"
+      "android/6.1.32/PlayerCreative.apk.part0"
     ],
-    "size": 12140323,
-    "sha256": "496f2fbd8d22e88defa8d4a64f099c9efae9654b18b4f52761d2262ce5c7ebf0",
+    "size": 12144419,
+    "sha256": "60d7f24e3b9ef8ad17bed8d23c39368a6f5df5fad579791b34369a50b2dc77ac",
     "date": "2026-12-20",
     "notes": [
-      "Corrigido: a aplicação fechava sozinha quando o telemóvel ficava sem memória",
-      "Leitor de vídeo: sem botões repetidos (ficam Velocidade, Só áudio e Repetir)",
-      "Widget: a linha da música acompanha a reprodução ao segundo"
+      "Equalizador: o balanço, o EQ e o volume passam sempre para o som (antes podiam não ser aplicados)",
+      "Botões de roda nos ajustes da ilha e do equalizador: não se mexem sem querer",
+      "Interruptores sem cor, como o equalizador",
+      "\"A tocar\" muda para \"Pausado\" quando a música está em pausa",
+      "Definições: demonstrações do fundo e do visualizador mais pequenas e organizadas"
     ],
     "urgent": false
   },
