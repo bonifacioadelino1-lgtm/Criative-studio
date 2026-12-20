@@ -1,5 +1,14 @@
 [
   {
+    "version": "6.1.47",
+    "date": "2026-12-20",
+    "notes": [
+      "Pasta segura: bloqueia-se sozinha logo que sai dela (seta ou botão de voltar) ou da aplicação; ao entrar de novo pede o PIN ou a impressão digital",
+      "Pasta segura: botão Bloquear retirado; Trocar PIN fica nas opções (engrenagem)"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.46",
     "date": "2026-12-20",
     "notes": [

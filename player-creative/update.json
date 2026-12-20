@@ -1,28 +1,24 @@
 {
   "app": "Player Creative",
-  "version": "6.1.46",
+  "version": "6.1.47",
   "date": "2026-12-20",
   "notes": [
-    "Deslizar a capa para mudar de música: para a direita passa à seguinte, para a esquerda volta à anterior, com transição suave (no ecrã principal e no leitor)",
-    "Nova Pasta segura nos Vídeos: vídeos, áudio, fotos e documentos protegidos com PIN de 4 números ou impressão digital",
-    "Pasta segura: adicionar do telemóvel, mover vídeos selecionados, ver fotos e PDF, tocar vídeos e músicas, tirar de volta ao sítio original",
-    "Pasta segura: opção Trocar PIN (PIN atual e PIN novo) e Esqueci-me do PIN com a impressão digital"
+    "Pasta segura: bloqueia-se sozinha logo que sai dela (seta ou botão de voltar) ou da aplicação; ao entrar de novo pede o PIN ou a impressão digital",
+    "Pasta segura: botão Bloquear retirado; Trocar PIN fica nas opções (engrenagem)"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60146,
-    "versionName": "6.1.46",
+    "versionCode": 60147,
+    "versionName": "6.1.47",
     "parts": [
-      "android/6.1.46/PlayerCreative.apk.part0"
+      "android/6.1.47/PlayerCreative.apk.part0"
     ],
     "size": 12185379,
-    "sha256": "9ce5c4df08bb1b593f9444d9c6300853716a72623a22e57afe658f901a20f0e7",
+    "sha256": "9301e0542ce712fc7b15dfc9766b313a9cc045e022431d1df4f7fe594cfcc545",
     "date": "2026-12-20",
     "notes": [
-      "Deslizar a capa para mudar de música: para a direita passa à seguinte, para a esquerda volta à anterior, com transição suave (no ecrã principal e no leitor)",
-      "Nova Pasta segura nos Vídeos: vídeos, áudio, fotos e documentos protegidos com PIN de 4 números ou impressão digital",
-      "Pasta segura: adicionar do telemóvel, mover vídeos selecionados, ver fotos e PDF, tocar vídeos e músicas, tirar de volta ao sítio original",
-      "Pasta segura: opção Trocar PIN (PIN atual e PIN novo) e Esqueci-me do PIN com a impressão digital"
+      "Pasta segura: bloqueia-se sozinha logo que sai dela (seta ou botão de voltar) ou da aplicação; ao entrar de novo pede o PIN ou a impressão digital",
+      "Pasta segura: botão Bloquear retirado; Trocar PIN fica nas opções (engrenagem)"
     ],
     "urgent": false
   },
