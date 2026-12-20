@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.42",
+    "date": "2026-12-20",
+    "notes": [
+      "Leitor de vídeo: a animação das lombas à volta do botão play volta a mexer ao ritmo"
+    ],
+    "platform": "windows"
+  },
+  {
     "version": "6.1.41",
     "date": "2026-12-20",
     "notes": [

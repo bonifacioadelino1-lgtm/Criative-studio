@@ -1,11 +1,9 @@
 {
   "app": "Player Creative",
-  "version": "6.1.41",
+  "version": "6.1.42",
   "date": "2026-12-20",
   "notes": [
-    "Mini player: equalizador novo, igual ao do Android (bandas, botões de roda e transição cruzada com demonstração)",
-    "Mini player: volume pequeno ao lado do altifalante, sem cor (o altifalante silencia)",
-    "Mini player: ao voltar do player completo abre como estava, com ou sem a lista"
+    "Leitor de vídeo: a animação das lombas à volta do botão play volta a mexer ao ritmo"
   ],
   "urgent": false,
   "android": {
@@ -23,19 +21,17 @@
     "urgent": false
   },
   "windows": {
-    "version": "6.1.41",
+    "version": "6.1.42",
     "parts": [
-      "windows/6.1.41/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.41/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.41/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.42/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.42/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.42/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61172408,
-    "sha256": "0c9a0dddbbcc2e6da7e6e3bf9d467b099f5e83bff4e4ba5ea281d2008494a00b",
+    "size": 61181312,
+    "sha256": "497fc6f2f16810b6f0b004636066169a17fa4f3e6bf7ea507de4e91b1443e3ee",
     "date": "2026-12-20",
     "notes": [
-      "Mini player: equalizador novo, igual ao do Android (bandas, botões de roda e transição cruzada com demonstração)",
-      "Mini player: volume pequeno ao lado do altifalante, sem cor (o altifalante silencia)",
-      "Mini player: ao voltar do player completo abre como estava, com ou sem a lista"
+      "Leitor de vídeo: a animação das lombas à volta do botão play volta a mexer ao ritmo"
     ],
     "urgent": false
   }
