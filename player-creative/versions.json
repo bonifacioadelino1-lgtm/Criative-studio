@@ -1,5 +1,14 @@
 [
   {
+    "version": "6.1.40",
+    "date": "2026-12-20",
+    "notes": [
+      "Os painéis abertos pelos menus (Equalizador, Faixa de áudio, Imagem, Legendas, Informação…) ficam visíveis por cima do vídeo",
+      "Troca entre a biblioteca e o leitor mais suave, sem a imagem tremer"
+    ],
+    "platform": "windows"
+  },
+  {
     "version": "6.1.39",
     "date": "2026-12-20",
     "notes": [

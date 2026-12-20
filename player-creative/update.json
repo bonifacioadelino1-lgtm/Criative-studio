@@ -1,9 +1,10 @@
 {
   "app": "Player Creative",
-  "version": "6.1.39",
+  "version": "6.1.40",
   "date": "2026-12-20",
   "notes": [
-    "Equalizador: as barras das bandas só se mexem depois de ativar o equalizador"
+    "Os painéis abertos pelos menus (Equalizador, Faixa de áudio, Imagem, Legendas, Informação…) ficam visíveis por cima do vídeo",
+    "Troca entre a biblioteca e o leitor mais suave, sem a imagem tremer"
   ],
   "urgent": false,
   "android": {
@@ -21,22 +22,18 @@
     "urgent": false
   },
   "windows": {
-    "version": "6.1.34",
+    "version": "6.1.40",
     "parts": [
-      "windows/6.1.34/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.34/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.34/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.40/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.40/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.40/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61179522,
-    "sha256": "2bc272e8bbcfa3d1d77e7ed753c9eadfbb3c9f7e6f37f13128f0252d3f7584bb",
+    "size": 61187621,
+    "sha256": "083a3646fb117c4f67e6baa7c913db41e45e9d4fc0de99399f68e7476cb568e2",
     "date": "2026-12-20",
     "notes": [
-      "A animação de abertura só aparece na primeira vez e depois de cada atualização",
-      "Android: tempo de reprodução de hoje nas Definições (recomeça à meia-noite)",
-      "Android: demonstração da ilha; repor pede confirmação",
-      "Android: interruptores só mudam ao tocar no próprio interruptor",
-      "Android: botão para permitir o acesso aos vídeos (Definições e opções do vídeo)",
-      "Android: transição cruzada com demonstração no equalizador; widget segue o tema"
+      "Os painéis abertos pelos menus (Equalizador, Faixa de áudio, Imagem, Legendas, Informação…) ficam visíveis por cima do vídeo",
+      "Troca entre a biblioteca e o leitor mais suave, sem a imagem tremer"
     ],
     "urgent": false
   }
