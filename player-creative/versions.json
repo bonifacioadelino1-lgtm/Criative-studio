@@ -1,5 +1,14 @@
 [
   {
+    "version": "6.1.51",
+    "date": "2026-12-20",
+    "notes": [
+      "Barra de seleção redesenhada (Vídeos e pasta segura): contagem, Selecionar tudo / Desmarcar tudo e ✕ em cima; ações grandes e alinhadas em baixo",
+      "O botão voltar do Android cancela a seleção"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.50",
     "date": "2026-12-20",
     "notes": [
