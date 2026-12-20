@@ -1,11 +1,9 @@
 {
   "app": "Player Creative",
-  "version": "6.1.44",
+  "version": "6.1.45",
   "date": "2026-12-20",
   "notes": [
-    "Menus e painéis por cima do vídeo com os cantos redondos (sem o quadrado nos cantos)",
-    "Listas de escolha dos painéis (faixa de áudio, canais, saída) com cantos redondos",
-    "Mini player: retirado \"Abrir o player completo\""
+    "Leitor de vídeo: volume novo em círculo no meio do ecrã (roda do rato, setas e silenciar)"
   ],
   "urgent": false,
   "android": {
@@ -23,19 +21,17 @@
     "urgent": false
   },
   "windows": {
-    "version": "6.1.44",
+    "version": "6.1.45",
     "parts": [
-      "windows/6.1.44/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.44/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.44/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.45/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.45/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.45/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61198097,
-    "sha256": "8750fb079eaf5a3feacc2814b14bf1a582934b6bc92c9ad7feabd5948e44e67f",
+    "size": 61188303,
+    "sha256": "0561633983614b2e0ba6c20898426c3690567fb432bb35d23de8db23db61217c",
     "date": "2026-12-20",
     "notes": [
-      "Menus e painéis por cima do vídeo com os cantos redondos (sem o quadrado nos cantos)",
-      "Listas de escolha dos painéis (faixa de áudio, canais, saída) com cantos redondos",
-      "Mini player: retirado \"Abrir o player completo\""
+      "Leitor de vídeo: volume novo em círculo no meio do ecrã (roda do rato, setas e silenciar)"
     ],
     "urgent": false
   }

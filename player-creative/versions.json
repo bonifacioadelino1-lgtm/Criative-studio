@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.45",
+    "date": "2026-12-20",
+    "notes": [
+      "Leitor de vídeo: volume novo em círculo no meio do ecrã (roda do rato, setas e silenciar)"
+    ],
+    "platform": "windows"
+  },
+  {
     "version": "6.1.44",
     "date": "2026-12-20",
     "notes": [
