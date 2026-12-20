@@ -1,11 +1,13 @@
 [
   {
     "version": "6.1.31",
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "notes": [
-      "Clicar no vídeo traz o leitor para a frente das outras janelas"
+      "Corrigido: a aplicação fechava sozinha quando o telemóvel ficava sem memória",
+      "Leitor de vídeo: sem botões repetidos (ficam Velocidade, Só áudio e Repetir)",
+      "Widget: a linha da música acompanha a reprodução ao segundo"
     ],
-    "platform": "windows"
+    "platform": "android"
   },
   {
     "version": "6.1.30",

@@ -1,19 +1,28 @@
 {
   "app": "Player Creative",
   "version": "6.1.31",
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "notes": [
-    "Clicar no vídeo traz o leitor para a frente das outras janelas"
+    "Corrigido: a aplicação fechava sozinha quando o telemóvel ficava sem memória",
+    "Leitor de vídeo: sem botões repetidos (ficam Velocidade, Só áudio e Repetir)",
+    "Widget: a linha da música acompanha a reprodução ao segundo"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60126,
-    "versionName": "6.1.26",
+    "versionCode": 60131,
+    "versionName": "6.1.31",
     "parts": [
-      "android/6.1.26/PlayerCreative.apk.part0"
+      "android/6.1.31/PlayerCreative.apk.part0"
     ],
     "size": 12140323,
-    "sha256": "46052d18d0c14fed0a4c5ceb20c352e3d6370d13250c652adddc2540e50b38d4"
+    "sha256": "496f2fbd8d22e88defa8d4a64f099c9efae9654b18b4f52761d2262ce5c7ebf0",
+    "date": "2026-12-20",
+    "notes": [
+      "Corrigido: a aplicação fechava sozinha quando o telemóvel ficava sem memória",
+      "Leitor de vídeo: sem botões repetidos (ficam Velocidade, Só áudio e Repetir)",
+      "Widget: a linha da música acompanha a reprodução ao segundo"
+    ],
+    "urgent": false
   },
   "windows": {
     "version": "6.1.31",
