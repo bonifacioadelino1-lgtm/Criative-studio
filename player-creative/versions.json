@@ -1,5 +1,15 @@
 [
   {
+    "version": "6.1.33",
+    "date": "2026-12-20",
+    "notes": [
+      "Interruptores: só mudam ao tocar no próprio interruptor",
+      "Definições: Player Creative à esquerda e atualizações à direita; Suporte no fim",
+      "Transição cruzada com demonstração"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.32",
     "date": "2026-12-20",
     "notes": [

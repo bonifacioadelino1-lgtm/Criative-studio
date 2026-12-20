@@ -1,30 +1,26 @@
 {
   "app": "Player Creative",
-  "version": "6.1.32",
+  "version": "6.1.33",
   "date": "2026-12-20",
   "notes": [
-    "Equalizador: o balanço, o EQ e o volume passam sempre para o som (antes podiam não ser aplicados)",
-    "Botões de roda nos ajustes da ilha e do equalizador: não se mexem sem querer",
-    "Interruptores sem cor, como o equalizador",
-    "\"A tocar\" muda para \"Pausado\" quando a música está em pausa",
-    "Definições: demonstrações do fundo e do visualizador mais pequenas e organizadas"
+    "Interruptores: só mudam ao tocar no próprio interruptor",
+    "Definições: Player Creative à esquerda e atualizações à direita; Suporte no fim",
+    "Transição cruzada com demonstração"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60132,
-    "versionName": "6.1.32",
+    "versionCode": 60133,
+    "versionName": "6.1.33",
     "parts": [
-      "android/6.1.32/PlayerCreative.apk.part0"
+      "android/6.1.33/PlayerCreative.apk.part0"
     ],
-    "size": 12144419,
-    "sha256": "60d7f24e3b9ef8ad17bed8d23c39368a6f5df5fad579791b34369a50b2dc77ac",
+    "size": 12148515,
+    "sha256": "402a05cb238b450fd93dc473ac13cc30e1962c721feecedc7e8becaad94b43b8",
     "date": "2026-12-20",
     "notes": [
-      "Equalizador: o balanço, o EQ e o volume passam sempre para o som (antes podiam não ser aplicados)",
-      "Botões de roda nos ajustes da ilha e do equalizador: não se mexem sem querer",
-      "Interruptores sem cor, como o equalizador",
-      "\"A tocar\" muda para \"Pausado\" quando a música está em pausa",
-      "Definições: demonstrações do fundo e do visualizador mais pequenas e organizadas"
+      "Interruptores: só mudam ao tocar no próprio interruptor",
+      "Definições: Player Creative à esquerda e atualizações à direita; Suporte no fim",
+      "Transição cruzada com demonstração"
     ],
     "urgent": false
   },
