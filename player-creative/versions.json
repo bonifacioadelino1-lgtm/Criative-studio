@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.39",
+    "date": "2026-12-20",
+    "notes": [
+      "Equalizador: as barras das bandas só se mexem depois de ativar o equalizador"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.38",
     "date": "2026-12-20",
     "notes": [

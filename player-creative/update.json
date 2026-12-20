@@ -1,19 +1,19 @@
 {
   "app": "Player Creative",
-  "version": "6.1.38",
+  "version": "6.1.39",
   "date": "2026-12-20",
   "notes": [
     "Equalizador: as barras das bandas só se mexem depois de ativar o equalizador"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60138,
-    "versionName": "6.1.38",
+    "versionCode": 60139,
+    "versionName": "6.1.39",
     "parts": [
-      "android/6.1.38/PlayerCreative.apk.part0"
+      "android/6.1.39/PlayerCreative.apk.part0"
     ],
     "size": 12152611,
-    "sha256": "cba779228787b3afebbb287cd26b0fe1fcde48cab1f367b1e3288ef25e38e585",
+    "sha256": "2e8d3ea187f4848143dd4d5aa6025f45c1209bf345af1735b7ca91777d17b3eb",
     "date": "2026-12-20",
     "notes": [
       "Equalizador: as barras das bandas só se mexem depois de ativar o equalizador"
