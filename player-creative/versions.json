@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.38",
+    "date": "2026-12-20",
+    "notes": [
+      "Ao abrir, aparece logo o leitor principal (a lista já não aparece antes) e sem demora"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.37",
     "date": "2026-12-20",
     "notes": [

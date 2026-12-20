@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.37",
+  "version": "6.1.38",
   "date": "2026-12-20",
   "notes": [
-    "Capa do ecrã principal: dois toques tocam ou pausam (um toque sozinho não faz nada)"
+    "Ao abrir, aparece logo o leitor principal (a lista já não aparece antes) e sem demora"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60137,
-    "versionName": "6.1.37",
+    "versionCode": 60138,
+    "versionName": "6.1.38",
     "parts": [
-      "android/6.1.37/PlayerCreative.apk.part0"
+      "android/6.1.38/PlayerCreative.apk.part0"
     ],
     "size": 12152611,
-    "sha256": "0438f62f73a38a52d2e033571c5bb06b6f404e8bd3cf31bb2b92dce51867ccff",
+    "sha256": "f2172fdff0d5405eb18dd84e8bfe1e341fae6a87d3c41c162df69b6a4d89841e",
     "date": "2026-12-20",
     "notes": [
-      "Capa do ecrã principal: dois toques tocam ou pausam (um toque sozinho não faz nada)"
+      "Ao abrir, aparece logo o leitor principal (a lista já não aparece antes) e sem demora"
     ],
     "urgent": false
   },
