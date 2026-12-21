@@ -1,11 +1,12 @@
 {
   "app": "Player Creative",
-  "version": "6.1.55",
+  "version": "6.1.56",
   "date": "2026-12-21",
   "notes": [
-    "Windows: aparência do mini player (Modo escuro ou Preta) em cartões grandes e com o nome inteiro",
-    "Windows: a ilha (Dynamic Spot) tem a sua própria aparência, com 8 escolhas (Modo escuro do mini player, Preta, Cor da capa, Grafite, Oceano, Aurora, Vinho, Floresta) e pré-visualização ao vivo",
-    "Android: retirado o quadro e o aviso de segundo plano (fica só o consumo de bateria); a música continua em segundo plano"
+    "Volume redondo do vídeo desenhado pelo próprio leitor: mesmo desenho, sem disco escuro por trás e sem cantos em escada; sombra suave e nítido em qualquer tamanho",
+    "Fechar a aplicação fecha tudo de uma vez (janelas, vídeo e processo), sem piscar",
+    "Menus (Média, Reprodução…) e painéis fecham ao clicar em qualquer sítio fora, também no vídeo (sem o pausar)",
+    "Mini player: clicar fora dele passa logo a ilha, com a mesma animação"
   ],
   "urgent": false,
   "android": {
@@ -25,19 +26,20 @@
     "urgent": false
   },
   "windows": {
-    "version": "6.1.55",
+    "version": "6.1.56",
     "parts": [
-      "windows/6.1.55/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.55/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.55/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.56/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.56/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.56/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61201638,
-    "sha256": "31ca50cf0f6462211b29c71af3c9e0d3e216ec51bfe9ecb5d62d630215daad28",
+    "size": 61195158,
+    "sha256": "366e70aad57baf4ea59d954153ef0de582dcb04eac2f96e1738778eb4abac045",
     "date": "2026-12-21",
     "notes": [
-      "Windows: aparência do mini player (Modo escuro ou Preta) em cartões grandes e com o nome inteiro",
-      "Windows: a ilha (Dynamic Spot) tem a sua própria aparência, com 8 escolhas (Modo escuro do mini player, Preta, Cor da capa, Grafite, Oceano, Aurora, Vinho, Floresta) e pré-visualização ao vivo",
-      "Android: retirado o quadro e o aviso de segundo plano (fica só o consumo de bateria); a música continua em segundo plano"
+      "Volume redondo do vídeo desenhado pelo próprio leitor: mesmo desenho, sem disco escuro por trás e sem cantos em escada; sombra suave e nítido em qualquer tamanho",
+      "Fechar a aplicação fecha tudo de uma vez (janelas, vídeo e processo), sem piscar",
+      "Menus (Média, Reprodução…) e painéis fecham ao clicar em qualquer sítio fora, também no vídeo (sem o pausar)",
+      "Mini player: clicar fora dele passa logo a ilha, com a mesma animação"
     ],
     "urgent": false
   }

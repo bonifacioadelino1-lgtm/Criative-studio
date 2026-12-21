@@ -1,5 +1,16 @@
 [
   {
+    "version": "6.1.56",
+    "date": "2026-12-21",
+    "notes": [
+      "Volume redondo do vídeo desenhado pelo próprio leitor: mesmo desenho, sem disco escuro por trás e sem cantos em escada; sombra suave e nítido em qualquer tamanho",
+      "Fechar a aplicação fecha tudo de uma vez (janelas, vídeo e processo), sem piscar",
+      "Menus (Média, Reprodução…) e painéis fecham ao clicar em qualquer sítio fora, também no vídeo (sem o pausar)",
+      "Mini player: clicar fora dele passa logo a ilha, com a mesma animação"
+    ],
+    "platform": "windows"
+  },
+  {
     "version": "6.1.55",
     "date": "2026-12-21",
     "notes": [
@@ -506,13 +517,6 @@
     "notes": [
       "Volume a 100 % no leitor de vídeo e no mini player",
       "Dynamic Spot aparece ao fim de 10 s"
-    ]
-  },
-  {
-    "version": "6.0.3",
-    "date": "2026-12-17",
-    "notes": [
-      "Removido tudo o que era só do website; o mini player abre já pronto, sem falhas"
     ]
   }
 ]
