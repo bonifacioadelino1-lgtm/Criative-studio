@@ -1,22 +1,26 @@
 {
   "app": "Player Creative",
-  "version": "6.1.53",
-  "date": "2026-12-20",
+  "version": "6.1.54",
+  "date": "2026-12-21",
   "notes": [
-    "Capa do leitor em ecrã inteiro volta a seguir o batimento da música"
+    "Deslizar a capa no leitor em ecrã inteiro funciona sempre (também com o dedo na diagonal, na capa e no título); puxar para baixo continua a fechar",
+    "Definições → Reprodução: consumo de bateria (Baixo / Médio / Alto, com percentagem) e estado do segundo plano, com botão Permitir",
+    "Segundo plano mais fiável: o serviço de música arranca logo ao tocar e não sai do primeiro plano em pausas curtas; pedido único para tirar as restrições de bateria"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60153,
-    "versionName": "6.1.53",
+    "versionCode": 60154,
+    "versionName": "6.1.54",
     "parts": [
-      "android/6.1.53/PlayerCreative.apk.part0"
+      "android/6.1.54/PlayerCreative.apk.part0"
     ],
-    "size": 12189475,
-    "sha256": "85b94e66e4ebfaebdb3a701a8e7e33f85b9023f5c44d8f9853fbf0121336dc4e",
-    "date": "2026-12-20",
+    "size": 12193571,
+    "sha256": "857942ac934abff1ee2c77756198b4b80bfe0ce0d13a780920ba2066dc8e3053",
+    "date": "2026-12-21",
     "notes": [
-      "Capa do leitor em ecrã inteiro volta a seguir o batimento da música"
+      "Deslizar a capa no leitor em ecrã inteiro funciona sempre (também com o dedo na diagonal, na capa e no título); puxar para baixo continua a fechar",
+      "Definições → Reprodução: consumo de bateria (Baixo / Médio / Alto, com percentagem) e estado do segundo plano, com botão Permitir",
+      "Segundo plano mais fiável: o serviço de música arranca logo ao tocar e não sai do primeiro plano em pausas curtas; pedido único para tirar as restrições de bateria"
     ],
     "urgent": false
   },
