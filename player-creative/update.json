@@ -1,9 +1,9 @@
 {
   "app": "Player Creative",
-  "version": "6.1.84",
+  "version": "6.1.85",
   "date": "2026-12-24",
   "notes": [
-    "Mini player: menu do botão direito com Editar etiquetas e capa (sem Fixar posição, Esconder lista, Modo e Fechar); sol/lua ao lado da engrenagem. Editor de etiquetas redesenhado e que grava no próprio ficheiro (título, artista, álbum, ano, género, faixa, compositor, comentário, letra e capa). Leitor de vídeo: sem balanço estéreo e normalização; saídas de áudio do Windows a aparecer; janela de saída de áudio mais pequena; equalizador só no menu Áudio. Corrigido erro que podia travar o arranque"
+    "Ilha: sem som ao abrir (som e opção removidos)"
   ],
   "urgent": false,
   "android": {
@@ -21,17 +21,17 @@
     "urgent": false
   },
   "windows": {
-    "version": "6.1.84",
+    "version": "6.1.85",
     "parts": [
-      "windows/6.1.84/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.84/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.84/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.85/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.85/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.85/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61308643,
-    "sha256": "21c42851566f8e4048ee48ff1e18be956970563f9cace5e48603050e4a47f3d9",
+    "size": 61248733,
+    "sha256": "1588611aab35e127676448da0f14a5d067fdbd272bd898aeeb346cffe1ae6b30",
     "date": "2026-12-24",
     "notes": [
-      "Mini player: menu do botão direito com Editar etiquetas e capa (sem Fixar posição, Esconder lista, Modo e Fechar); sol/lua ao lado da engrenagem. Editor de etiquetas redesenhado e que grava no próprio ficheiro (título, artista, álbum, ano, género, faixa, compositor, comentário, letra e capa). Leitor de vídeo: sem balanço estéreo e normalização; saídas de áudio do Windows a aparecer; janela de saída de áudio mais pequena; equalizador só no menu Áudio. Corrigido erro que podia travar o arranque"
+      "Ilha: sem som ao abrir (som e opção removidos)"
     ],
     "urgent": false
   }

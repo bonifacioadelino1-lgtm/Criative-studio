@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.85",
+    "date": "2026-12-24",
+    "notes": [
+      "Ilha: sem som ao abrir (som e opção removidos)"
+    ],
+    "platform": "windows"
+  },
+  {
     "version": "6.1.84",
     "date": "2026-12-24",
     "notes": [
@@ -521,14 +529,6 @@
       "Windows: em ecrã inteiro voltam a aparecer as setas anterior/seguinte",
       "Windows: ícones do menu lateral com cor e fundo sem as linhas quadradas",
       "Windows: com a janela pequena, a lista da biblioteca fica com mais espaço"
-    ]
-  },
-  {
-    "version": "6.1.25",
-    "date": "2026-12-19",
-    "notes": [
-      "Windows: novo leitor de vídeo — o vídeo ocupa a janela toda",
-      "Windows: menus e controlos em faixas escuras que se escondem com o rato parado e voltam ao mexer o rato"
     ]
   }
 ]
