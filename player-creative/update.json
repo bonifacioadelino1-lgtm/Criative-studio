@@ -1,29 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.60",
+  "version": "6.1.61",
   "date": "2026-12-24",
   "notes": [
-    "Procurar atualizações sem internet mostra 'Sem internet'"
+    "Botões Letra, Fila e EQ sem piscar nem mudar de letra; menu ⋮ das músicas mais curto; painel encostado em cima; vídeo não roda sozinho e preparação com anel e tempo; ilha com barras brancas; menos consumo de bateria em segundo plano"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60159,
-    "versionName": "6.1.59",
+    "versionCode": 60161,
+    "versionName": "6.1.61",
     "parts": [
-      "android/6.1.59/PlayerCreative.apk.part0"
+      "android/6.1.61/PlayerCreative.apk.part0"
     ],
     "size": 12201763,
-    "sha256": "0400856e2909ec2e34785f320bd9a968e8389c32e9da4051e997856a839ab852",
+    "sha256": "ec803d4c20b1e66bfce9e702dda6d388cdfba0757b3e90704f045651c31c800e",
     "date": "2026-12-24",
     "notes": [
-      "Procurar atualizações sem internet mostra 'Sem internet'",
-      "Capa sem baralhar ao mudar de música (o batimento pára durante a troca)",
-      "Fila: tocar fora dela fecha-a; a lista já não pisca ao arrastar",
-      "Painel de reprodução do ecrã principal encostado em cima",
-      "Vídeos: botão Pasta segura no sítio de Pastas (cor neutra); vista em lista ou em grelha",
-      "Mover para a pasta segura sem o Android pedir confirmação de cada vez (Gestão de multimédia, pedido único)",
-      "Partilhar vídeos e músicas (seleção e menu ⋮)",
-      "Os vídeos abrem na orientação deles (16:9 horizontal, 9:16 vertical)"
+      "Botões Letra, Fila e EQ sem piscar nem mudar de letra; menu ⋮ das músicas mais curto; painel encostado em cima; vídeo não roda sozinho e preparação com anel e tempo; ilha com barras brancas; menos consumo de bateria em segundo plano"
     ],
     "urgent": false
   },

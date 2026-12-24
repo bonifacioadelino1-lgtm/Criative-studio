@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.61",
+    "date": "2026-12-24",
+    "notes": [
+      "Botões Letra, Fila e EQ sem piscar nem mudar de letra; menu ⋮ das músicas mais curto; painel encostado em cima; vídeo não roda sozinho e preparação com anel e tempo; ilha com barras brancas; menos consumo de bateria em segundo plano"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.60",
     "date": "2026-12-24",
     "notes": [
@@ -514,16 +522,6 @@
     "notes": [
       "Mais espaço no leitor de áudio do Android: sem o nome no cimo, engrenagem no canto",
       "Botão de reproduzir sem cor no Android e no Windows"
-    ]
-  },
-  {
-    "version": "6.1.1",
-    "date": "2026-12-17",
-    "notes": [
-      "Novo leitor de vídeo no Android (separador Vídeos)",
-      "Todos os formatos de vídeo, legendas e faixas de áudio",
-      "Botão de reproduzir sem cor",
-      "Avisos de atualização mais rápidos"
     ]
   }
 ]
