@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.72",
+  "version": "6.1.73",
   "date": "2026-12-24",
   "notes": [
-    "Músicas (leitor e mini player) começam sempre do início — sem retomar nem aviso; a passagem entre a janela e o mini player continua no mesmo ponto"
+    "Deslizar a capa de cima muda só de música (os separadores já não se mexem); o deslizar dos separadores só conta dentro da lista"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60170,
-    "versionName": "6.1.70",
+    "versionCode": 60173,
+    "versionName": "6.1.73",
     "parts": [
-      "android/6.1.70/PlayerCreative.apk.part0"
+      "android/6.1.73/PlayerCreative.apk.part0"
     ],
-    "size": 12279587,
-    "sha256": "65ede170991f09e7a756931ba0f21bc9ce5c2b9f0a088dce3b6d34c71170dd33",
+    "size": 12283683,
+    "sha256": "e03df97f88f00764c5447fff6ffc2de8aa8d27e11eefe094d4be31c2f10bad40",
     "date": "2026-12-24",
     "notes": [
-      "Vídeo: arrastar para baixo e janela flutuante sem parar nem saltar — o vídeo e o som continuam sempre, sem cortes"
+      "Deslizar a capa de cima muda só de música (os separadores já não se mexem); o deslizar dos separadores só conta dentro da lista"
     ],
     "urgent": false
   },
