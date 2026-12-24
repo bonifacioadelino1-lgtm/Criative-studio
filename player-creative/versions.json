@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.79",
+    "date": "2026-12-24",
+    "notes": [
+      "Atualizações aparecem logo após serem publicadas (sem esperar pela cópia de 5 minutos do GitHub)"
+    ],
+    "platform": "windows"
+  },
+  {
     "version": "6.1.78",
     "date": "2026-12-24",
     "notes": [
@@ -522,15 +530,6 @@
     "date": "2026-12-19",
     "notes": [
       "Windows: corrigido o vídeo que aparecia sem imagem (só som)"
-    ]
-  },
-  {
-    "version": "6.1.19",
-    "date": "2026-12-19",
-    "notes": [
-      "Windows: o vídeo fica sempre ajustado ao reduzir/aumentar a janela",
-      "Windows: volume mais estreito e discreto",
-      "Windows: removido o seletor de velocidade da barra"
     ]
   }
 ]

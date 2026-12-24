@@ -1,9 +1,9 @@
 {
   "app": "Player Creative",
-  "version": "6.1.78",
+  "version": "6.1.79",
   "date": "2026-12-24",
   "notes": [
-    "Atualizações aparecem logo após serem publicadas (sem esperar pela cópia de 5 minutos do GitHub); verificação a cada 10 minutos"
+    "Atualizações aparecem logo após serem publicadas (sem esperar pela cópia de 5 minutos do GitHub)"
   ],
   "urgent": false,
   "android": {
@@ -21,17 +21,17 @@
     "urgent": false
   },
   "windows": {
-    "version": "6.1.72",
+    "version": "6.1.79",
     "parts": [
-      "windows/6.1.72/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.72/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.72/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.79/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.79/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.79/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61281811,
-    "sha256": "4a4a5b214aa13343d20ee4619b3f9d587b890754a232c2c978932e1407142788",
+    "size": 61300475,
+    "sha256": "92d96a2beda2cbc76c12136dca27a5b5c35503226853ad10ef70c1459031bafb",
     "date": "2026-12-24",
     "notes": [
-      "Músicas (leitor e mini player) começam sempre do início — sem retomar nem aviso; a passagem entre a janela e o mini player continua no mesmo ponto"
+      "Atualizações aparecem logo após serem publicadas (sem esperar pela cópia de 5 minutos do GitHub)"
     ],
     "urgent": false
   }
