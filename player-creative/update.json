@@ -1,10 +1,12 @@
 {
   "app": "Player Creative",
-  "version": "6.1.57",
-  "date": "2026-12-21",
+  "version": "6.1.58",
+  "date": "2026-12-24",
   "notes": [
-    "Lombas da linha de reprodução brancas em todos os leitores (música, barra de baixo, ecrã principal, vídeo e widget)",
-    "Retirado o consumo de bateria das Definições"
+    "Equalizador do leitor: Graves, Agudos, Balanço e Transição cruzada com rodas (volumes redondos), e demonstração da transição cruzada",
+    "Balanço estéreo e equalizador passam a funcionar também nos vídeos",
+    "Ilha: com a música em pausa, fecha sozinha ao fim de 10 s",
+    "Ilha: 2 cliques numa zona vazia do ambiente de trabalho abrem-na, mesmo com a aplicação fechada ou depois de ligar o computador (pode desligar-se nas definições do Dynamic Spot)"
   ],
   "urgent": false,
   "android": {
@@ -23,20 +25,20 @@
     "urgent": false
   },
   "windows": {
-    "version": "6.1.56",
+    "version": "6.1.58",
     "parts": [
-      "windows/6.1.56/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.56/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.56/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.58/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.58/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.58/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61195158,
-    "sha256": "366e70aad57baf4ea59d954153ef0de582dcb04eac2f96e1738778eb4abac045",
-    "date": "2026-12-21",
+    "size": 61230959,
+    "sha256": "184035254e391deded22d0cd8e0ca3075cbf4715b8faa0a51206b72cfa790a4b",
+    "date": "2026-12-24",
     "notes": [
-      "Volume redondo do vídeo desenhado pelo próprio leitor: mesmo desenho, sem disco escuro por trás e sem cantos em escada; sombra suave e nítido em qualquer tamanho",
-      "Fechar a aplicação fecha tudo de uma vez (janelas, vídeo e processo), sem piscar",
-      "Menus (Média, Reprodução…) e painéis fecham ao clicar em qualquer sítio fora, também no vídeo (sem o pausar)",
-      "Mini player: clicar fora dele passa logo a ilha, com a mesma animação"
+      "Equalizador do leitor: Graves, Agudos, Balanço e Transição cruzada com rodas (volumes redondos), e demonstração da transição cruzada",
+      "Balanço estéreo e equalizador passam a funcionar também nos vídeos",
+      "Ilha: com a música em pausa, fecha sozinha ao fim de 10 s",
+      "Ilha: 2 cliques numa zona vazia do ambiente de trabalho abrem-na, mesmo com a aplicação fechada ou depois de ligar o computador (pode desligar-se nas definições do Dynamic Spot)"
     ],
     "urgent": false
   }

@@ -1,5 +1,16 @@
 [
   {
+    "version": "6.1.58",
+    "date": "2026-12-24",
+    "notes": [
+      "Equalizador do leitor: Graves, Agudos, Balanço e Transição cruzada com rodas (volumes redondos), e demonstração da transição cruzada",
+      "Balanço estéreo e equalizador passam a funcionar também nos vídeos",
+      "Ilha: com a música em pausa, fecha sozinha ao fim de 10 s",
+      "Ilha: 2 cliques numa zona vazia do ambiente de trabalho abrem-na, mesmo com a aplicação fechada ou depois de ligar o computador (pode desligar-se nas definições do Dynamic Spot)"
+    ],
+    "platform": "windows"
+  },
+  {
     "version": "6.1.57",
     "date": "2026-12-21",
     "notes": [
@@ -508,16 +519,6 @@
       "O site agora tem o Player Creative: leitor de áudio (telemóvel) e de vídeo e áudio (computador), com transferência direta",
       "Atualizações sempre com a mesma assinatura (a APK nova instala por cima da antiga)",
       "Pequenas melhorias nas atualizações automáticas"
-    ]
-  },
-  {
-    "version": "6.0.5",
-    "date": "2026-12-17",
-    "notes": [
-      "Atualizações automáticas: o Player Creative avisa quando há versão nova e atualiza-se sozinho (Android e Windows)",
-      "Volume a 100 % por omissão (Android, leitor e mini player)",
-      "Dynamic Spot aparece ao fim de 10 s",
-      "Capa e fundo trocam sem piscar; Formatos de áudio escondidos das Definições"
     ]
   }
 ]
