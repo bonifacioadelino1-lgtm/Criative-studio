@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.69",
+  "version": "6.1.70",
   "date": "2026-12-24",
   "notes": [
-    "Deslizar entre Músicas, Vídeos e Equalizador: direita→esquerda = seguinte, esquerda→direita = anterior; o ecrã segue o dedo e as pontas são elásticas"
+    "Vídeo: arrastar para baixo e janela flutuante sem parar nem saltar — o vídeo e o som continuam sempre, sem cortes"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60169,
-    "versionName": "6.1.69",
+    "versionCode": 60170,
+    "versionName": "6.1.70",
     "parts": [
-      "android/6.1.69/PlayerCreative.apk.part0"
+      "android/6.1.70/PlayerCreative.apk.part0"
     ],
     "size": 12279587,
-    "sha256": "7e591dd2606ff3f51721bcf47ec0761f12e7305a23fed33e1028951f0731ac04",
+    "sha256": "65ede170991f09e7a756931ba0f21bc9ce5c2b9f0a088dce3b6d34c71170dd33",
     "date": "2026-12-24",
     "notes": [
-      "Deslizar entre Músicas, Vídeos e Equalizador: direita→esquerda = seguinte, esquerda→direita = anterior; o ecrã segue o dedo e as pontas são elásticas"
+      "Vídeo: arrastar para baixo e janela flutuante sem parar nem saltar — o vídeo e o som continuam sempre, sem cortes"
     ],
     "urgent": false
   },

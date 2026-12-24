@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.70",
+    "date": "2026-12-24",
+    "notes": [
+      "Vídeo: arrastar para baixo e janela flutuante sem parar nem saltar — o vídeo e o som continuam sempre, sem cortes"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.69",
     "date": "2026-12-24",
     "notes": [
@@ -519,13 +527,6 @@
     "notes": [
       "Windows: leitor sem dourado, só vidro transparente",
       "Windows: volume compacto em quadradinhos"
-    ]
-  },
-  {
-    "version": "6.1.10",
-    "date": "2026-12-18",
-    "notes": [
-      "Avançar e recuar nos vídeos sem a imagem colar"
     ]
   }
 ]
