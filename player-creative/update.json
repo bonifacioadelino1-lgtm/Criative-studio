@@ -1,9 +1,9 @@
 {
   "app": "Player Creative",
-  "version": "6.1.62",
+  "version": "6.1.63",
   "date": "2026-12-24",
   "notes": [
-    "Vídeo: arrastar para baixo continua numa janela flutuante para escolher outro vídeo; músicas só se selecionam pelo botão Selecionar (toque longo não faz nada); botão continuar e linha do que já viu sem cor; resposta imediata ao toque em toda a aplicação"
+    "Ilha: som cinemático curto ao abrir (pode desligar-se em Dynamic Spot → Som ao abrir a ilha)"
   ],
   "urgent": false,
   "android": {
@@ -21,17 +21,17 @@
     "urgent": false
   },
   "windows": {
-    "version": "6.1.60",
+    "version": "6.1.63",
     "parts": [
-      "windows/6.1.60/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.60/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.60/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.63/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.63/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.63/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61240501,
-    "sha256": "e1457d698d0a93ecfeeb2a22641c256875108227e9aef8a54194904ea91e9ae2",
+    "size": 61273021,
+    "sha256": "f2e13e3901f3eff52e3696e2798f37e72297023db7e7b65f1dbcbc441210df32",
     "date": "2026-12-24",
     "notes": [
-      "Procurar atualizações sem internet mostra 'Sem internet'"
+      "Ilha: som cinemático curto ao abrir (pode desligar-se em Dynamic Spot → Som ao abrir a ilha)"
     ],
     "urgent": false
   }

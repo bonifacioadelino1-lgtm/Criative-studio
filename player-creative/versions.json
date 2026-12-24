@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.63",
+    "date": "2026-12-24",
+    "notes": [
+      "Ilha: som cinemático curto ao abrir (pode desligar-se em Dynamic Spot → Som ao abrir a ilha)"
+    ],
+    "platform": "windows"
+  },
+  {
     "version": "6.1.62",
     "date": "2026-12-24",
     "notes": [
@@ -515,13 +523,6 @@
     "notes": [
       "Widget: botão de reproduzir sem cor",
       "Linha de reprodução (lombas) suave, sem atrasos nem saltos"
-    ]
-  },
-  {
-    "version": "6.1.3",
-    "date": "2026-12-18",
-    "notes": [
-      "Apagar definitivamente do telemóvel: músicas e vídeos (pressão longa ou seleção)"
     ]
   }
 ]
