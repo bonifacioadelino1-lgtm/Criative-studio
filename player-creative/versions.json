@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.78",
+    "date": "2026-12-24",
+    "notes": [
+      "Atualizações aparecem logo após serem publicadas (sem esperar pela cópia de 5 minutos do GitHub); verificação a cada 10 minutos"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.77",
     "date": "2026-12-24",
     "notes": [
@@ -523,13 +531,6 @@
       "Windows: o vídeo fica sempre ajustado ao reduzir/aumentar a janela",
       "Windows: volume mais estreito e discreto",
       "Windows: removido o seletor de velocidade da barra"
-    ]
-  },
-  {
-    "version": "6.1.18",
-    "date": "2026-12-19",
-    "notes": [
-      "Windows: motor de vídeo mpv atualizado para a versão mais recente (0.40)"
     ]
   }
 ]

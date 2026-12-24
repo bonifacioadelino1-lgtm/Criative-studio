@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.77",
+  "version": "6.1.78",
   "date": "2026-12-24",
   "notes": [
-    "Janela flutuante do vídeo: segue o dedo em cada movimento, sem atraso, e fica onde a larga (já não salta para os lados)"
+    "Atualizações aparecem logo após serem publicadas (sem esperar pela cópia de 5 minutos do GitHub); verificação a cada 10 minutos"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60177,
-    "versionName": "6.1.77",
+    "versionCode": 60178,
+    "versionName": "6.1.78",
     "parts": [
-      "android/6.1.77/PlayerCreative.apk.part0"
+      "android/6.1.78/PlayerCreative.apk.part0"
     ],
     "size": 12283683,
-    "sha256": "9808e2be2d469af9960e6a58788a44b7f52287599b07c61c2bbf158fdd8ab31b",
+    "sha256": "8e8be90d87311fa8778bb28d9acd723e97e3cd8eaab18d2f2a2050e26488dc15",
     "date": "2026-12-24",
     "notes": [
-      "Janela flutuante do vídeo: segue o dedo em cada movimento, sem atraso, e fica onde a larga (já não salta para os lados)"
+      "Atualizações aparecem logo após serem publicadas (sem esperar pela cópia de 5 minutos do GitHub); verificação a cada 10 minutos"
     ],
     "urgent": false
   },
