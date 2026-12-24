@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.67",
+  "version": "6.1.68",
   "date": "2026-12-24",
   "notes": [
-    "Lombas pequenas e finas em todos os leitores (como no vídeo); leitor da ilha com lombas brancas; barrinhas da cápsula da ilha voltam à cor de antes"
+    "Botão reproduzir/pausa já não pisca; botão do leitor da ilha transparente; \"A procurar…\" dos vídeos no centro do ecrã"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60167,
-    "versionName": "6.1.67",
+    "versionCode": 60168,
+    "versionName": "6.1.68",
     "parts": [
-      "android/6.1.67/PlayerCreative.apk.part0"
+      "android/6.1.68/PlayerCreative.apk.part0"
     ],
     "size": 12279587,
-    "sha256": "20138c045a02bec936f5d57f37017dfb4b5c42eb49261d94ed3cd95391f91d20",
+    "sha256": "50fe2563471e12893ab0780d320afb7bd26f194bbd4201d0a5d106f9591b43de",
     "date": "2026-12-24",
     "notes": [
-      "Lombas pequenas e finas em todos os leitores (como no vídeo); leitor da ilha com lombas brancas; barrinhas da cápsula da ilha voltam à cor de antes"
+      "Botão reproduzir/pausa já não pisca; botão do leitor da ilha transparente; \"A procurar…\" dos vídeos no centro do ecrã"
     ],
     "urgent": false
   },

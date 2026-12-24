@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.68",
+    "date": "2026-12-24",
+    "notes": [
+      "Botão reproduzir/pausa já não pisca; botão do leitor da ilha transparente; \"A procurar…\" dos vídeos no centro do ecrã"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.67",
     "date": "2026-12-24",
     "notes": [
@@ -518,13 +526,6 @@
     "notes": [
       "Vídeos no Android: imagem com cor, brilho e nitidez corretos (HDR incluído)",
       "Conversões de vídeo com muito mais qualidade"
-    ]
-  },
-  {
-    "version": "6.1.8",
-    "date": "2026-12-18",
-    "notes": [
-      "Depois de atualizar, a aplicação volta a abrir sozinha"
     ]
   }
 ]
