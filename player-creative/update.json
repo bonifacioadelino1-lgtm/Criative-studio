@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.75",
+  "version": "6.1.76",
   "date": "2026-12-24",
   "notes": [
-    "Vídeos: um só botão \"Pastas\" que abre a lista de todas as pastas (em vez da fila de pastas); corrigida a lista de pastas que abria vazia"
+    "Vídeos: \"Pasta segura\" e \"Todos\" ficam onde estavam; as várias pastas passam a estar num só botão \"Pastas\" ao lado de \"Todos\""
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60175,
-    "versionName": "6.1.75",
+    "versionCode": 60176,
+    "versionName": "6.1.76",
     "parts": [
-      "android/6.1.75/PlayerCreative.apk.part0"
+      "android/6.1.76/PlayerCreative.apk.part0"
     ],
     "size": 12283683,
-    "sha256": "bd34ffd2b8f5903cd578e0864e8aa00e6262c951922c1c66dbd4f0e794d3c088",
+    "sha256": "ca415b6ae3558dde4560ce8df074cde48e99d07e9bb62ecc45d6dc3bc317ed86",
     "date": "2026-12-24",
     "notes": [
-      "Vídeos: um só botão \"Pastas\" que abre a lista de todas as pastas (em vez da fila de pastas); corrigida a lista de pastas que abria vazia"
+      "Vídeos: \"Pasta segura\" e \"Todos\" ficam onde estavam; as várias pastas passam a estar num só botão \"Pastas\" ao lado de \"Todos\""
     ],
     "urgent": false
   },

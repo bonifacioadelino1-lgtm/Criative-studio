@@ -3,6 +3,6 @@
 Esta pasta só guarda as atualizações do Player Creative (Windows e Android).
 As aplicações leem `update.json`. Não apagar nem mudar o nome desta pasta.
 
-Versão atual: **6.1.75** (2026-12-24)
+Versão atual: **6.1.76** (2026-12-24)
 
-- Vídeos: um só botão "Pastas" que abre a lista de todas as pastas (em vez da fila de pastas); corrigida a lista de pastas que abria vazia
+- Vídeos: "Pasta segura" e "Todos" ficam onde estavam; as várias pastas passam a estar num só botão "Pastas" ao lado de "Todos"

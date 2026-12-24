@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.76",
+    "date": "2026-12-24",
+    "notes": [
+      "Vídeos: \"Pasta segura\" e \"Todos\" ficam onde estavam; as várias pastas passam a estar num só botão \"Pastas\" ao lado de \"Todos\""
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.75",
     "date": "2026-12-24",
     "notes": [
@@ -521,13 +529,6 @@
     "date": "2026-12-19",
     "notes": [
       "Letras procuradas sozinhas e em silêncio, como nos outros leitores"
-    ]
-  },
-  {
-    "version": "6.1.16",
-    "date": "2026-12-19",
-    "notes": [
-      "Windows: novo motor de vídeo (mpv) — AVI, WMV, MKV e outros tocam sem conversão"
     ]
   }
 ]
