@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.81",
+  "version": "6.1.82",
   "date": "2026-12-24",
   "notes": [
-    "Janela flutuante: as barrinhas seguem o som real do vídeo (cada fala, cada batida), com a mesma análise da ilha"
+    "Horizontal e tablet: duas colunas — capa e controlos à esquerda, Músicas/Vídeos/Equalizador à direita; sem a barra \"Player Creative\" (engrenagem no canto da capa)"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60181,
-    "versionName": "6.1.81",
+    "versionCode": 60182,
+    "versionName": "6.1.82",
     "parts": [
-      "android/6.1.81/PlayerCreative.apk.part0"
+      "android/6.1.82/PlayerCreative.apk.part0"
     ],
     "size": 12283683,
-    "sha256": "54642da8021b7e489013adc6f9744ddff2b735061f87bc7f1271ebafcf5c596c",
+    "sha256": "1ab64fb6aa6818f1db923fcbd697f1c3c2a6036b2b6f7891f734078063eae6b9",
     "date": "2026-12-24",
     "notes": [
-      "Janela flutuante: as barrinhas seguem o som real do vídeo (cada fala, cada batida), com a mesma análise da ilha"
+      "Horizontal e tablet: duas colunas — capa e controlos à esquerda, Músicas/Vídeos/Equalizador à direita; sem a barra \"Player Creative\" (engrenagem no canto da capa)"
     ],
     "urgent": false
   },

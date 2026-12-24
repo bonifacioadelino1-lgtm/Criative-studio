@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.82",
+    "date": "2026-12-24",
+    "notes": [
+      "Horizontal e tablet: duas colunas — capa e controlos à esquerda, Músicas/Vídeos/Equalizador à direita; sem a barra \"Player Creative\" (engrenagem no canto da capa)"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.81",
     "date": "2026-12-24",
     "notes": [
@@ -522,14 +530,6 @@
       "Windows: dois cliques no vídeo voltam a abrir e fechar o ecrã inteiro",
       "Windows: em ecrã inteiro, mexer o rato mostra os controlos para sair (e ESC também sai)",
       "Windows: removida a linha transparente que aparecia a subir sobre o vídeo"
-    ]
-  },
-  {
-    "version": "6.1.22",
-    "date": "2026-12-19",
-    "notes": [
-      "Windows: ecrã inteiro do leitor de vídeo volta a funcionar (duplo clique, tecla F, botão; ESC sai)",
-      "Windows: melhor qualidade de imagem (ampliação nítida e remoção de blocos em vídeos fracos)"
     ]
   }
 ]
