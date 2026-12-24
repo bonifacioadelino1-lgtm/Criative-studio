@@ -1,26 +1,36 @@
 {
   "app": "Player Creative",
-  "version": "6.1.58",
+  "version": "6.1.59",
   "date": "2026-12-24",
   "notes": [
-    "Equalizador do leitor: Graves, Agudos, Balanço e Transição cruzada com rodas (volumes redondos), e demonstração da transição cruzada",
-    "Balanço estéreo e equalizador passam a funcionar também nos vídeos",
-    "Ilha: com a música em pausa, fecha sozinha ao fim de 10 s",
-    "Ilha: 2 cliques numa zona vazia do ambiente de trabalho abrem-na, mesmo com a aplicação fechada ou depois de ligar o computador (pode desligar-se nas definições do Dynamic Spot)"
+    "Procurar atualizações sem internet mostra 'Sem internet'",
+    "Capa sem baralhar ao mudar de música (o batimento pára durante a troca)",
+    "Fila: tocar fora dela fecha-a; a lista já não pisca ao arrastar",
+    "Painel de reprodução do ecrã principal encostado em cima",
+    "Vídeos: botão Pasta segura no sítio de Pastas (cor neutra); vista em lista ou em grelha",
+    "Mover para a pasta segura sem o Android pedir confirmação de cada vez (Gestão de multimédia, pedido único)",
+    "Partilhar vídeos e músicas (seleção e menu ⋮)",
+    "Os vídeos abrem na orientação deles (16:9 horizontal, 9:16 vertical)"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60157,
-    "versionName": "6.1.57",
+    "versionCode": 60159,
+    "versionName": "6.1.59",
     "parts": [
-      "android/6.1.57/PlayerCreative.apk.part0"
+      "android/6.1.59/PlayerCreative.apk.part0"
     ],
-    "size": 12197667,
-    "sha256": "4c572240704f39a7d53c15c40986ea1472680d8901279f461fd82bad724e9760",
-    "date": "2026-12-21",
+    "size": 12201763,
+    "sha256": "0400856e2909ec2e34785f320bd9a968e8389c32e9da4051e997856a839ab852",
+    "date": "2026-12-24",
     "notes": [
-      "Lombas da linha de reprodução brancas em todos os leitores (música, barra de baixo, ecrã principal, vídeo e widget)",
-      "Retirado o consumo de bateria das Definições"
+      "Procurar atualizações sem internet mostra 'Sem internet'",
+      "Capa sem baralhar ao mudar de música (o batimento pára durante a troca)",
+      "Fila: tocar fora dela fecha-a; a lista já não pisca ao arrastar",
+      "Painel de reprodução do ecrã principal encostado em cima",
+      "Vídeos: botão Pasta segura no sítio de Pastas (cor neutra); vista em lista ou em grelha",
+      "Mover para a pasta segura sem o Android pedir confirmação de cada vez (Gestão de multimédia, pedido único)",
+      "Partilhar vídeos e músicas (seleção e menu ⋮)",
+      "Os vídeos abrem na orientação deles (16:9 horizontal, 9:16 vertical)"
     ],
     "urgent": false
   },

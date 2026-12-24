@@ -1,5 +1,20 @@
 [
   {
+    "version": "6.1.59",
+    "date": "2026-12-24",
+    "notes": [
+      "Procurar atualizações sem internet mostra 'Sem internet'",
+      "Capa sem baralhar ao mudar de música (o batimento pára durante a troca)",
+      "Fila: tocar fora dela fecha-a; a lista já não pisca ao arrastar",
+      "Painel de reprodução do ecrã principal encostado em cima",
+      "Vídeos: botão Pasta segura no sítio de Pastas (cor neutra); vista em lista ou em grelha",
+      "Mover para a pasta segura sem o Android pedir confirmação de cada vez (Gestão de multimédia, pedido único)",
+      "Partilhar vídeos e músicas (seleção e menu ⋮)",
+      "Os vídeos abrem na orientação deles (16:9 horizontal, 9:16 vertical)"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.58",
     "date": "2026-12-24",
     "notes": [
@@ -510,15 +525,6 @@
       "Android: corrigida a barra do leitor que desaparecia e o leitor que congelava",
       "Fundos desfocados muito mais leves para o telemóvel (mesmo aspeto)",
       "O telemóvel reduz sozinho as animações se ficar lento"
-    ]
-  },
-  {
-    "version": "6.0.6",
-    "date": "2026-12-17",
-    "notes": [
-      "O site agora tem o Player Creative: leitor de áudio (telemóvel) e de vídeo e áudio (computador), com transferência direta",
-      "Atualizações sempre com a mesma assinatura (a APK nova instala por cima da antiga)",
-      "Pequenas melhorias nas atualizações automáticas"
     ]
   }
 ]

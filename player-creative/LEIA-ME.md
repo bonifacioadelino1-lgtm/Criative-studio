@@ -3,9 +3,13 @@
 Esta pasta só guarda as atualizações do Player Creative (Windows e Android).
 As aplicações leem `update.json`. Não apagar nem mudar o nome desta pasta.
 
-Versão atual: **6.1.58** (2026-12-24)
+Versão atual: **6.1.59** (2026-12-24)
 
-- Equalizador do leitor: Graves, Agudos, Balanço e Transição cruzada com rodas (volumes redondos), e demonstração da transição cruzada
-- Balanço estéreo e equalizador passam a funcionar também nos vídeos
-- Ilha: com a música em pausa, fecha sozinha ao fim de 10 s
-- Ilha: 2 cliques numa zona vazia do ambiente de trabalho abrem-na, mesmo com a aplicação fechada ou depois de ligar o computador (pode desligar-se nas definições do Dynamic Spot)
+- Procurar atualizações sem internet mostra 'Sem internet'
+- Capa sem baralhar ao mudar de música (o batimento pára durante a troca)
+- Fila: tocar fora dela fecha-a; a lista já não pisca ao arrastar
+- Painel de reprodução do ecrã principal encostado em cima
+- Vídeos: botão Pasta segura no sítio de Pastas (cor neutra); vista em lista ou em grelha
+- Mover para a pasta segura sem o Android pedir confirmação de cada vez (Gestão de multimédia, pedido único)
+- Partilhar vídeos e músicas (seleção e menu ⋮)
+- Os vídeos abrem na orientação deles (16:9 horizontal, 9:16 vertical)
