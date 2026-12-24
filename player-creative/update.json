@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.80",
+  "version": "6.1.81",
   "date": "2026-12-24",
   "notes": [
-    "Janela flutuante do vídeo: barrinhas como as da ilha ao lado do botão de reproduzir, a seguir o som do vídeo"
+    "Janela flutuante: as barrinhas seguem o som real do vídeo (cada fala, cada batida), com a mesma análise da ilha"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60180,
-    "versionName": "6.1.80",
+    "versionCode": 60181,
+    "versionName": "6.1.81",
     "parts": [
-      "android/6.1.80/PlayerCreative.apk.part0"
+      "android/6.1.81/PlayerCreative.apk.part0"
     ],
     "size": 12283683,
-    "sha256": "4cf11c7bae550ac056ef5559c7a759683905d3e7843531c0a8b4c359004a29c2",
+    "sha256": "54642da8021b7e489013adc6f9744ddff2b735061f87bc7f1271ebafcf5c596c",
     "date": "2026-12-24",
     "notes": [
-      "Janela flutuante do vídeo: barrinhas como as da ilha ao lado do botão de reproduzir, a seguir o som do vídeo"
+      "Janela flutuante: as barrinhas seguem o som real do vídeo (cada fala, cada batida), com a mesma análise da ilha"
     ],
     "urgent": false
   },

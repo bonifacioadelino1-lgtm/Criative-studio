@@ -3,6 +3,6 @@
 Esta pasta só guarda as atualizações do Player Creative (Windows e Android).
 As aplicações leem `update.json`. Não apagar nem mudar o nome desta pasta.
 
-Versão atual: **6.1.80** (2026-12-24)
+Versão atual: **6.1.81** (2026-12-24)
 
-- Janela flutuante do vídeo: barrinhas como as da ilha ao lado do botão de reproduzir, a seguir o som do vídeo
+- Janela flutuante: as barrinhas seguem o som real do vídeo (cada fala, cada batida), com a mesma análise da ilha

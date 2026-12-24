@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.81",
+    "date": "2026-12-24",
+    "notes": [
+      "Janela flutuante: as barrinhas seguem o som real do vídeo (cada fala, cada batida), com a mesma análise da ilha"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.80",
     "date": "2026-12-24",
     "notes": [
@@ -522,15 +530,6 @@
     "notes": [
       "Windows: ecrã inteiro do leitor de vídeo volta a funcionar (duplo clique, tecla F, botão; ESC sai)",
       "Windows: melhor qualidade de imagem (ampliação nítida e remoção de blocos em vídeos fracos)"
-    ]
-  },
-  {
-    "version": "6.1.21",
-    "date": "2026-12-19",
-    "notes": [
-      "Windows: corrigido o vídeo sem imagem (agora a imagem fica sempre por cima da área do leitor)",
-      "Windows: todos os formatos de vídeo (MP4, MKV, AVI, TS, WMV…) abrem diretamente no mesmo leitor",
-      "Windows: botão para abrir os vídeos sempre com o Player Creative"
     ]
   }
 ]
