@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.74",
+    "date": "2026-12-24",
+    "notes": [
+      "Ecrã principal: sem os anéis redondos atrás da capa (as linhas do leitor ficam)"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.73",
     "date": "2026-12-24",
     "notes": [
@@ -520,14 +528,6 @@
     "notes": [
       "Interruptor: procurar atualizações sozinho",
       "Menos memória nas listas (miniaturas leves)"
-    ]
-  },
-  {
-    "version": "6.1.14",
-    "date": "2026-12-19",
-    "notes": [
-      "Funciona 100 por cento offline: sem pedidos automáticos à internet",
-      "Windows: corrigido o esgotamento de memória (erro 0xc000012d)"
     ]
   }
 ]

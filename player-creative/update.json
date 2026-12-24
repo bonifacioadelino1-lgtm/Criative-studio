@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.73",
+  "version": "6.1.74",
   "date": "2026-12-24",
   "notes": [
-    "Deslizar a capa de cima muda só de música (os separadores já não se mexem); o deslizar dos separadores só conta dentro da lista"
+    "Ecrã principal: sem os anéis redondos atrás da capa (as linhas do leitor ficam)"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60173,
-    "versionName": "6.1.73",
+    "versionCode": 60174,
+    "versionName": "6.1.74",
     "parts": [
-      "android/6.1.73/PlayerCreative.apk.part0"
+      "android/6.1.74/PlayerCreative.apk.part0"
     ],
     "size": 12283683,
-    "sha256": "e03df97f88f00764c5447fff6ffc2de8aa8d27e11eefe094d4be31c2f10bad40",
+    "sha256": "decddd7f9d21eb92d8d7c828aae8a4e85327f15f814a0cd6bce400b51b0f4750",
     "date": "2026-12-24",
     "notes": [
-      "Deslizar a capa de cima muda só de música (os separadores já não se mexem); o deslizar dos separadores só conta dentro da lista"
+      "Ecrã principal: sem os anéis redondos atrás da capa (as linhas do leitor ficam)"
     ],
     "urgent": false
   },
