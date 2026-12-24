@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.84",
+    "date": "2026-12-24",
+    "notes": [
+      "Mini player: menu do botão direito com Editar etiquetas e capa (sem Fixar posição, Esconder lista, Modo e Fechar); sol/lua ao lado da engrenagem. Editor de etiquetas redesenhado e que grava no próprio ficheiro (título, artista, álbum, ano, género, faixa, compositor, comentário, letra e capa). Leitor de vídeo: sem balanço estéreo e normalização; saídas de áudio do Windows a aparecer; janela de saída de áudio mais pequena; equalizador só no menu Áudio. Corrigido erro que podia travar o arranque"
+    ],
+    "platform": "windows"
+  },
+  {
     "version": "6.1.83",
     "date": "2026-12-24",
     "notes": [
@@ -521,14 +529,6 @@
     "notes": [
       "Windows: novo leitor de vídeo — o vídeo ocupa a janela toda",
       "Windows: menus e controlos em faixas escuras que se escondem com o rato parado e voltam ao mexer o rato"
-    ]
-  },
-  {
-    "version": "6.1.24",
-    "date": "2026-12-19",
-    "notes": [
-      "Windows: abrir os menus (Média, Reprodução, Áudio, Vídeo…) já não esconde o vídeo",
-      "Windows: um clique pausa e volta a tocar; dois cliques abrem e fecham o ecrã inteiro"
     ]
   }
 ]
