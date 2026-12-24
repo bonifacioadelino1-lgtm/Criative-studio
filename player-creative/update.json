@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.61",
+  "version": "6.1.62",
   "date": "2026-12-24",
   "notes": [
-    "Botões Letra, Fila e EQ sem piscar nem mudar de letra; menu ⋮ das músicas mais curto; painel encostado em cima; vídeo não roda sozinho e preparação com anel e tempo; ilha com barras brancas; menos consumo de bateria em segundo plano"
+    "Vídeo: arrastar para baixo continua numa janela flutuante para escolher outro vídeo; músicas só se selecionam pelo botão Selecionar (toque longo não faz nada); botão continuar e linha do que já viu sem cor; resposta imediata ao toque em toda a aplicação"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60161,
-    "versionName": "6.1.61",
+    "versionCode": 60162,
+    "versionName": "6.1.62",
     "parts": [
-      "android/6.1.61/PlayerCreative.apk.part0"
+      "android/6.1.62/PlayerCreative.apk.part0"
     ],
-    "size": 12201763,
-    "sha256": "ec803d4c20b1e66bfce9e702dda6d388cdfba0757b3e90704f045651c31c800e",
+    "size": 12250915,
+    "sha256": "2ba2cd6776551ad619d2f45a9b2884e062df0857d45740a5b47ed865f7e4af3e",
     "date": "2026-12-24",
     "notes": [
-      "Botões Letra, Fila e EQ sem piscar nem mudar de letra; menu ⋮ das músicas mais curto; painel encostado em cima; vídeo não roda sozinho e preparação com anel e tempo; ilha com barras brancas; menos consumo de bateria em segundo plano"
+      "Vídeo: arrastar para baixo continua numa janela flutuante para escolher outro vídeo; músicas só se selecionam pelo botão Selecionar (toque longo não faz nada); botão continuar e linha do que já viu sem cor; resposta imediata ao toque em toda a aplicação"
     ],
     "urgent": false
   },

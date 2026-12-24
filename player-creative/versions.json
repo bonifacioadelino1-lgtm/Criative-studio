@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.62",
+    "date": "2026-12-24",
+    "notes": [
+      "Vídeo: arrastar para baixo continua numa janela flutuante para escolher outro vídeo; músicas só se selecionam pelo botão Selecionar (toque longo não faz nada); botão continuar e linha do que já viu sem cor; resposta imediata ao toque em toda a aplicação"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.61",
     "date": "2026-12-24",
     "notes": [
@@ -514,14 +522,6 @@
     "date": "2026-12-18",
     "notes": [
       "Apagar definitivamente do telemóvel: músicas e vídeos (pressão longa ou seleção)"
-    ]
-  },
-  {
-    "version": "6.1.2",
-    "date": "2026-12-18",
-    "notes": [
-      "Mais espaço no leitor de áudio do Android: sem o nome no cimo, engrenagem no canto",
-      "Botão de reproduzir sem cor no Android e no Windows"
     ]
   }
 ]
