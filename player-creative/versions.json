@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.75",
+    "date": "2026-12-24",
+    "notes": [
+      "Vídeos: um só botão \"Pastas\" que abre a lista de todas as pastas (em vez da fila de pastas); corrigida a lista de pastas que abria vazia"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.74",
     "date": "2026-12-24",
     "notes": [
@@ -520,14 +528,6 @@
     "date": "2026-12-19",
     "notes": [
       "Windows: novo motor de vídeo (mpv) — AVI, WMV, MKV e outros tocam sem conversão"
-    ]
-  },
-  {
-    "version": "6.1.15",
-    "date": "2026-12-19",
-    "notes": [
-      "Interruptor: procurar atualizações sozinho",
-      "Menos memória nas listas (miniaturas leves)"
     ]
   }
 ]
