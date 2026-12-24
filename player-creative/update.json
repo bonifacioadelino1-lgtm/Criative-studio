@@ -1,9 +1,9 @@
 {
   "app": "Player Creative",
-  "version": "6.1.64",
+  "version": "6.1.65",
   "date": "2026-12-24",
   "notes": [
-    "Janela flutuante do vídeo: a imagem encolhe debaixo do dedo com a lista por trás, fica onde se larga com animação de mola; tocar na janela volta ao leitor (já não abre outro vídeo); atirar para o lado fecha"
+    "Ilha: novo som digital ao abrir"
   ],
   "urgent": false,
   "android": {
@@ -21,17 +21,17 @@
     "urgent": false
   },
   "windows": {
-    "version": "6.1.63",
+    "version": "6.1.65",
     "parts": [
-      "windows/6.1.63/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.63/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.63/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.65/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.65/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.65/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61273021,
-    "sha256": "f2e13e3901f3eff52e3696e2798f37e72297023db7e7b65f1dbcbc441210df32",
+    "size": 61284284,
+    "sha256": "248588d3a02c5859e5e61f06cc36d454f4a1bd7053751cb99cbbbc947ac11de2",
     "date": "2026-12-24",
     "notes": [
-      "Ilha: som cinemático curto ao abrir (pode desligar-se em Dynamic Spot → Som ao abrir a ilha)"
+      "Ilha: novo som digital ao abrir"
     ],
     "urgent": false
   }

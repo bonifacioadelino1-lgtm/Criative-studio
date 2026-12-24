@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.65",
+    "date": "2026-12-24",
+    "notes": [
+      "Ilha: novo som digital ao abrir"
+    ],
+    "platform": "windows"
+  },
+  {
     "version": "6.1.64",
     "date": "2026-12-24",
     "notes": [
@@ -515,14 +523,6 @@
     "date": "2026-12-18",
     "notes": [
       "Ícone de Definições: engrenagem profissional"
-    ]
-  },
-  {
-    "version": "6.1.5",
-    "date": "2026-12-18",
-    "notes": [
-      "Músicas sem capa: sem ícone de imagem partida",
-      "Editar etiquetas e capa grava definitivamente no ficheiro"
     ]
   }
 ]
