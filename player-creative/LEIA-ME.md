@@ -3,6 +3,6 @@
 Esta pasta só guarda as atualizações do Player Creative (Windows e Android).
 As aplicações leem `update.json`. Não apagar nem mudar o nome desta pasta.
 
-Versão atual: **6.1.82** (2026-12-24)
+Versão atual: **6.1.83** (2026-12-24)
 
-- Horizontal e tablet: duas colunas — capa e controlos à esquerda, Músicas/Vídeos/Equalizador à direita; sem a barra "Player Creative" (engrenagem no canto da capa)
+- Horizontal/tablet: o vídeo toca no painel da capa (tocar = ecrã cheio, voltar = painel, sem rodar para vertical); sem janela flutuante deitado (ao rodar passa a painel e vice-versa); painel encostado em cima

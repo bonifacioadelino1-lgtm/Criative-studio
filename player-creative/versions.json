@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.83",
+    "date": "2026-12-24",
+    "notes": [
+      "Horizontal/tablet: o vídeo toca no painel da capa (tocar = ecrã cheio, voltar = painel, sem rodar para vertical); sem janela flutuante deitado (ao rodar passa a painel e vice-versa); painel encostado em cima"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.82",
     "date": "2026-12-24",
     "notes": [
@@ -521,15 +529,6 @@
     "notes": [
       "Windows: abrir os menus (Média, Reprodução, Áudio, Vídeo…) já não esconde o vídeo",
       "Windows: um clique pausa e volta a tocar; dois cliques abrem e fecham o ecrã inteiro"
-    ]
-  },
-  {
-    "version": "6.1.23",
-    "date": "2026-12-19",
-    "notes": [
-      "Windows: dois cliques no vídeo voltam a abrir e fechar o ecrã inteiro",
-      "Windows: em ecrã inteiro, mexer o rato mostra os controlos para sair (e ESC também sai)",
-      "Windows: removida a linha transparente que aparecia a subir sobre o vídeo"
     ]
   }
 ]

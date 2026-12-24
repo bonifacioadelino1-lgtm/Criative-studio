@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.82",
+  "version": "6.1.83",
   "date": "2026-12-24",
   "notes": [
-    "Horizontal e tablet: duas colunas — capa e controlos à esquerda, Músicas/Vídeos/Equalizador à direita; sem a barra \"Player Creative\" (engrenagem no canto da capa)"
+    "Horizontal/tablet: o vídeo toca no painel da capa (tocar = ecrã cheio, voltar = painel, sem rodar para vertical); sem janela flutuante deitado (ao rodar passa a painel e vice-versa); painel encostado em cima"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60182,
-    "versionName": "6.1.82",
+    "versionCode": 60183,
+    "versionName": "6.1.83",
     "parts": [
-      "android/6.1.82/PlayerCreative.apk.part0"
+      "android/6.1.83/PlayerCreative.apk.part0"
     ],
-    "size": 12283683,
-    "sha256": "1ab64fb6aa6818f1db923fcbd697f1c3c2a6036b2b6f7891f734078063eae6b9",
+    "size": 12287779,
+    "sha256": "a6fcf6938dacd18f29f043e43de9e4238a7ccebf9fa15e3684d32ba1d34d0054",
     "date": "2026-12-24",
     "notes": [
-      "Horizontal e tablet: duas colunas — capa e controlos à esquerda, Músicas/Vídeos/Equalizador à direita; sem a barra \"Player Creative\" (engrenagem no canto da capa)"
+      "Horizontal/tablet: o vídeo toca no painel da capa (tocar = ecrã cheio, voltar = painel, sem rodar para vertical); sem janela flutuante deitado (ao rodar passa a painel e vice-versa); painel encostado em cima"
     ],
     "urgent": false
   },
