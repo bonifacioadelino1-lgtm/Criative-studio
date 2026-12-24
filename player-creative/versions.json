@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.64",
+    "date": "2026-12-24",
+    "notes": [
+      "Janela flutuante do vídeo: a imagem encolhe debaixo do dedo com a lista por trás, fica onde se larga com animação de mola; tocar na janela volta ao leitor (já não abre outro vídeo); atirar para o lado fecha"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.63",
     "date": "2026-12-24",
     "notes": [
@@ -515,14 +523,6 @@
     "notes": [
       "Músicas sem capa: sem ícone de imagem partida",
       "Editar etiquetas e capa grava definitivamente no ficheiro"
-    ]
-  },
-  {
-    "version": "6.1.4",
-    "date": "2026-12-18",
-    "notes": [
-      "Widget: botão de reproduzir sem cor",
-      "Linha de reprodução (lombas) suave, sem atrasos nem saltos"
     ]
   }
 ]

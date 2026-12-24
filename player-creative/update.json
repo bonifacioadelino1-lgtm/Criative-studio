@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.63",
+  "version": "6.1.64",
   "date": "2026-12-24",
   "notes": [
-    "Ilha: som cinemático curto ao abrir (pode desligar-se em Dynamic Spot → Som ao abrir a ilha)"
+    "Janela flutuante do vídeo: a imagem encolhe debaixo do dedo com a lista por trás, fica onde se larga com animação de mola; tocar na janela volta ao leitor (já não abre outro vídeo); atirar para o lado fecha"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60162,
-    "versionName": "6.1.62",
+    "versionCode": 60164,
+    "versionName": "6.1.64",
     "parts": [
-      "android/6.1.62/PlayerCreative.apk.part0"
+      "android/6.1.64/PlayerCreative.apk.part0"
     ],
-    "size": 12250915,
-    "sha256": "2ba2cd6776551ad619d2f45a9b2884e062df0857d45740a5b47ed865f7e4af3e",
+    "size": 12279587,
+    "sha256": "27d670eca6522ef7879f4489eb8785097b4091af69ab75bbd5ea1429193d9ce8",
     "date": "2026-12-24",
     "notes": [
-      "Vídeo: arrastar para baixo continua numa janela flutuante para escolher outro vídeo; músicas só se selecionam pelo botão Selecionar (toque longo não faz nada); botão continuar e linha do que já viu sem cor; resposta imediata ao toque em toda a aplicação"
+      "Janela flutuante do vídeo: a imagem encolhe debaixo do dedo com a lista por trás, fica onde se larga com animação de mola; tocar na janela volta ao leitor (já não abre outro vídeo); atirar para o lado fecha"
     ],
     "urgent": false
   },
