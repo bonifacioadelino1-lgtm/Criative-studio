@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.66",
+  "version": "6.1.67",
   "date": "2026-12-24",
   "notes": [
-    "Janela flutuante: tocar noutro vídeo da lista troca o vídeo dentro da janela (o leitor só abre ao tocar na janela)"
+    "Lombas pequenas e finas em todos os leitores (como no vídeo); leitor da ilha com lombas brancas; barrinhas da cápsula da ilha voltam à cor de antes"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60166,
-    "versionName": "6.1.66",
+    "versionCode": 60167,
+    "versionName": "6.1.67",
     "parts": [
-      "android/6.1.66/PlayerCreative.apk.part0"
+      "android/6.1.67/PlayerCreative.apk.part0"
     ],
     "size": 12279587,
-    "sha256": "4b0d928b3a3fd9d2d5b7e521e63d5459d904d51a74b96b13e67f57d38059085a",
+    "sha256": "20138c045a02bec936f5d57f37017dfb4b5c42eb49261d94ed3cd95391f91d20",
     "date": "2026-12-24",
     "notes": [
-      "Janela flutuante: tocar noutro vídeo da lista troca o vídeo dentro da janela (o leitor só abre ao tocar na janela)"
+      "Lombas pequenas e finas em todos os leitores (como no vídeo); leitor da ilha com lombas brancas; barrinhas da cápsula da ilha voltam à cor de antes"
     ],
     "urgent": false
   },

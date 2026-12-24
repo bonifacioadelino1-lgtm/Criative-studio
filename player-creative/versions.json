@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.67",
+    "date": "2026-12-24",
+    "notes": [
+      "Lombas pequenas e finas em todos os leitores (como no vídeo); leitor da ilha com lombas brancas; barrinhas da cápsula da ilha voltam à cor de antes"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.66",
     "date": "2026-12-24",
     "notes": [
@@ -517,13 +525,6 @@
     "date": "2026-12-18",
     "notes": [
       "Depois de atualizar, a aplicação volta a abrir sozinha"
-    ]
-  },
-  {
-    "version": "6.1.7",
-    "date": "2026-12-18",
-    "notes": [
-      "Engrenagem das Definições gira ao tocar"
     ]
   }
 ]
