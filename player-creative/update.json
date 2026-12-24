@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.68",
+  "version": "6.1.69",
   "date": "2026-12-24",
   "notes": [
-    "Botão reproduzir/pausa já não pisca; botão do leitor da ilha transparente; \"A procurar…\" dos vídeos no centro do ecrã"
+    "Deslizar entre Músicas, Vídeos e Equalizador: direita→esquerda = seguinte, esquerda→direita = anterior; o ecrã segue o dedo e as pontas são elásticas"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60168,
-    "versionName": "6.1.68",
+    "versionCode": 60169,
+    "versionName": "6.1.69",
     "parts": [
-      "android/6.1.68/PlayerCreative.apk.part0"
+      "android/6.1.69/PlayerCreative.apk.part0"
     ],
     "size": 12279587,
-    "sha256": "50fe2563471e12893ab0780d320afb7bd26f194bbd4201d0a5d106f9591b43de",
+    "sha256": "7e591dd2606ff3f51721bcf47ec0761f12e7305a23fed33e1028951f0731ac04",
     "date": "2026-12-24",
     "notes": [
-      "Botão reproduzir/pausa já não pisca; botão do leitor da ilha transparente; \"A procurar…\" dos vídeos no centro do ecrã"
+      "Deslizar entre Músicas, Vídeos e Equalizador: direita→esquerda = seguinte, esquerda→direita = anterior; o ecrã segue o dedo e as pontas são elásticas"
     ],
     "urgent": false
   },
