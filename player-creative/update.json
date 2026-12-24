@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.76",
+  "version": "6.1.77",
   "date": "2026-12-24",
   "notes": [
-    "Vídeos: \"Pasta segura\" e \"Todos\" ficam onde estavam; as várias pastas passam a estar num só botão \"Pastas\" ao lado de \"Todos\""
+    "Janela flutuante do vídeo: segue o dedo em cada movimento, sem atraso, e fica onde a larga (já não salta para os lados)"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60176,
-    "versionName": "6.1.76",
+    "versionCode": 60177,
+    "versionName": "6.1.77",
     "parts": [
-      "android/6.1.76/PlayerCreative.apk.part0"
+      "android/6.1.77/PlayerCreative.apk.part0"
     ],
     "size": 12283683,
-    "sha256": "ca415b6ae3558dde4560ce8df074cde48e99d07e9bb62ecc45d6dc3bc317ed86",
+    "sha256": "9808e2be2d469af9960e6a58788a44b7f52287599b07c61c2bbf158fdd8ab31b",
     "date": "2026-12-24",
     "notes": [
-      "Vídeos: \"Pasta segura\" e \"Todos\" ficam onde estavam; as várias pastas passam a estar num só botão \"Pastas\" ao lado de \"Todos\""
+      "Janela flutuante do vídeo: segue o dedo em cada movimento, sem atraso, e fica onde a larga (já não salta para os lados)"
     ],
     "urgent": false
   },

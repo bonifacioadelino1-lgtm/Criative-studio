@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.77",
+    "date": "2026-12-24",
+    "notes": [
+      "Janela flutuante do vídeo: segue o dedo em cada movimento, sem atraso, e fica onde a larga (já não salta para os lados)"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.76",
     "date": "2026-12-24",
     "notes": [
@@ -522,13 +530,6 @@
     "date": "2026-12-19",
     "notes": [
       "Windows: motor de vídeo mpv atualizado para a versão mais recente (0.40)"
-    ]
-  },
-  {
-    "version": "6.1.17",
-    "date": "2026-12-19",
-    "notes": [
-      "Letras procuradas sozinhas e em silêncio, como nos outros leitores"
     ]
   }
 ]
