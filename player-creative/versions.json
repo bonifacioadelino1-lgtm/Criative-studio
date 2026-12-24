@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.66",
+    "date": "2026-12-24",
+    "notes": [
+      "Janela flutuante: tocar noutro vídeo da lista troca o vídeo dentro da janela (o leitor só abre ao tocar na janela)"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.65",
     "date": "2026-12-24",
     "notes": [
@@ -516,13 +524,6 @@
     "date": "2026-12-18",
     "notes": [
       "Engrenagem das Definições gira ao tocar"
-    ]
-  },
-  {
-    "version": "6.1.6",
-    "date": "2026-12-18",
-    "notes": [
-      "Ícone de Definições: engrenagem profissional"
     ]
   }
 ]

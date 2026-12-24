@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.65",
+  "version": "6.1.66",
   "date": "2026-12-24",
   "notes": [
-    "Ilha: novo som digital ao abrir"
+    "Janela flutuante: tocar noutro vídeo da lista troca o vídeo dentro da janela (o leitor só abre ao tocar na janela)"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60164,
-    "versionName": "6.1.64",
+    "versionCode": 60166,
+    "versionName": "6.1.66",
     "parts": [
-      "android/6.1.64/PlayerCreative.apk.part0"
+      "android/6.1.66/PlayerCreative.apk.part0"
     ],
     "size": 12279587,
-    "sha256": "27d670eca6522ef7879f4489eb8785097b4091af69ab75bbd5ea1429193d9ce8",
+    "sha256": "4b0d928b3a3fd9d2d5b7e521e63d5459d904d51a74b96b13e67f57d38059085a",
     "date": "2026-12-24",
     "notes": [
-      "Janela flutuante do vídeo: a imagem encolhe debaixo do dedo com a lista por trás, fica onde se larga com animação de mola; tocar na janela volta ao leitor (já não abre outro vídeo); atirar para o lado fecha"
+      "Janela flutuante: tocar noutro vídeo da lista troca o vídeo dentro da janela (o leitor só abre ao tocar na janela)"
     ],
     "urgent": false
   },
