@@ -1,9 +1,9 @@
 {
   "app": "Player Creative",
-  "version": "6.1.71",
+  "version": "6.1.72",
   "date": "2026-12-24",
   "notes": [
-    "Leitor de vídeo: continua de onde parou com aviso \"A continuar de…\" e botão \"Desde o início\"; nova engrenagem \"Opções do vídeo\" na barra (ligar/desligar, ver do início, esquecer pontos)"
+    "Músicas (leitor e mini player) começam sempre do início — sem retomar nem aviso; a passagem entre a janela e o mini player continua no mesmo ponto"
   ],
   "urgent": false,
   "android": {
@@ -21,17 +21,17 @@
     "urgent": false
   },
   "windows": {
-    "version": "6.1.71",
+    "version": "6.1.72",
     "parts": [
-      "windows/6.1.71/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.71/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.71/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.72/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.72/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.72/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61308946,
-    "sha256": "730e638da8aee21442bd945b8c1452203f848ab2394a9ac9a996702f807721ac",
+    "size": 61281811,
+    "sha256": "4a4a5b214aa13343d20ee4619b3f9d587b890754a232c2c978932e1407142788",
     "date": "2026-12-24",
     "notes": [
-      "Leitor de vídeo: continua de onde parou com aviso \"A continuar de…\" e botão \"Desde o início\"; nova engrenagem \"Opções do vídeo\" na barra (ligar/desligar, ver do início, esquecer pontos)"
+      "Músicas (leitor e mini player) começam sempre do início — sem retomar nem aviso; a passagem entre a janela e o mini player continua no mesmo ponto"
     ],
     "urgent": false
   }

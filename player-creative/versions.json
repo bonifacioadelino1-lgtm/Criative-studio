@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.72",
+    "date": "2026-12-24",
+    "notes": [
+      "Músicas (leitor e mini player) começam sempre do início — sem retomar nem aviso; a passagem entre a janela e o mini player continua no mesmo ponto"
+    ],
+    "platform": "windows"
+  },
+  {
     "version": "6.1.71",
     "date": "2026-12-24",
     "notes": [
@@ -519,14 +527,6 @@
     "date": "2026-12-18",
     "notes": [
       "Windows: som e imagem dos vídeos sincronizados (som direto pelo leitor de vídeo)"
-    ]
-  },
-  {
-    "version": "6.1.12",
-    "date": "2026-12-18",
-    "notes": [
-      "Windows: som e imagem dos vídeos sincronizados",
-      "Windows: vidro com um toque de azul"
     ]
   }
 ]
