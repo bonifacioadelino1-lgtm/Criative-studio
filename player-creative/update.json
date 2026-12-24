@@ -1,9 +1,9 @@
 {
   "app": "Player Creative",
-  "version": "6.1.70",
+  "version": "6.1.71",
   "date": "2026-12-24",
   "notes": [
-    "Vídeo: arrastar para baixo e janela flutuante sem parar nem saltar — o vídeo e o som continuam sempre, sem cortes"
+    "Leitor de vídeo: continua de onde parou com aviso \"A continuar de…\" e botão \"Desde o início\"; nova engrenagem \"Opções do vídeo\" na barra (ligar/desligar, ver do início, esquecer pontos)"
   ],
   "urgent": false,
   "android": {
@@ -21,17 +21,17 @@
     "urgent": false
   },
   "windows": {
-    "version": "6.1.65",
+    "version": "6.1.71",
     "parts": [
-      "windows/6.1.65/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.65/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.65/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.71/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.71/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.71/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61284284,
-    "sha256": "248588d3a02c5859e5e61f06cc36d454f4a1bd7053751cb99cbbbc947ac11de2",
+    "size": 61308946,
+    "sha256": "730e638da8aee21442bd945b8c1452203f848ab2394a9ac9a996702f807721ac",
     "date": "2026-12-24",
     "notes": [
-      "Ilha: novo som digital ao abrir"
+      "Leitor de vídeo: continua de onde parou com aviso \"A continuar de…\" e botão \"Desde o início\"; nova engrenagem \"Opções do vídeo\" na barra (ligar/desligar, ver do início, esquecer pontos)"
     ],
     "urgent": false
   }

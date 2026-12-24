@@ -3,6 +3,6 @@
 Esta pasta só guarda as atualizações do Player Creative (Windows e Android).
 As aplicações leem `update.json`. Não apagar nem mudar o nome desta pasta.
 
-Versão atual: **6.1.70** (2026-12-24)
+Versão atual: **6.1.71** (2026-12-24)
 
-- Vídeo: arrastar para baixo e janela flutuante sem parar nem saltar — o vídeo e o som continuam sempre, sem cortes
+- Leitor de vídeo: continua de onde parou com aviso "A continuar de…" e botão "Desde o início"; nova engrenagem "Opções do vídeo" na barra (ligar/desligar, ver do início, esquecer pontos)

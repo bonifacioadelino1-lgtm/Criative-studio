@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.71",
+    "date": "2026-12-24",
+    "notes": [
+      "Leitor de vídeo: continua de onde parou com aviso \"A continuar de…\" e botão \"Desde o início\"; nova engrenagem \"Opções do vídeo\" na barra (ligar/desligar, ver do início, esquecer pontos)"
+    ],
+    "platform": "windows"
+  },
+  {
     "version": "6.1.70",
     "date": "2026-12-24",
     "notes": [
@@ -519,14 +527,6 @@
     "notes": [
       "Windows: som e imagem dos vídeos sincronizados",
       "Windows: vidro com um toque de azul"
-    ]
-  },
-  {
-    "version": "6.1.11",
-    "date": "2026-12-18",
-    "notes": [
-      "Windows: leitor sem dourado, só vidro transparente",
-      "Windows: volume compacto em quadradinhos"
     ]
   }
 ]
