@@ -1,16 +1,9 @@
 {
   "app": "Player Creative",
-  "version": "6.1.59",
+  "version": "6.1.60",
   "date": "2026-12-24",
   "notes": [
-    "Procurar atualizações sem internet mostra 'Sem internet'",
-    "Capa sem baralhar ao mudar de música (o batimento pára durante a troca)",
-    "Fila: tocar fora dela fecha-a; a lista já não pisca ao arrastar",
-    "Painel de reprodução do ecrã principal encostado em cima",
-    "Vídeos: botão Pasta segura no sítio de Pastas (cor neutra); vista em lista ou em grelha",
-    "Mover para a pasta segura sem o Android pedir confirmação de cada vez (Gestão de multimédia, pedido único)",
-    "Partilhar vídeos e músicas (seleção e menu ⋮)",
-    "Os vídeos abrem na orientação deles (16:9 horizontal, 9:16 vertical)"
+    "Procurar atualizações sem internet mostra 'Sem internet'"
   ],
   "urgent": false,
   "android": {
@@ -35,20 +28,17 @@
     "urgent": false
   },
   "windows": {
-    "version": "6.1.58",
+    "version": "6.1.60",
     "parts": [
-      "windows/6.1.58/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.58/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.58/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.60/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.60/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.60/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61230959,
-    "sha256": "184035254e391deded22d0cd8e0ca3075cbf4715b8faa0a51206b72cfa790a4b",
+    "size": 61240501,
+    "sha256": "e1457d698d0a93ecfeeb2a22641c256875108227e9aef8a54194904ea91e9ae2",
     "date": "2026-12-24",
     "notes": [
-      "Equalizador do leitor: Graves, Agudos, Balanço e Transição cruzada com rodas (volumes redondos), e demonstração da transição cruzada",
-      "Balanço estéreo e equalizador passam a funcionar também nos vídeos",
-      "Ilha: com a música em pausa, fecha sozinha ao fim de 10 s",
-      "Ilha: 2 cliques numa zona vazia do ambiente de trabalho abrem-na, mesmo com a aplicação fechada ou depois de ligar o computador (pode desligar-se nas definições do Dynamic Spot)"
+      "Procurar atualizações sem internet mostra 'Sem internet'"
     ],
     "urgent": false
   }
