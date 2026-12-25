@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.86",
+    "date": "2026-12-26",
+    "notes": [
+      "Novo nome MUSIK, ícone novo com auriculares e nova animação de abertura"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.85",
     "date": "2026-12-24",
     "notes": [
@@ -521,14 +529,5 @@
       "Ecrã inteiro com 2 cliques sem piscar"
     ],
     "platform": "windows"
-  },
-  {
-    "version": "6.1.26",
-    "date": "2026-12-19",
-    "notes": [
-      "Windows: em ecrã inteiro voltam a aparecer as setas anterior/seguinte",
-      "Windows: ícones do menu lateral com cor e fundo sem as linhas quadradas",
-      "Windows: com a janela pequena, a lista da biblioteca fica com mais espaço"
-    ]
   }
 ]

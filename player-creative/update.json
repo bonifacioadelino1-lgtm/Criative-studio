@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.85",
-  "date": "2026-12-24",
+  "version": "6.1.86",
+  "date": "2026-12-26",
   "notes": [
-    "Ilha: sem som ao abrir (som e opção removidos)"
+    "Novo nome MUSIK, ícone novo com auriculares e nova animação de abertura"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60183,
-    "versionName": "6.1.83",
+    "versionCode": 60186,
+    "versionName": "6.1.86",
     "parts": [
-      "android/6.1.83/PlayerCreative.apk.part0"
+      "android/6.1.86/PlayerCreative.apk.part0"
     ],
-    "size": 12287779,
-    "sha256": "a6fcf6938dacd18f29f043e43de9e4238a7ccebf9fa15e3684d32ba1d34d0054",
-    "date": "2026-12-24",
+    "size": 12341488,
+    "sha256": "69f6faa7ce448e00e6c0fd3e9c46a92e52fba918dc6389e2087c9c442ff3758a",
+    "date": "2026-12-26",
     "notes": [
-      "Horizontal/tablet: o vídeo toca no painel da capa (tocar = ecrã cheio, voltar = painel, sem rodar para vertical); sem janela flutuante deitado (ao rodar passa a painel e vice-versa); painel encostado em cima"
+      "Novo nome MUSIK, ícone novo com auriculares e nova animação de abertura"
     ],
     "urgent": false
   },
