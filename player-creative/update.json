@@ -1,9 +1,9 @@
 {
   "app": "Player Creative",
-  "version": "6.1.86",
+  "version": "6.1.87",
   "date": "2026-12-26",
   "notes": [
-    "Novo nome MUSIK, ícone novo com auriculares e nova animação de abertura"
+    "Ícones novos (leitor de vídeo e Mini Player) e nova animação de abertura"
   ],
   "urgent": false,
   "android": {
@@ -21,17 +21,17 @@
     "urgent": false
   },
   "windows": {
-    "version": "6.1.85",
+    "version": "6.1.87",
     "parts": [
-      "windows/6.1.85/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.85/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.85/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.87/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.87/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.87/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61248733,
-    "sha256": "1588611aab35e127676448da0f14a5d067fdbd272bd898aeeb346cffe1ae6b30",
-    "date": "2026-12-24",
+    "size": 61312711,
+    "sha256": "45a7af478ae5c8733c090b1edc87157ef4047d5449cd4a104b228634d436c412",
+    "date": "2026-12-26",
     "notes": [
-      "Ilha: sem som ao abrir (som e opção removidos)"
+      "Ícones novos (leitor de vídeo e Mini Player) e nova animação de abertura"
     ],
     "urgent": false
   }
