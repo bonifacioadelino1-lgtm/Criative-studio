@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.93",
+  "version": "6.1.94",
   "date": "2026-12-26",
   "notes": [
-    "Novo visual: grafite quente com laranja vivo nos pontos-chave; play transparente"
+    "Fila com o novo visual grafite e laranja; equalizador desligado sem avisos e com o painel a deslizar normalmente"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60192,
-    "versionName": "6.1.92",
+    "versionCode": 60194,
+    "versionName": "6.1.94",
     "parts": [
-      "android/6.1.92/PlayerCreative.apk.part0"
+      "android/6.1.94/PlayerCreative.apk.part0"
     ],
     "size": 12345584,
-    "sha256": "ad291ee0c5569d0b7a52c18b00f72e1831853f8d7f411ac52213b303798444bc",
+    "sha256": "b9931137e62b82bb0aea90e738c53c25312323a2dc01b9d9a7f38d24f12e00e4",
     "date": "2026-12-26",
     "notes": [
-      "Novo visual: grafite quente com laranja vivo nos pontos-chave; play transparente"
+      "Fila com o novo visual grafite e laranja; equalizador desligado sem avisos e com o painel a deslizar normalmente"
     ],
     "urgent": false
   },
