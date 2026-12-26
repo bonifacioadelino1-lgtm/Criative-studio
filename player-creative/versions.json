@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.99",
+    "date": "2026-12-26",
+    "notes": [
+      "Notas musicais animadas no leitor (em vez dos pontinhos) e dentro das imagens sem capa"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.98",
     "date": "2026-12-26",
     "notes": [
@@ -503,13 +511,5 @@
       "Troca entre a biblioteca e o leitor mais suave, sem a imagem tremer"
     ],
     "platform": "windows"
-  },
-  {
-    "version": "6.1.39",
-    "date": "2026-12-20",
-    "notes": [
-      "Equalizador: as barras das bandas só se mexem depois de ativar o equalizador"
-    ],
-    "platform": "android"
   }
 ]

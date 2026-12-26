@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.98",
+  "version": "6.1.99",
   "date": "2026-12-26",
   "notes": [
-    "O leitor do Windows passa a chamar-se MUSIK (animação, janela, atalhos); lombas da barra de reprodução brancas"
+    "Notas musicais animadas no leitor (em vez dos pontinhos) e dentro das imagens sem capa"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60195,
-    "versionName": "6.1.95",
+    "versionCode": 60199,
+    "versionName": "6.1.99",
     "parts": [
-      "android/6.1.95/PlayerCreative.apk.part0"
+      "android/6.1.99/PlayerCreative.apk.part0"
     ],
     "size": 12214512,
-    "sha256": "c47019715c84638615a1ff6af77866cd37aa3fbfb317643b1c6892b41d519f15",
+    "sha256": "39454eea7ba624a5a36468ca60b1170e1469850fe445b047710c37f991684e09",
     "date": "2026-12-26",
     "notes": [
-      "Barras da ilha com a cor da capa da música; sem som e sem opção de som na animação de abertura"
+      "Notas musicais animadas no leitor (em vez dos pontinhos) e dentro das imagens sem capa"
     ],
     "urgent": false
   },
