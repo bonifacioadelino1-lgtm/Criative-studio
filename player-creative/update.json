@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.94",
+  "version": "6.1.95",
   "date": "2026-12-26",
   "notes": [
-    "Fila com o novo visual grafite e laranja; equalizador desligado sem avisos e com o painel a deslizar normalmente"
+    "Barras da ilha com a cor da capa da música; sem som e sem opção de som na animação de abertura"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60194,
-    "versionName": "6.1.94",
+    "versionCode": 60195,
+    "versionName": "6.1.95",
     "parts": [
-      "android/6.1.94/PlayerCreative.apk.part0"
+      "android/6.1.95/PlayerCreative.apk.part0"
     ],
-    "size": 12345584,
-    "sha256": "b9931137e62b82bb0aea90e738c53c25312323a2dc01b9d9a7f38d24f12e00e4",
+    "size": 12214512,
+    "sha256": "c47019715c84638615a1ff6af77866cd37aa3fbfb317643b1c6892b41d519f15",
     "date": "2026-12-26",
     "notes": [
-      "Fila com o novo visual grafite e laranja; equalizador desligado sem avisos e com o painel a deslizar normalmente"
+      "Barras da ilha com a cor da capa da música; sem som e sem opção de som na animação de abertura"
     ],
     "urgent": false
   },

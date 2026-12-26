@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.95",
+    "date": "2026-12-26",
+    "notes": [
+      "Barras da ilha com a cor da capa da música; sem som e sem opção de som na animação de abertura"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.94",
     "date": "2026-12-26",
     "notes": [
@@ -501,15 +509,6 @@
     "date": "2026-12-20",
     "notes": [
       "Capa do ecrã principal: um toque toca, outro toque pausa (sem o aviso de ecrã inteiro)"
-    ],
-    "platform": "android"
-  },
-  {
-    "version": "6.1.35",
-    "date": "2026-12-20",
-    "notes": [
-      "Ao abrir já não aparece por instantes o aspeto do Windows",
-      "Leitor de áudio: as bolhas e ondas ficam sempre coloridas em todos os telemóveis (sem manchas pretas)"
     ],
     "platform": "android"
   }
