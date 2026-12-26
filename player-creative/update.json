@@ -1,9 +1,9 @@
 {
   "app": "Player Creative",
-  "version": "6.1.101",
+  "version": "6.1.102",
   "date": "2026-12-26",
   "notes": [
-    "Botão «Atualizar» (antes «Pasta de música»); transição com desfoque ao deslizar entre Músicas, Vídeos e Equalizador; com o EQ desligado o deslizar funciona por cima das bandas"
+    "Mini Player: modo branco com cor-de-rosa suave e ícones bem visíveis"
   ],
   "urgent": false,
   "android": {
@@ -21,17 +21,17 @@
     "urgent": false
   },
   "windows": {
-    "version": "6.1.100",
+    "version": "6.1.102",
     "parts": [
-      "windows/6.1.100/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.100/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.100/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.102/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.102/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.102/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61175995,
-    "sha256": "ffed83b65f8e86fbe558db19ff3c1cbaa66868529fd166c2ea233d6ebeccf2db",
+    "size": 61191392,
+    "sha256": "607c41faae4364c5893cb74d59a4ff6492586a0ad8364724c5be08239a4f7c16",
     "date": "2026-12-26",
     "notes": [
-      "Notas musicais animadas dentro das imagens sem capa (leitor e Mini Player)"
+      "Mini Player: modo branco com cor-de-rosa suave e ícones bem visíveis"
     ],
     "urgent": false
   }

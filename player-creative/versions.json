@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.102",
+    "date": "2026-12-26",
+    "notes": [
+      "Mini Player: modo branco com cor-de-rosa suave e ícones bem visíveis"
+    ],
+    "platform": "windows"
+  },
+  {
     "version": "6.1.101",
     "date": "2026-12-26",
     "notes": [
@@ -498,14 +506,6 @@
     "notes": [
       "Rodar a roda do rato sobre o vídeo já não faz aparecer as barras",
       "O volume aparece no meio do ecrã, grande e com barra"
-    ],
-    "platform": "windows"
-  },
-  {
-    "version": "6.1.42",
-    "date": "2026-12-20",
-    "notes": [
-      "Leitor de vídeo: a animação das lombas à volta do botão play volta a mexer ao ritmo"
     ],
     "platform": "windows"
   }
