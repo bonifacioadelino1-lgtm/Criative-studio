@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.90",
+    "date": "2026-12-26",
+    "notes": [
+      "Laranja vivo no painel das músicas, barra do leitor, lista de vídeos e definições"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.89",
     "date": "2026-12-26",
     "notes": [
@@ -517,13 +525,5 @@
       "Widget: a linha da música acompanha a reprodução ao segundo"
     ],
     "platform": "android"
-  },
-  {
-    "version": "6.1.30",
-    "date": "2026-12-19",
-    "notes": [
-      "Corrigido: ao fechar o leitor, o som do vídeo continuava sozinho ou aparecia outra janela de vídeo"
-    ],
-    "platform": "windows"
   }
 ]
