@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.91",
+    "date": "2026-12-26",
+    "notes": [
+      "Laranja vivo nas barras e destaques; biblioteca em vidro escuro"
+    ],
+    "platform": "windows"
+  },
+  {
     "version": "6.1.90",
     "date": "2026-12-26",
     "notes": [
@@ -513,16 +521,6 @@
       "Interruptores sem cor, como o equalizador",
       "\"A tocar\" muda para \"Pausado\" quando a música está em pausa",
       "Definições: demonstrações do fundo e do visualizador mais pequenas e organizadas"
-    ],
-    "platform": "android"
-  },
-  {
-    "version": "6.1.31",
-    "date": "2026-12-20",
-    "notes": [
-      "Corrigido: a aplicação fechava sozinha quando o telemóvel ficava sem memória",
-      "Leitor de vídeo: sem botões repetidos (ficam Velocidade, Só áudio e Repetir)",
-      "Widget: a linha da música acompanha a reprodução ao segundo"
     ],
     "platform": "android"
   }

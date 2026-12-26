@@ -1,9 +1,9 @@
 {
   "app": "Player Creative",
-  "version": "6.1.90",
+  "version": "6.1.91",
   "date": "2026-12-26",
   "notes": [
-    "Laranja vivo no painel das músicas, barra do leitor, lista de vídeos e definições"
+    "Laranja vivo nas barras e destaques; biblioteca em vidro escuro"
   ],
   "urgent": false,
   "android": {
@@ -21,17 +21,17 @@
     "urgent": false
   },
   "windows": {
-    "version": "6.1.89",
+    "version": "6.1.91",
     "parts": [
-      "windows/6.1.89/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.89/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.89/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.91/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.91/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.91/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61316761,
-    "sha256": "a31b95184fc1d85ba03af961ff4cf0b60b32e0e4e57958fb457b11a1144dd8d2",
+    "size": 61316435,
+    "sha256": "04078ec47b9443b80d530f8a32e8b568eaef034b9986bcf0f766c45ded38cad7",
     "date": "2026-12-26",
     "notes": [
-      "Novo visual âmbar: barras laranja e biblioteca em vidro escuro"
+      "Laranja vivo nas barras e destaques; biblioteca em vidro escuro"
     ],
     "urgent": false
   }
