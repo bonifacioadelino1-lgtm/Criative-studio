@@ -1,9 +1,9 @@
 {
   "app": "Player Creative",
-  "version": "6.1.88",
+  "version": "6.1.89",
   "date": "2026-12-26",
   "notes": [
-    "Novo visual âmbar: painel das músicas, barra do leitor, lista de vídeos e definições"
+    "Novo visual âmbar: barras laranja e biblioteca em vidro escuro"
   ],
   "urgent": false,
   "android": {
@@ -21,17 +21,17 @@
     "urgent": false
   },
   "windows": {
-    "version": "6.1.87",
+    "version": "6.1.89",
     "parts": [
-      "windows/6.1.87/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.87/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.87/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.89/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.89/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.89/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61312711,
-    "sha256": "45a7af478ae5c8733c090b1edc87157ef4047d5449cd4a104b228634d436c412",
+    "size": 61316761,
+    "sha256": "a31b95184fc1d85ba03af961ff4cf0b60b32e0e4e57958fb457b11a1144dd8d2",
     "date": "2026-12-26",
     "notes": [
-      "Ícones novos (leitor de vídeo e Mini Player) e nova animação de abertura"
+      "Novo visual âmbar: barras laranja e biblioteca em vidro escuro"
     ],
     "urgent": false
   }

@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.89",
+    "date": "2026-12-26",
+    "notes": [
+      "Novo visual âmbar: barras laranja e biblioteca em vidro escuro"
+    ],
+    "platform": "windows"
+  },
+  {
     "version": "6.1.88",
     "date": "2026-12-26",
     "notes": [
@@ -515,15 +523,6 @@
     "date": "2026-12-19",
     "notes": [
       "Corrigido: ao fechar o leitor, o som do vídeo continuava sozinho ou aparecia outra janela de vídeo"
-    ],
-    "platform": "windows"
-  },
-  {
-    "version": "6.1.29",
-    "date": "2026-12-19",
-    "notes": [
-      "Janela pequena: os menus (Média, Reprodução… Ajuda) escondem-se",
-      "Windows 11: rato em cima de Maximizar mostra as opções de dividir a janela (Ajustar)"
     ],
     "platform": "windows"
   }
