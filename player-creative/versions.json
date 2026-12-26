@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.97",
+    "date": "2026-12-26",
+    "notes": [
+      "Balanço estéreo de volta no equalizador; trocar a saída de áudio muda mesmo (vídeo e música)"
+    ],
+    "platform": "windows"
+  },
+  {
     "version": "6.1.96",
     "date": "2026-12-26",
     "notes": [
@@ -501,14 +509,6 @@
     "date": "2026-12-20",
     "notes": [
       "Equalizador: as barras das bandas só se mexem depois de ativar o equalizador"
-    ],
-    "platform": "android"
-  },
-  {
-    "version": "6.1.37",
-    "date": "2026-12-20",
-    "notes": [
-      "Capa do ecrã principal: dois toques tocam ou pausam (um toque sozinho não faz nada)"
     ],
     "platform": "android"
   }

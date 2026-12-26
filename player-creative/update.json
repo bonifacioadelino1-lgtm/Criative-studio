@@ -1,9 +1,9 @@
 {
   "app": "Player Creative",
-  "version": "6.1.96",
+  "version": "6.1.97",
   "date": "2026-12-26",
   "notes": [
-    "Sem som e sem opção de som na animação de abertura"
+    "Balanço estéreo de volta no equalizador; trocar a saída de áudio muda mesmo (vídeo e música)"
   ],
   "urgent": false,
   "android": {
@@ -21,17 +21,17 @@
     "urgent": false
   },
   "windows": {
-    "version": "6.1.96",
+    "version": "6.1.97",
     "parts": [
-      "windows/6.1.96/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.96/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.96/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.97/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.97/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.97/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61222803,
-    "sha256": "fdd56b7e6e223c19db79fb12752dd48ed7a34af84958db800e38d581d096a4a7",
+    "size": 61188379,
+    "sha256": "23843768d31b088c6719ba3fec747f15e40937b0c48fc25e561e01f0643d7357",
     "date": "2026-12-26",
     "notes": [
-      "Sem som e sem opção de som na animação de abertura"
+      "Balanço estéreo de volta no equalizador; trocar a saída de áudio muda mesmo (vídeo e música)"
     ],
     "urgent": false
   }
