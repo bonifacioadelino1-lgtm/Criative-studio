@@ -1,9 +1,9 @@
 {
   "app": "Player Creative",
-  "version": "6.1.97",
+  "version": "6.1.98",
   "date": "2026-12-26",
   "notes": [
-    "Balanço estéreo de volta no equalizador; trocar a saída de áudio muda mesmo (vídeo e música)"
+    "O leitor do Windows passa a chamar-se MUSIK (animação, janela, atalhos); lombas da barra de reprodução brancas"
   ],
   "urgent": false,
   "android": {
@@ -21,17 +21,17 @@
     "urgent": false
   },
   "windows": {
-    "version": "6.1.97",
+    "version": "6.1.98",
     "parts": [
-      "windows/6.1.97/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.97/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.97/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.98/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.98/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.98/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61188379,
-    "sha256": "23843768d31b088c6719ba3fec747f15e40937b0c48fc25e561e01f0643d7357",
+    "size": 61188816,
+    "sha256": "6c5b39a273ee4c4ecfeebccf6663fe1bb56ecaededaced905a977d435144d571",
     "date": "2026-12-26",
     "notes": [
-      "Balanço estéreo de volta no equalizador; trocar a saída de áudio muda mesmo (vídeo e música)"
+      "O leitor do Windows passa a chamar-se MUSIK (animação, janela, atalhos); lombas da barra de reprodução brancas"
     ],
     "urgent": false
   }

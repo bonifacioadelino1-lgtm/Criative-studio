@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.98",
+    "date": "2026-12-26",
+    "notes": [
+      "O leitor do Windows passa a chamar-se MUSIK (animação, janela, atalhos); lombas da barra de reprodução brancas"
+    ],
+    "platform": "windows"
+  },
+  {
     "version": "6.1.97",
     "date": "2026-12-26",
     "notes": [
@@ -498,14 +506,6 @@
   },
   {
     "version": "6.1.39",
-    "date": "2026-12-20",
-    "notes": [
-      "Equalizador: as barras das bandas só se mexem depois de ativar o equalizador"
-    ],
-    "platform": "android"
-  },
-  {
-    "version": "6.1.38",
     "date": "2026-12-20",
     "notes": [
       "Equalizador: as barras das bandas só se mexem depois de ativar o equalizador"
