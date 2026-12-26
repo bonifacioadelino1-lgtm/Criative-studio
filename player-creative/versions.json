@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.93",
+    "date": "2026-12-26",
+    "notes": [
+      "Novo visual: grafite quente com laranja vivo nos pontos-chave; play transparente"
+    ],
+    "platform": "windows"
+  },
+  {
     "version": "6.1.92",
     "date": "2026-12-26",
     "notes": [
@@ -509,15 +517,5 @@
       "Android: transição cruzada com demonstração no equalizador; widget segue o tema"
     ],
     "platform": "ambos"
-  },
-  {
-    "version": "6.1.33",
-    "date": "2026-12-20",
-    "notes": [
-      "Interruptores: só mudam ao tocar no próprio interruptor",
-      "Definições: Player Creative à esquerda e atualizações à direita; Suporte no fim",
-      "Transição cruzada com demonstração"
-    ],
-    "platform": "android"
   }
 ]

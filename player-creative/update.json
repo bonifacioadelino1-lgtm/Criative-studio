@@ -1,6 +1,6 @@
 {
   "app": "Player Creative",
-  "version": "6.1.92",
+  "version": "6.1.93",
   "date": "2026-12-26",
   "notes": [
     "Novo visual: grafite quente com laranja vivo nos pontos-chave; play transparente"
@@ -21,17 +21,17 @@
     "urgent": false
   },
   "windows": {
-    "version": "6.1.91",
+    "version": "6.1.93",
     "parts": [
-      "windows/6.1.91/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.91/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.91/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.93/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.93/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.93/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61316435,
-    "sha256": "04078ec47b9443b80d530f8a32e8b568eaef034b9986bcf0f766c45ded38cad7",
+    "size": 61321919,
+    "sha256": "d6f1e04dc0cdd7fd6ca7d8b74343379f05c8929a3c2432685030f748232903f1",
     "date": "2026-12-26",
     "notes": [
-      "Laranja vivo nas barras e destaques; biblioteca em vidro escuro"
+      "Novo visual: grafite quente com laranja vivo nos pontos-chave; play transparente"
     ],
     "urgent": false
   }
