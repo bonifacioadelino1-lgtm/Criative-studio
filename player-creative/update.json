@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.91",
+  "version": "6.1.92",
   "date": "2026-12-26",
   "notes": [
-    "Laranja vivo nas barras e destaques; biblioteca em vidro escuro"
+    "Novo visual: grafite quente com laranja vivo nos pontos-chave; play transparente"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60190,
-    "versionName": "6.1.90",
+    "versionCode": 60192,
+    "versionName": "6.1.92",
     "parts": [
-      "android/6.1.90/PlayerCreative.apk.part0"
+      "android/6.1.92/PlayerCreative.apk.part0"
     ],
     "size": 12345584,
-    "sha256": "8b532b85da050db7d5b81de9d88940a5c53ec7d05b14efd7bd783053f4dd8f18",
+    "sha256": "ad291ee0c5569d0b7a52c18b00f72e1831853f8d7f411ac52213b303798444bc",
     "date": "2026-12-26",
     "notes": [
-      "Laranja vivo no painel das músicas, barra do leitor, lista de vídeos e definições"
+      "Novo visual: grafite quente com laranja vivo nos pontos-chave; play transparente"
     ],
     "urgent": false
   },

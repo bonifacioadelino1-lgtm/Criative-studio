@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.92",
+    "date": "2026-12-26",
+    "notes": [
+      "Novo visual: grafite quente com laranja vivo nos pontos-chave; play transparente"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.91",
     "date": "2026-12-26",
     "notes": [
@@ -509,18 +517,6 @@
       "Interruptores: só mudam ao tocar no próprio interruptor",
       "Definições: Player Creative à esquerda e atualizações à direita; Suporte no fim",
       "Transição cruzada com demonstração"
-    ],
-    "platform": "android"
-  },
-  {
-    "version": "6.1.32",
-    "date": "2026-12-20",
-    "notes": [
-      "Equalizador: o balanço, o EQ e o volume passam sempre para o som (antes podiam não ser aplicados)",
-      "Botões de roda nos ajustes da ilha e do equalizador: não se mexem sem querer",
-      "Interruptores sem cor, como o equalizador",
-      "\"A tocar\" muda para \"Pausado\" quando a música está em pausa",
-      "Definições: demonstrações do fundo e do visualizador mais pequenas e organizadas"
     ],
     "platform": "android"
   }
