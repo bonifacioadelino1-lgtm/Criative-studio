@@ -1,9 +1,9 @@
 {
   "app": "Player Creative",
-  "version": "6.1.99",
+  "version": "6.1.100",
   "date": "2026-12-26",
   "notes": [
-    "Notas musicais animadas no leitor (em vez dos pontinhos) e dentro das imagens sem capa"
+    "Notas musicais animadas dentro das imagens sem capa (leitor e Mini Player)"
   ],
   "urgent": false,
   "android": {
@@ -21,17 +21,17 @@
     "urgent": false
   },
   "windows": {
-    "version": "6.1.98",
+    "version": "6.1.100",
     "parts": [
-      "windows/6.1.98/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.98/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.98/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.100/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.100/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.100/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61188816,
-    "sha256": "6c5b39a273ee4c4ecfeebccf6663fe1bb56ecaededaced905a977d435144d571",
+    "size": 61175995,
+    "sha256": "ffed83b65f8e86fbe558db19ff3c1cbaa66868529fd166c2ea233d6ebeccf2db",
     "date": "2026-12-26",
     "notes": [
-      "O leitor do Windows passa a chamar-se MUSIK (animação, janela, atalhos); lombas da barra de reprodução brancas"
+      "Notas musicais animadas dentro das imagens sem capa (leitor e Mini Player)"
     ],
     "urgent": false
   }

@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.100",
+    "date": "2026-12-26",
+    "notes": [
+      "Notas musicais animadas dentro das imagens sem capa (leitor e Mini Player)"
+    ],
+    "platform": "windows"
+  },
+  {
     "version": "6.1.99",
     "date": "2026-12-26",
     "notes": [
@@ -500,15 +508,6 @@
       "Mini player: equalizador novo, igual ao do Android (bandas, botões de roda e transição cruzada com demonstração)",
       "Mini player: volume pequeno ao lado do altifalante, sem cor (o altifalante silencia)",
       "Mini player: ao voltar do player completo abre como estava, com ou sem a lista"
-    ],
-    "platform": "windows"
-  },
-  {
-    "version": "6.1.40",
-    "date": "2026-12-20",
-    "notes": [
-      "Os painéis abertos pelos menus (Equalizador, Faixa de áudio, Imagem, Legendas, Informação…) ficam visíveis por cima do vídeo",
-      "Troca entre a biblioteca e o leitor mais suave, sem a imagem tremer"
     ],
     "platform": "windows"
   }
