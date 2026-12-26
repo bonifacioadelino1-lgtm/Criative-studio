@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.100",
+  "version": "6.1.101",
   "date": "2026-12-26",
   "notes": [
-    "Notas musicais animadas dentro das imagens sem capa (leitor e Mini Player)"
+    "Botão «Atualizar» (antes «Pasta de música»); transição com desfoque ao deslizar entre Músicas, Vídeos e Equalizador; com o EQ desligado o deslizar funciona por cima das bandas"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60199,
-    "versionName": "6.1.99",
+    "versionCode": 60201,
+    "versionName": "6.1.101",
     "parts": [
-      "android/6.1.99/PlayerCreative.apk.part0"
+      "android/6.1.101/PlayerCreative.apk.part0"
     ],
     "size": 12214512,
-    "sha256": "39454eea7ba624a5a36468ca60b1170e1469850fe445b047710c37f991684e09",
+    "sha256": "d592647f90a65dca1eb3b69f13286ec9349f81b3448b915b984ce4815e20ba06",
     "date": "2026-12-26",
     "notes": [
-      "Notas musicais animadas no leitor (em vez dos pontinhos) e dentro das imagens sem capa"
+      "Botão «Atualizar» (antes «Pasta de música»); transição com desfoque ao deslizar entre Músicas, Vídeos e Equalizador; com o EQ desligado o deslizar funciona por cima das bandas"
     ],
     "urgent": false
   },

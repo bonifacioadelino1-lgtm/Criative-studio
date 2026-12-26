@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.101",
+    "date": "2026-12-26",
+    "notes": [
+      "Botão «Atualizar» (antes «Pasta de música»); transição com desfoque ao deslizar entre Músicas, Vídeos e Equalizador; com o EQ desligado o deslizar funciona por cima das bandas"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.100",
     "date": "2026-12-26",
     "notes": [
@@ -498,16 +506,6 @@
     "date": "2026-12-20",
     "notes": [
       "Leitor de vídeo: a animação das lombas à volta do botão play volta a mexer ao ritmo"
-    ],
-    "platform": "windows"
-  },
-  {
-    "version": "6.1.41",
-    "date": "2026-12-20",
-    "notes": [
-      "Mini player: equalizador novo, igual ao do Android (bandas, botões de roda e transição cruzada com demonstração)",
-      "Mini player: volume pequeno ao lado do altifalante, sem cor (o altifalante silencia)",
-      "Mini player: ao voltar do player completo abre como estava, com ou sem a lista"
     ],
     "platform": "windows"
   }
