@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.87",
+  "version": "6.1.88",
   "date": "2026-12-26",
   "notes": [
-    "Ícones novos (leitor de vídeo e Mini Player) e nova animação de abertura"
+    "Novo visual âmbar: painel das músicas, barra do leitor, lista de vídeos e definições"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60186,
-    "versionName": "6.1.86",
+    "versionCode": 60188,
+    "versionName": "6.1.88",
     "parts": [
-      "android/6.1.86/PlayerCreative.apk.part0"
+      "android/6.1.88/PlayerCreative.apk.part0"
     ],
-    "size": 12341488,
-    "sha256": "69f6faa7ce448e00e6c0fd3e9c46a92e52fba918dc6389e2087c9c442ff3758a",
+    "size": 12345584,
+    "sha256": "6e63a7b8041be65d2209c6138e4f48a93ab3dc690b5373710a49bb3b0b1614a1",
     "date": "2026-12-26",
     "notes": [
-      "Novo nome MUSIK, ícone novo com auriculares e nova animação de abertura"
+      "Novo visual âmbar: painel das músicas, barra do leitor, lista de vídeos e definições"
     ],
     "urgent": false
   },

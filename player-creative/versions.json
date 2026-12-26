@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.88",
+    "date": "2026-12-26",
+    "notes": [
+      "Novo visual âmbar: painel das músicas, barra do leitor, lista de vídeos e definições"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.87",
     "date": "2026-12-26",
     "notes": [
@@ -516,17 +524,6 @@
     "notes": [
       "Janela pequena: os menus (Média, Reprodução… Ajuda) escondem-se",
       "Windows 11: rato em cima de Maximizar mostra as opções de dividir a janela (Ajustar)"
-    ],
-    "platform": "windows"
-  },
-  {
-    "version": "6.1.28",
-    "date": "2026-12-19",
-    "notes": [
-      "Cantos redondos no vídeo, como a janela",
-      "A janela abre num tamanho médio; o botão maximizar põe-na grande",
-      "Removido o ecrã inteiro com 2 cliques (1 clique pausa e continua)",
-      "Biblioteca ajustada à janela pequena (menu lateral só com ícones)"
     ],
     "platform": "windows"
   }
