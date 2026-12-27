@@ -1,9 +1,9 @@
 {
   "app": "Player Creative",
-  "version": "6.1.103",
+  "version": "6.1.104",
   "date": "2026-12-27",
   "notes": [
-    "Abre sempre como aplicação: o runtime do Visual C++ passa a vir com o MUSIK; se faltar o WebView2, o instalador e a aplicação avisam"
+    "Agora é um programa independente: o motor de janelas vem incluído, abre sempre como aplicação (sem WebView2, sem navegador, sem internet)"
   ],
   "urgent": false,
   "android": {
@@ -21,17 +21,21 @@
     "urgent": false
   },
   "windows": {
-    "version": "6.1.103",
+    "version": "6.1.104",
     "parts": [
-      "windows/6.1.103/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.103/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.103/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.104/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.104/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.104/PlayerCreative-Setup.exe.part2",
+      "windows/6.1.104/PlayerCreative-Setup.exe.part3",
+      "windows/6.1.104/PlayerCreative-Setup.exe.part4",
+      "windows/6.1.104/PlayerCreative-Setup.exe.part5",
+      "windows/6.1.104/PlayerCreative-Setup.exe.part6"
     ],
-    "size": 61397036,
-    "sha256": "51b32f6e9965e67828a951fb680439d73b8b2ed459b493649e29a80e67f5f5f9",
+    "size": 126482855,
+    "sha256": "4cead677c6bd427517d52f4aaf421b8504b65c2daec114838278a13e2328bc41",
     "date": "2026-12-27",
     "notes": [
-      "Abre sempre como aplicação: o runtime do Visual C++ passa a vir com o MUSIK; se faltar o WebView2, o instalador e a aplicação avisam"
+      "Agora é um programa independente: o motor de janelas vem incluído, abre sempre como aplicação (sem WebView2, sem navegador, sem internet)"
     ],
     "urgent": false
   }

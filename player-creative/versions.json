@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.104",
+    "date": "2026-12-27",
+    "notes": [
+      "Agora é um programa independente: o motor de janelas vem incluído, abre sempre como aplicação (sem WebView2, sem navegador, sem internet)"
+    ],
+    "platform": "windows"
+  },
+  {
     "version": "6.1.103",
     "date": "2026-12-27",
     "notes": [
@@ -495,16 +503,6 @@
     "date": "2026-12-20",
     "notes": [
       "Leitor de vídeo: volume novo em círculo no meio do ecrã (roda do rato, setas e silenciar)"
-    ],
-    "platform": "windows"
-  },
-  {
-    "version": "6.1.44",
-    "date": "2026-12-20",
-    "notes": [
-      "Menus e painéis por cima do vídeo com os cantos redondos (sem o quadrado nos cantos)",
-      "Listas de escolha dos painéis (faixa de áudio, canais, saída) com cantos redondos",
-      "Mini player: retirado \"Abrir o player completo\""
     ],
     "platform": "windows"
   }
