@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.103",
+    "date": "2026-12-27",
+    "notes": [
+      "Abre sempre como aplicação: o runtime do Visual C++ passa a vir com o MUSIK; se faltar o WebView2, o instalador e a aplicação avisam"
+    ],
+    "platform": "windows"
+  },
+  {
     "version": "6.1.102",
     "date": "2026-12-26",
     "notes": [
@@ -497,15 +505,6 @@
       "Menus e painéis por cima do vídeo com os cantos redondos (sem o quadrado nos cantos)",
       "Listas de escolha dos painéis (faixa de áudio, canais, saída) com cantos redondos",
       "Mini player: retirado \"Abrir o player completo\""
-    ],
-    "platform": "windows"
-  },
-  {
-    "version": "6.1.43",
-    "date": "2026-12-20",
-    "notes": [
-      "Rodar a roda do rato sobre o vídeo já não faz aparecer as barras",
-      "O volume aparece no meio do ecrã, grande e com barra"
     ],
     "platform": "windows"
   }

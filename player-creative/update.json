@@ -1,9 +1,9 @@
 {
   "app": "Player Creative",
-  "version": "6.1.102",
-  "date": "2026-12-26",
+  "version": "6.1.103",
+  "date": "2026-12-27",
   "notes": [
-    "Mini Player: modo branco com cor-de-rosa suave e ícones bem visíveis"
+    "Abre sempre como aplicação: o runtime do Visual C++ passa a vir com o MUSIK; se faltar o WebView2, o instalador e a aplicação avisam"
   ],
   "urgent": false,
   "android": {
@@ -21,17 +21,17 @@
     "urgent": false
   },
   "windows": {
-    "version": "6.1.102",
+    "version": "6.1.103",
     "parts": [
-      "windows/6.1.102/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.102/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.102/PlayerCreative-Setup.exe.part2"
+      "windows/6.1.103/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.103/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.103/PlayerCreative-Setup.exe.part2"
     ],
-    "size": 61191392,
-    "sha256": "607c41faae4364c5893cb74d59a4ff6492586a0ad8364724c5be08239a4f7c16",
-    "date": "2026-12-26",
+    "size": 61397036,
+    "sha256": "51b32f6e9965e67828a951fb680439d73b8b2ed459b493649e29a80e67f5f5f9",
+    "date": "2026-12-27",
     "notes": [
-      "Mini Player: modo branco com cor-de-rosa suave e ícones bem visíveis"
+      "Abre sempre como aplicação: o runtime do Visual C++ passa a vir com o MUSIK; se faltar o WebView2, o instalador e a aplicação avisam"
     ],
     "urgent": false
   }
