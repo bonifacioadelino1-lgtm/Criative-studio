@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.106",
+    "date": "2026-12-28",
+    "notes": [
+      "Letra dos dois lados da capa no leitor de áudio (próxima linha à esquerda, atual e anteriores à direita)"
+    ],
+    "platform": "windows"
+  },
+  {
     "version": "6.1.105",
     "date": "2026-12-28",
     "notes": [
@@ -492,17 +500,6 @@
     "notes": [
       "Pasta segura: bloqueia-se sozinha logo que sai dela (seta ou botão de voltar) ou da aplicação; ao entrar de novo pede o PIN ou a impressão digital",
       "Pasta segura: botão Bloquear retirado; Trocar PIN fica nas opções (engrenagem)"
-    ],
-    "platform": "android"
-  },
-  {
-    "version": "6.1.46",
-    "date": "2026-12-20",
-    "notes": [
-      "Deslizar a capa para mudar de música: para a direita passa à seguinte, para a esquerda volta à anterior, com transição suave (no ecrã principal e no leitor)",
-      "Nova Pasta segura nos Vídeos: vídeos, áudio, fotos e documentos protegidos com PIN de 4 números ou impressão digital",
-      "Pasta segura: adicionar do telemóvel, mover vídeos selecionados, ver fotos e PDF, tocar vídeos e músicas, tirar de volta ao sítio original",
-      "Pasta segura: opção Trocar PIN (PIN atual e PIN novo) e Esqueci-me do PIN com a impressão digital"
     ],
     "platform": "android"
   }

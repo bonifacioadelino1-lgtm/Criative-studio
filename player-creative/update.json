@@ -1,9 +1,9 @@
 {
   "app": "Player Creative",
-  "version": "6.1.105",
+  "version": "6.1.106",
   "date": "2026-12-28",
   "notes": [
-    "Letra dos dois lados da capa no painel de cima (próxima linha à esquerda, atual e anteriores à direita); setas do botão Atualizar giram"
+    "Letra dos dois lados da capa no leitor de áudio (próxima linha à esquerda, atual e anteriores à direita)"
   ],
   "urgent": false,
   "android": {
@@ -21,21 +21,21 @@
     "urgent": false
   },
   "windows": {
-    "version": "6.1.104",
+    "version": "6.1.106",
     "parts": [
-      "windows/6.1.104/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.104/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.104/PlayerCreative-Setup.exe.part2",
-      "windows/6.1.104/PlayerCreative-Setup.exe.part3",
-      "windows/6.1.104/PlayerCreative-Setup.exe.part4",
-      "windows/6.1.104/PlayerCreative-Setup.exe.part5",
-      "windows/6.1.104/PlayerCreative-Setup.exe.part6"
+      "windows/6.1.106/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.106/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.106/PlayerCreative-Setup.exe.part2",
+      "windows/6.1.106/PlayerCreative-Setup.exe.part3",
+      "windows/6.1.106/PlayerCreative-Setup.exe.part4",
+      "windows/6.1.106/PlayerCreative-Setup.exe.part5",
+      "windows/6.1.106/PlayerCreative-Setup.exe.part6"
     ],
-    "size": 126482855,
-    "sha256": "4cead677c6bd427517d52f4aaf421b8504b65c2daec114838278a13e2328bc41",
-    "date": "2026-12-27",
+    "size": 126487263,
+    "sha256": "93aab5afc6d38e6e35ce34eebd19297cbc5b8ed2dd0ba318fbaa1df5893a3a27",
+    "date": "2026-12-28",
     "notes": [
-      "Agora é um programa independente: o motor de janelas vem incluído, abre sempre como aplicação (sem WebView2, sem navegador, sem internet)"
+      "Letra dos dois lados da capa no leitor de áudio (próxima linha à esquerda, atual e anteriores à direita)"
     ],
     "urgent": false
   }
