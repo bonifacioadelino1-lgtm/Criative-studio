@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.110",
+  "version": "6.1.111",
   "date": "2026-12-28",
   "notes": [
-    "Nova janela de atualização: novidades, versão e transferência com contagem na mesma janela"
+    "Animação de abertura sempre que a aplicação abre de novo (depois de fechada); mais suave, sem engasgar, e sem piscar escuro antes"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60209,
-    "versionName": "6.1.109",
+    "versionCode": 60211,
+    "versionName": "6.1.111",
     "parts": [
-      "android/6.1.109/PlayerCreative.apk.part0"
+      "android/6.1.111/PlayerCreative.apk.part0"
     ],
     "size": 12222704,
-    "sha256": "765042eed13b926359330465ac77082765fcf6acd4fe3aa44a8f287dae35ee4d",
+    "sha256": "c31c15f8317b0a42583e3737a4c6e4fe711d7dc05ce24a9e56209c8f2de3b2fb",
     "date": "2026-12-28",
     "notes": [
-      "Procurar atualizações: setas a girar; ao atualizar abre as Definições e mostra a transferência com contagem no próprio botão"
+      "Animação de abertura sempre que a aplicação abre de novo (depois de fechada); mais suave, sem engasgar, e sem piscar escuro antes"
     ],
     "urgent": false
   },
