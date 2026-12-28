@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.114",
+  "version": "6.1.116",
   "date": "2026-12-28",
   "notes": [
-    "Abertura: o ícone fica ao lado do MUSIK; lombas da linha de reprodução por baixo do nome; texto mais perto"
+    "Painel Músicas/Vídeos/Equalizador com o tamanho todo do ecrã; barras do sistema (horas, rede e botões de voltar) com as cores da interface, sem tapar nada; modo horizontal igual"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60213,
-    "versionName": "6.1.113",
+    "versionCode": 60216,
+    "versionName": "6.1.116",
     "parts": [
-      "android/6.1.113/PlayerCreative.apk.part0"
+      "android/6.1.116/PlayerCreative.apk.part0"
     ],
     "size": 12222704,
-    "sha256": "80a58d5c9bb722489dc519d79066b50f19038f18113ad82a33bfef576cf26886",
+    "sha256": "dd7f1579453926f21a1df28df8cdc9b2106c1a5413cee6b867d89bc4133a0e70",
     "date": "2026-12-28",
     "notes": [
-      "Abertura: o ícone fica ao lado do MUSIK; lombas da linha de reprodução por baixo do nome; texto mais perto"
+      "Painel Músicas/Vídeos/Equalizador com o tamanho todo do ecrã; barras do sistema (horas, rede e botões de voltar) com as cores da interface, sem tapar nada; modo horizontal igual"
     ],
     "urgent": false
   },
