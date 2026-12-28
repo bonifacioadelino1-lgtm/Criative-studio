@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.119",
+  "version": "6.1.120",
   "date": "2026-12-28",
   "notes": [
-    "Temas com demonstração nas Definições: Original, Vidro Aurora, Preto AMOLED, Pôr do Sol, Oceano Profundo e Neon Noite — passam sozinhos, setas para escolher e Aplicar"
+    "Sem a faixa por cima do leitor de baixo; Vidro Aurora com fundo normal (sem transparência); cores de destaque mais suaves em todos os temas"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60219,
-    "versionName": "6.1.119",
+    "versionCode": 60220,
+    "versionName": "6.1.120",
     "parts": [
-      "android/6.1.119/PlayerCreative.apk.part0"
+      "android/6.1.120/PlayerCreative.apk.part0"
     ],
-    "size": 12325104,
-    "sha256": "a5de68f6cde9810db345a13e842edf5ba25b5da9da6571b60644907bdb511646",
+    "size": 12321008,
+    "sha256": "c2d9aaaeb967dca31191cddbad45de7786232551a5bc405bea374469a2165154",
     "date": "2026-12-28",
     "notes": [
-      "Temas com demonstração nas Definições: Original, Vidro Aurora, Preto AMOLED, Pôr do Sol, Oceano Profundo e Neon Noite — passam sozinhos, setas para escolher e Aplicar"
+      "Sem a faixa por cima do leitor de baixo; Vidro Aurora com fundo normal (sem transparência); cores de destaque mais suaves em todos os temas"
     ],
     "urgent": false
   },

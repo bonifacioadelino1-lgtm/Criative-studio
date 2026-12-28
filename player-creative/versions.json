@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.120",
+    "date": "2026-12-28",
+    "notes": [
+      "Sem a faixa por cima do leitor de baixo; Vidro Aurora com fundo normal (sem transparência); cores de destaque mais suaves em todos os temas"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.119",
     "date": "2026-12-28",
     "notes": [
@@ -470,20 +478,5 @@
       "Procurar atualizações sem internet mostra 'Sem internet'"
     ],
     "platform": "windows"
-  },
-  {
-    "version": "6.1.59",
-    "date": "2026-12-24",
-    "notes": [
-      "Procurar atualizações sem internet mostra 'Sem internet'",
-      "Capa sem baralhar ao mudar de música (o batimento pára durante a troca)",
-      "Fila: tocar fora dela fecha-a; a lista já não pisca ao arrastar",
-      "Painel de reprodução do ecrã principal encostado em cima",
-      "Vídeos: botão Pasta segura no sítio de Pastas (cor neutra); vista em lista ou em grelha",
-      "Mover para a pasta segura sem o Android pedir confirmação de cada vez (Gestão de multimédia, pedido único)",
-      "Partilhar vídeos e músicas (seleção e menu ⋮)",
-      "Os vídeos abrem na orientação deles (16:9 horizontal, 9:16 vertical)"
-    ],
-    "platform": "android"
   }
 ]
