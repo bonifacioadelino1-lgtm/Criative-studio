@@ -1,9 +1,9 @@
 {
   "app": "Player Creative",
-  "version": "6.1.107",
+  "version": "6.1.108",
   "date": "2026-12-28",
   "notes": [
-    "Atualizar mostra o resultado no contador da lista; Procurar atualizações mostra o estado no botão (Versão recente / Sem internet); letras sincronizadas em mais músicas; caixa Apagar legível; equalizador deixa deslizar sempre; tonalidade sem ligar o EQ; lista só com título e artista"
+    "Letras sincronizadas em mais músicas (procura melhor da versão sincronizada, com a duração certa)"
   ],
   "urgent": false,
   "android": {
@@ -21,21 +21,21 @@
     "urgent": false
   },
   "windows": {
-    "version": "6.1.106",
+    "version": "6.1.108",
     "parts": [
-      "windows/6.1.106/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.106/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.106/PlayerCreative-Setup.exe.part2",
-      "windows/6.1.106/PlayerCreative-Setup.exe.part3",
-      "windows/6.1.106/PlayerCreative-Setup.exe.part4",
-      "windows/6.1.106/PlayerCreative-Setup.exe.part5",
-      "windows/6.1.106/PlayerCreative-Setup.exe.part6"
+      "windows/6.1.108/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.108/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.108/PlayerCreative-Setup.exe.part2",
+      "windows/6.1.108/PlayerCreative-Setup.exe.part3",
+      "windows/6.1.108/PlayerCreative-Setup.exe.part4",
+      "windows/6.1.108/PlayerCreative-Setup.exe.part5",
+      "windows/6.1.108/PlayerCreative-Setup.exe.part6"
     ],
-    "size": 126487263,
-    "sha256": "93aab5afc6d38e6e35ce34eebd19297cbc5b8ed2dd0ba318fbaa1df5893a3a27",
+    "size": 126458287,
+    "sha256": "2c0d971110823b4281630dc544c171e6f8b8e1881df663374c7eb3d6a43f06a4",
     "date": "2026-12-28",
     "notes": [
-      "Letra dos dois lados da capa no leitor de áudio (próxima linha à esquerda, atual e anteriores à direita)"
+      "Letras sincronizadas em mais músicas (procura melhor da versão sincronizada, com a duração certa)"
     ],
     "urgent": false
   }
