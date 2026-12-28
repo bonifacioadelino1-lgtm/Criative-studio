@@ -1,9 +1,9 @@
 {
   "app": "Player Creative",
-  "version": "6.1.111",
+  "version": "6.1.112",
   "date": "2026-12-28",
   "notes": [
-    "Animação de abertura sempre que a aplicação abre de novo (depois de fechada); mais suave, sem engasgar, e sem piscar escuro antes"
+    "Animação de abertura sempre que o MUSIK abre; mais suave e a janela só aparece já com a animação (sem piscar escuro)"
   ],
   "urgent": false,
   "android": {
@@ -21,21 +21,21 @@
     "urgent": false
   },
   "windows": {
-    "version": "6.1.110",
+    "version": "6.1.112",
     "parts": [
-      "windows/6.1.110/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.110/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.110/PlayerCreative-Setup.exe.part2",
-      "windows/6.1.110/PlayerCreative-Setup.exe.part3",
-      "windows/6.1.110/PlayerCreative-Setup.exe.part4",
-      "windows/6.1.110/PlayerCreative-Setup.exe.part5",
-      "windows/6.1.110/PlayerCreative-Setup.exe.part6"
+      "windows/6.1.112/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.112/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.112/PlayerCreative-Setup.exe.part2",
+      "windows/6.1.112/PlayerCreative-Setup.exe.part3",
+      "windows/6.1.112/PlayerCreative-Setup.exe.part4",
+      "windows/6.1.112/PlayerCreative-Setup.exe.part5",
+      "windows/6.1.112/PlayerCreative-Setup.exe.part6"
     ],
-    "size": 126465287,
-    "sha256": "f7ae7a7f87d76fbefbc3d320a0030c40957237e0a69357e4cb487133eff8ba16",
+    "size": 126457148,
+    "sha256": "4c5109d588c70c5085cbacfec9eba62c2c3a0fbd84a8e3454e440245e1f28cca",
     "date": "2026-12-28",
     "notes": [
-      "Nova janela de atualização: novidades, versão e transferência com contagem na mesma janela"
+      "Animação de abertura sempre que o MUSIK abre; mais suave e a janela só aparece já com a animação (sem piscar escuro)"
     ],
     "urgent": false
   }

@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.112",
+    "date": "2026-12-28",
+    "notes": [
+      "Animação de abertura sempre que o MUSIK abre; mais suave e a janela só aparece já com a animação (sem piscar escuro)"
+    ],
+    "platform": "windows"
+  },
+  {
     "version": "6.1.111",
     "date": "2026-12-28",
     "notes": [
@@ -486,14 +494,6 @@
     "date": "2026-12-20",
     "notes": [
       "Capa do leitor em ecrã inteiro volta a seguir o batimento da música"
-    ],
-    "platform": "android"
-  },
-  {
-    "version": "6.1.52",
-    "date": "2026-12-20",
-    "notes": [
-      "Capa do leitor de áudio já não pisca ao mudar de música: a capa nova só aparece depois de estar pronta, por baixo da antiga, que depois desaparece suavemente (leitor, ecrã principal e barra de baixo)"
     ],
     "platform": "android"
   }
