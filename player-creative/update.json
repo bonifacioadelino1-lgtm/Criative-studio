@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.118",
+  "version": "6.1.119",
   "date": "2026-12-28",
   "notes": [
-    "Cor da interface nas Definições: Laranja, Dourado, Rubi, Azul, Esmeralda e Violeta (muda logo)"
+    "Temas com demonstração nas Definições: Original, Vidro Aurora, Preto AMOLED, Pôr do Sol, Oceano Profundo e Neon Noite — passam sozinhos, setas para escolher e Aplicar"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60218,
-    "versionName": "6.1.118",
+    "versionCode": 60219,
+    "versionName": "6.1.119",
     "parts": [
-      "android/6.1.118/PlayerCreative.apk.part0"
+      "android/6.1.119/PlayerCreative.apk.part0"
     ],
-    "size": 12226800,
-    "sha256": "a998f3ff168c065b74897dbf6fa24a0d687f3c895e6e3f68b71a721859057ce9",
+    "size": 12325104,
+    "sha256": "a5de68f6cde9810db345a13e842edf5ba25b5da9da6571b60644907bdb511646",
     "date": "2026-12-28",
     "notes": [
-      "Cor da interface nas Definições: Laranja, Dourado, Rubi, Azul, Esmeralda e Violeta (muda logo)"
+      "Temas com demonstração nas Definições: Original, Vidro Aurora, Preto AMOLED, Pôr do Sol, Oceano Profundo e Neon Noite — passam sozinhos, setas para escolher e Aplicar"
     ],
     "urgent": false
   },

@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.119",
+    "date": "2026-12-28",
+    "notes": [
+      "Temas com demonstração nas Definições: Original, Vidro Aurora, Preto AMOLED, Pôr do Sol, Oceano Profundo e Neon Noite — passam sozinhos, setas para escolher e Aplicar"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.118",
     "date": "2026-12-28",
     "notes": [
@@ -477,16 +485,5 @@
       "Os vídeos abrem na orientação deles (16:9 horizontal, 9:16 vertical)"
     ],
     "platform": "android"
-  },
-  {
-    "version": "6.1.58",
-    "date": "2026-12-24",
-    "notes": [
-      "Equalizador do leitor: Graves, Agudos, Balanço e Transição cruzada com rodas (volumes redondos), e demonstração da transição cruzada",
-      "Balanço estéreo e equalizador passam a funcionar também nos vídeos",
-      "Ilha: com a música em pausa, fecha sozinha ao fim de 10 s",
-      "Ilha: 2 cliques numa zona vazia do ambiente de trabalho abrem-na, mesmo com a aplicação fechada ou depois de ligar o computador (pode desligar-se nas definições do Dynamic Spot)"
-    ],
-    "platform": "windows"
   }
 ]
