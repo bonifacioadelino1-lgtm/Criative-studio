@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.112",
+  "version": "6.1.113",
   "date": "2026-12-28",
   "notes": [
-    "Animação de abertura sempre que o MUSIK abre; mais suave e a janela só aparece já com a animação (sem piscar escuro)"
+    "Abertura: o ícone fica ao lado do MUSIK; lombas da linha de reprodução por baixo do nome; texto mais perto"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60211,
-    "versionName": "6.1.111",
+    "versionCode": 60213,
+    "versionName": "6.1.113",
     "parts": [
-      "android/6.1.111/PlayerCreative.apk.part0"
+      "android/6.1.113/PlayerCreative.apk.part0"
     ],
     "size": 12222704,
-    "sha256": "c31c15f8317b0a42583e3737a4c6e4fe711d7dc05ce24a9e56209c8f2de3b2fb",
+    "sha256": "80a58d5c9bb722489dc519d79066b50f19038f18113ad82a33bfef576cf26886",
     "date": "2026-12-28",
     "notes": [
-      "Animação de abertura sempre que a aplicação abre de novo (depois de fechada); mais suave, sem engasgar, e sem piscar escuro antes"
+      "Abertura: o ícone fica ao lado do MUSIK; lombas da linha de reprodução por baixo do nome; texto mais perto"
     ],
     "urgent": false
   },
