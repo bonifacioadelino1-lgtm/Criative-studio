@@ -3,6 +3,6 @@
 Esta pasta só guarda as atualizações do Player Creative (Windows e Android).
 As aplicações leem `update.json`. Não apagar nem mudar o nome desta pasta.
 
-Versão atual: **6.1.104** (2026-12-27)
+Versão atual: **6.1.105** (2026-12-28)
 
-- Agora é um programa independente: o motor de janelas vem incluído, abre sempre como aplicação (sem WebView2, sem navegador, sem internet)
+- Letra dos dois lados da capa no painel de cima (próxima linha à esquerda, atual e anteriores à direita); setas do botão Atualizar giram

@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.105",
+    "date": "2026-12-28",
+    "notes": [
+      "Letra dos dois lados da capa no painel de cima (próxima linha à esquerda, atual e anteriores à direita); setas do botão Atualizar giram"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.104",
     "date": "2026-12-27",
     "notes": [
@@ -497,13 +505,5 @@
       "Pasta segura: opção Trocar PIN (PIN atual e PIN novo) e Esqueci-me do PIN com a impressão digital"
     ],
     "platform": "android"
-  },
-  {
-    "version": "6.1.45",
-    "date": "2026-12-20",
-    "notes": [
-      "Leitor de vídeo: volume novo em círculo no meio do ecrã (roda do rato, setas e silenciar)"
-    ],
-    "platform": "windows"
   }
 ]

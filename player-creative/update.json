@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.104",
-  "date": "2026-12-27",
+  "version": "6.1.105",
+  "date": "2026-12-28",
   "notes": [
-    "Agora é um programa independente: o motor de janelas vem incluído, abre sempre como aplicação (sem WebView2, sem navegador, sem internet)"
+    "Letra dos dois lados da capa no painel de cima (próxima linha à esquerda, atual e anteriores à direita); setas do botão Atualizar giram"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60201,
-    "versionName": "6.1.101",
+    "versionCode": 60205,
+    "versionName": "6.1.105",
     "parts": [
-      "android/6.1.101/PlayerCreative.apk.part0"
+      "android/6.1.105/PlayerCreative.apk.part0"
     ],
     "size": 12214512,
-    "sha256": "d592647f90a65dca1eb3b69f13286ec9349f81b3448b915b984ce4815e20ba06",
-    "date": "2026-12-26",
+    "sha256": "1fd994922465982014121c3800b2f4ae93e60cf035bfc44a5a1977a1d55b0a60",
+    "date": "2026-12-28",
     "notes": [
-      "Botão «Atualizar» (antes «Pasta de música»); transição com desfoque ao deslizar entre Músicas, Vídeos e Equalizador; com o EQ desligado o deslizar funciona por cima das bandas"
+      "Letra dos dois lados da capa no painel de cima (próxima linha à esquerda, atual e anteriores à direita); setas do botão Atualizar giram"
     ],
     "urgent": false
   },
