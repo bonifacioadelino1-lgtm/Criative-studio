@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.108",
+  "version": "6.1.109",
   "date": "2026-12-28",
   "notes": [
-    "Letras sincronizadas em mais músicas (procura melhor da versão sincronizada, com a duração certa)"
+    "Procurar atualizações: setas a girar; ao atualizar abre as Definições e mostra a transferência com contagem no próprio botão"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60207,
-    "versionName": "6.1.107",
+    "versionCode": 60209,
+    "versionName": "6.1.109",
     "parts": [
-      "android/6.1.107/PlayerCreative.apk.part0"
+      "android/6.1.109/PlayerCreative.apk.part0"
     ],
-    "size": 12218608,
-    "sha256": "5e77a465b602bfbb7dc94199a4eb25e17ae8d73213ca1e4d1f5a97f49162c4d3",
+    "size": 12222704,
+    "sha256": "765042eed13b926359330465ac77082765fcf6acd4fe3aa44a8f287dae35ee4d",
     "date": "2026-12-28",
     "notes": [
-      "Atualizar mostra o resultado no contador da lista; Procurar atualizações mostra o estado no botão (Versão recente / Sem internet); letras sincronizadas em mais músicas; caixa Apagar legível; equalizador deixa deslizar sempre; tonalidade sem ligar o EQ; lista só com título e artista"
+      "Procurar atualizações: setas a girar; ao atualizar abre as Definições e mostra a transferência com contagem no próprio botão"
     ],
     "urgent": false
   },
