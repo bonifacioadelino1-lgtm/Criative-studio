@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.106",
+  "version": "6.1.107",
   "date": "2026-12-28",
   "notes": [
-    "Letra dos dois lados da capa no leitor de áudio (próxima linha à esquerda, atual e anteriores à direita)"
+    "Atualizar mostra o resultado no contador da lista; Procurar atualizações mostra o estado no botão (Versão recente / Sem internet); letras sincronizadas em mais músicas; caixa Apagar legível; equalizador deixa deslizar sempre; tonalidade sem ligar o EQ; lista só com título e artista"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60205,
-    "versionName": "6.1.105",
+    "versionCode": 60207,
+    "versionName": "6.1.107",
     "parts": [
-      "android/6.1.105/PlayerCreative.apk.part0"
+      "android/6.1.107/PlayerCreative.apk.part0"
     ],
-    "size": 12214512,
-    "sha256": "1fd994922465982014121c3800b2f4ae93e60cf035bfc44a5a1977a1d55b0a60",
+    "size": 12218608,
+    "sha256": "5e77a465b602bfbb7dc94199a4eb25e17ae8d73213ca1e4d1f5a97f49162c4d3",
     "date": "2026-12-28",
     "notes": [
-      "Letra dos dois lados da capa no painel de cima (próxima linha à esquerda, atual e anteriores à direita); setas do botão Atualizar giram"
+      "Atualizar mostra o resultado no contador da lista; Procurar atualizações mostra o estado no botão (Versão recente / Sem internet); letras sincronizadas em mais músicas; caixa Apagar legível; equalizador deixa deslizar sempre; tonalidade sem ligar o EQ; lista só com título e artista"
     ],
     "urgent": false
   },

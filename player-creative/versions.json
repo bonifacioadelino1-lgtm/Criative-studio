@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.107",
+    "date": "2026-12-28",
+    "notes": [
+      "Atualizar mostra o resultado no contador da lista; Procurar atualizações mostra o estado no botão (Versão recente / Sem internet); letras sincronizadas em mais músicas; caixa Apagar legível; equalizador deixa deslizar sempre; tonalidade sem ligar o EQ; lista só com título e artista"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.106",
     "date": "2026-12-28",
     "notes": [
@@ -491,15 +499,6 @@
     "notes": [
       "Deslizar a capa: dedo da direita para a esquerda = música seguinte; da esquerda para a direita = música anterior",
       "Transição da capa ao deslizar mais suave: a capa nova fica no lugar sem ir e voltar"
-    ],
-    "platform": "android"
-  },
-  {
-    "version": "6.1.47",
-    "date": "2026-12-20",
-    "notes": [
-      "Pasta segura: bloqueia-se sozinha logo que sai dela (seta ou botão de voltar) ou da aplicação; ao entrar de novo pede o PIN ou a impressão digital",
-      "Pasta segura: botão Bloquear retirado; Trocar PIN fica nas opções (engrenagem)"
     ],
     "platform": "android"
   }
