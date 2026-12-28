@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.117",
+  "version": "6.1.118",
   "date": "2026-12-28",
   "notes": [
-    "Engrenagem das Definições ao lado do Equalizador (vertical e horizontal); contador de músicas robusto numa cápsula; Selecionar nos 3 pontinhos; menu com as cores da aplicação"
+    "Cor da interface nas Definições: Laranja, Dourado, Rubi, Azul, Esmeralda e Violeta (muda logo)"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60217,
-    "versionName": "6.1.117",
+    "versionCode": 60218,
+    "versionName": "6.1.118",
     "parts": [
-      "android/6.1.117/PlayerCreative.apk.part0"
+      "android/6.1.118/PlayerCreative.apk.part0"
     ],
-    "size": 12222704,
-    "sha256": "e19eb6914d4dfda671c20e4ef34459c4dd13eec693799c75b600c27b8abadadd",
+    "size": 12226800,
+    "sha256": "a998f3ff168c065b74897dbf6fa24a0d687f3c895e6e3f68b71a721859057ce9",
     "date": "2026-12-28",
     "notes": [
-      "Engrenagem das Definições ao lado do Equalizador (vertical e horizontal); contador de músicas robusto numa cápsula; Selecionar nos 3 pontinhos; menu com as cores da aplicação"
+      "Cor da interface nas Definições: Laranja, Dourado, Rubi, Azul, Esmeralda e Violeta (muda logo)"
     ],
     "urgent": false
   },

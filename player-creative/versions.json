@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.118",
+    "date": "2026-12-28",
+    "notes": [
+      "Cor da interface nas Definições: Laranja, Dourado, Rubi, Azul, Esmeralda e Violeta (muda logo)"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.117",
     "date": "2026-12-28",
     "notes": [
@@ -480,14 +488,5 @@
       "Ilha: 2 cliques numa zona vazia do ambiente de trabalho abrem-na, mesmo com a aplicação fechada ou depois de ligar o computador (pode desligar-se nas definições do Dynamic Spot)"
     ],
     "platform": "windows"
-  },
-  {
-    "version": "6.1.57",
-    "date": "2026-12-21",
-    "notes": [
-      "Lombas da linha de reprodução brancas em todos os leitores (música, barra de baixo, ecrã principal, vídeo e widget)",
-      "Retirado o consumo de bateria das Definições"
-    ],
-    "platform": "android"
   }
 ]
