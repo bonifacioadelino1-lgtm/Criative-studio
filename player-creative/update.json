@@ -1,6 +1,6 @@
 {
   "app": "Player Creative",
-  "version": "6.1.113",
+  "version": "6.1.114",
   "date": "2026-12-28",
   "notes": [
     "Abertura: o ícone fica ao lado do MUSIK; lombas da linha de reprodução por baixo do nome; texto mais perto"
@@ -21,21 +21,21 @@
     "urgent": false
   },
   "windows": {
-    "version": "6.1.112",
+    "version": "6.1.114",
     "parts": [
-      "windows/6.1.112/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.112/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.112/PlayerCreative-Setup.exe.part2",
-      "windows/6.1.112/PlayerCreative-Setup.exe.part3",
-      "windows/6.1.112/PlayerCreative-Setup.exe.part4",
-      "windows/6.1.112/PlayerCreative-Setup.exe.part5",
-      "windows/6.1.112/PlayerCreative-Setup.exe.part6"
+      "windows/6.1.114/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.114/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.114/PlayerCreative-Setup.exe.part2",
+      "windows/6.1.114/PlayerCreative-Setup.exe.part3",
+      "windows/6.1.114/PlayerCreative-Setup.exe.part4",
+      "windows/6.1.114/PlayerCreative-Setup.exe.part5",
+      "windows/6.1.114/PlayerCreative-Setup.exe.part6"
     ],
-    "size": 126457148,
-    "sha256": "4c5109d588c70c5085cbacfec9eba62c2c3a0fbd84a8e3454e440245e1f28cca",
+    "size": 126479507,
+    "sha256": "707fca1910d404b69c7c765df13a16d46099ed1779cf33c01f29a6f52a8fb7ea",
     "date": "2026-12-28",
     "notes": [
-      "Animação de abertura sempre que o MUSIK abre; mais suave e a janela só aparece já com a animação (sem piscar escuro)"
+      "Abertura: o ícone fica ao lado do MUSIK; lombas da linha de reprodução por baixo do nome; texto mais perto"
     ],
     "urgent": false
   }
