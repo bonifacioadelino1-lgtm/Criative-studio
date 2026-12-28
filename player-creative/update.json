@@ -1,9 +1,9 @@
 {
   "app": "Player Creative",
-  "version": "6.1.109",
+  "version": "6.1.110",
   "date": "2026-12-28",
   "notes": [
-    "Procurar atualizações: setas a girar; ao atualizar abre as Definições e mostra a transferência com contagem no próprio botão"
+    "Nova janela de atualização: novidades, versão e transferência com contagem na mesma janela"
   ],
   "urgent": false,
   "android": {
@@ -21,21 +21,21 @@
     "urgent": false
   },
   "windows": {
-    "version": "6.1.108",
+    "version": "6.1.110",
     "parts": [
-      "windows/6.1.108/PlayerCreative-Setup.exe.part0",
-      "windows/6.1.108/PlayerCreative-Setup.exe.part1",
-      "windows/6.1.108/PlayerCreative-Setup.exe.part2",
-      "windows/6.1.108/PlayerCreative-Setup.exe.part3",
-      "windows/6.1.108/PlayerCreative-Setup.exe.part4",
-      "windows/6.1.108/PlayerCreative-Setup.exe.part5",
-      "windows/6.1.108/PlayerCreative-Setup.exe.part6"
+      "windows/6.1.110/PlayerCreative-Setup.exe.part0",
+      "windows/6.1.110/PlayerCreative-Setup.exe.part1",
+      "windows/6.1.110/PlayerCreative-Setup.exe.part2",
+      "windows/6.1.110/PlayerCreative-Setup.exe.part3",
+      "windows/6.1.110/PlayerCreative-Setup.exe.part4",
+      "windows/6.1.110/PlayerCreative-Setup.exe.part5",
+      "windows/6.1.110/PlayerCreative-Setup.exe.part6"
     ],
-    "size": 126458287,
-    "sha256": "2c0d971110823b4281630dc544c171e6f8b8e1881df663374c7eb3d6a43f06a4",
+    "size": 126465287,
+    "sha256": "f7ae7a7f87d76fbefbc3d320a0030c40957237e0a69357e4cb487133eff8ba16",
     "date": "2026-12-28",
     "notes": [
-      "Letras sincronizadas em mais músicas (procura melhor da versão sincronizada, com a duração certa)"
+      "Nova janela de atualização: novidades, versão e transferência com contagem na mesma janela"
     ],
     "urgent": false
   }
