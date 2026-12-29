@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.120",
-  "date": "2026-12-28",
+  "version": "6.1.122",
+  "date": "2026-12-29",
   "notes": [
-    "Sem a faixa por cima do leitor de baixo; Vidro Aurora com fundo normal (sem transparência); cores de destaque mais suaves em todos os temas"
+    "Instala sem bloqueio do Play Protect (sem acesso às notificações); botões com aspeto suave em todo o lado; conteúdo acaba acima do leitor de baixo; leitor de vídeo preto com 'A seguir' novo"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60220,
-    "versionName": "6.1.120",
+    "versionCode": 60222,
+    "versionName": "6.1.122",
     "parts": [
-      "android/6.1.120/PlayerCreative.apk.part0"
+      "android/6.1.122/PlayerCreative.apk.part0"
     ],
     "size": 12321008,
-    "sha256": "c2d9aaaeb967dca31191cddbad45de7786232551a5bc405bea374469a2165154",
-    "date": "2026-12-28",
+    "sha256": "13951617ed9111c9891f3e5a5798ba633d79ff1c94c7f8b95eeb17f555bf0bfc",
+    "date": "2026-12-29",
     "notes": [
-      "Sem a faixa por cima do leitor de baixo; Vidro Aurora com fundo normal (sem transparência); cores de destaque mais suaves em todos os temas"
+      "Instala sem bloqueio do Play Protect (sem acesso às notificações); botões com aspeto suave em todo o lado; conteúdo acaba acima do leitor de baixo; leitor de vídeo preto com 'A seguir' novo"
     ],
     "urgent": false
   },

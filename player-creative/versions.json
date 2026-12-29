@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.122",
+    "date": "2026-12-29",
+    "notes": [
+      "Instala sem bloqueio do Play Protect (sem acesso às notificações); botões com aspeto suave em todo o lado; conteúdo acaba acima do leitor de baixo; leitor de vídeo preto com 'A seguir' novo"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.120",
     "date": "2026-12-28",
     "notes": [
@@ -470,13 +478,5 @@
       "Botões Letra, Fila e EQ sem piscar nem mudar de letra; menu ⋮ das músicas mais curto; painel encostado em cima; vídeo não roda sozinho e preparação com anel e tempo; ilha com barras brancas; menos consumo de bateria em segundo plano"
     ],
     "platform": "android"
-  },
-  {
-    "version": "6.1.60",
-    "date": "2026-12-24",
-    "notes": [
-      "Procurar atualizações sem internet mostra 'Sem internet'"
-    ],
-    "platform": "windows"
   }
 ]
