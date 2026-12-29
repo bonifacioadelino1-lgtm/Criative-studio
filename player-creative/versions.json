@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.125",
+    "date": "2026-12-29",
+    "notes": [
+      "Leitor: lombas à volta do botão de tocar brancas e bem visíveis; botão de tocar com a cor do tema"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.124",
     "date": "2026-12-29",
     "notes": [
@@ -470,13 +478,5 @@
       "Janela flutuante do vídeo: a imagem encolhe debaixo do dedo com a lista por trás, fica onde se larga com animação de mola; tocar na janela volta ao leitor (já não abre outro vídeo); atirar para o lado fecha"
     ],
     "platform": "android"
-  },
-  {
-    "version": "6.1.63",
-    "date": "2026-12-24",
-    "notes": [
-      "Ilha: som cinemático curto ao abrir (pode desligar-se em Dynamic Spot → Som ao abrir a ilha)"
-    ],
-    "platform": "windows"
   }
 ]

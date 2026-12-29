@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.124",
+  "version": "6.1.125",
   "date": "2026-12-29",
   "notes": [
-    "Leitor: capa parada e do tamanho certo (título e artista visíveis), coração maior, Repetir/Aleatório marcam e mostram o que foi aplicado, lombas do play brancas"
+    "Leitor: lombas à volta do botão de tocar brancas e bem visíveis; botão de tocar com a cor do tema"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60224,
-    "versionName": "6.1.124",
+    "versionCode": 60225,
+    "versionName": "6.1.125",
     "parts": [
-      "android/6.1.124/PlayerCreative.apk.part0"
+      "android/6.1.125/PlayerCreative.apk.part0"
     ],
     "size": 12321008,
-    "sha256": "07678faf9257fe15811ab8793bf8906bfdb47fb84df21e095f3317c909378bf9",
+    "sha256": "6b21ff8462ad30a4b1fe8314ecfdd32520b8ed94fcdd27beab650e8871b7d11a",
     "date": "2026-12-29",
     "notes": [
-      "Leitor: capa parada e do tamanho certo (título e artista visíveis), coração maior, Repetir/Aleatório marcam e mostram o que foi aplicado, lombas do play brancas"
+      "Leitor: lombas à volta do botão de tocar brancas e bem visíveis; botão de tocar com a cor do tema"
     ],
     "urgent": false
   },
