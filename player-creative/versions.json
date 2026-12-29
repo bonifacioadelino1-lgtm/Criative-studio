@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.124",
+    "date": "2026-12-29",
+    "notes": [
+      "Leitor: capa parada e do tamanho certo (título e artista visíveis), coração maior, Repetir/Aleatório marcam e mostram o que foi aplicado, lombas do play brancas"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.123",
     "date": "2026-12-29",
     "notes": [
@@ -470,13 +478,5 @@
       "Ilha: som cinemático curto ao abrir (pode desligar-se em Dynamic Spot → Som ao abrir a ilha)"
     ],
     "platform": "windows"
-  },
-  {
-    "version": "6.1.62",
-    "date": "2026-12-24",
-    "notes": [
-      "Vídeo: arrastar para baixo continua numa janela flutuante para escolher outro vídeo; músicas só se selecionam pelo botão Selecionar (toque longo não faz nada); botão continuar e linha do que já viu sem cor; resposta imediata ao toque em toda a aplicação"
-    ],
-    "platform": "android"
   }
 ]
