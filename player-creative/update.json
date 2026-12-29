@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.122",
+  "version": "6.1.123",
   "date": "2026-12-29",
   "notes": [
-    "Instala sem bloqueio do Play Protect (sem acesso às notificações); botões com aspeto suave em todo o lado; conteúdo acaba acima do leitor de baixo; leitor de vídeo preto com 'A seguir' novo"
+    "Letra sem caixa à volta da linha atual; cores dos botões de volta (cheias), mais carregadas e com menos brilho"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60222,
-    "versionName": "6.1.122",
+    "versionCode": 60223,
+    "versionName": "6.1.123",
     "parts": [
-      "android/6.1.122/PlayerCreative.apk.part0"
+      "android/6.1.123/PlayerCreative.apk.part0"
     ],
     "size": 12321008,
-    "sha256": "13951617ed9111c9891f3e5a5798ba633d79ff1c94c7f8b95eeb17f555bf0bfc",
+    "sha256": "b7f0a25e51d6ab7053f44fc660eee4f057a6360f1bcb9b51bb5a9b3688d8f93d",
     "date": "2026-12-29",
     "notes": [
-      "Instala sem bloqueio do Play Protect (sem acesso às notificações); botões com aspeto suave em todo o lado; conteúdo acaba acima do leitor de baixo; leitor de vídeo preto com 'A seguir' novo"
+      "Letra sem caixa à volta da linha atual; cores dos botões de volta (cheias), mais carregadas e com menos brilho"
     ],
     "urgent": false
   },
