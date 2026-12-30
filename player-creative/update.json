@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.125",
-  "date": "2026-12-29",
+  "version": "6.1.126",
+  "date": "2026-12-30",
   "notes": [
-    "Leitor: lombas à volta do botão de tocar brancas e bem visíveis; botão de tocar com a cor do tema"
+    "Lombas: brancas no leitor de baixo, cor do tema no leitor; títulos das músicas e títulos principais a branco; equalizador só 'Equalizador', 'Ativo'/'Desligado', sem a frase do motor; painel de cima mais colorido"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60225,
-    "versionName": "6.1.125",
+    "versionCode": 60226,
+    "versionName": "6.1.126",
     "parts": [
-      "android/6.1.125/PlayerCreative.apk.part0"
+      "android/6.1.126/PlayerCreative.apk.part0"
     ],
     "size": 12321008,
-    "sha256": "6b21ff8462ad30a4b1fe8314ecfdd32520b8ed94fcdd27beab650e8871b7d11a",
-    "date": "2026-12-29",
+    "sha256": "052331b50f0125203682bf5534c0c96a5e01da8417fbd6d48dc1c36d83e1b1e4",
+    "date": "2026-12-30",
     "notes": [
-      "Leitor: lombas à volta do botão de tocar brancas e bem visíveis; botão de tocar com a cor do tema"
+      "Lombas: brancas no leitor de baixo, cor do tema no leitor; títulos das músicas e títulos principais a branco; equalizador só 'Equalizador', 'Ativo'/'Desligado', sem a frase do motor; painel de cima mais colorido"
     ],
     "urgent": false
   },

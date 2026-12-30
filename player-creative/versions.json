@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.126",
+    "date": "2026-12-30",
+    "notes": [
+      "Lombas: brancas no leitor de baixo, cor do tema no leitor; títulos das músicas e títulos principais a branco; equalizador só 'Equalizador', 'Ativo'/'Desligado', sem a frase do motor; painel de cima mais colorido"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.125",
     "date": "2026-12-29",
     "notes": [
@@ -470,13 +478,5 @@
       "Ilha: novo som digital ao abrir"
     ],
     "platform": "windows"
-  },
-  {
-    "version": "6.1.64",
-    "date": "2026-12-24",
-    "notes": [
-      "Janela flutuante do vídeo: a imagem encolhe debaixo do dedo com a lista por trás, fica onde se larga com animação de mola; tocar na janela volta ao leitor (já não abre outro vídeo); atirar para o lado fecha"
-    ],
-    "platform": "android"
   }
 ]
