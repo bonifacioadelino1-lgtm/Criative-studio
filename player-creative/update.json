@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.133",
+  "version": "6.1.134",
   "date": "2026-12-31",
   "notes": [
-    "Pesquisa sempre visível: fundo sólido, texto branco e a lista volta ao início ao abrir a lupa, também depois de rolar"
+    "Barra da lista esconde e aparece suave (a lista já não salta); ilha dinâmica: botão de tocar laranja com roda de lombas"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60233,
-    "versionName": "6.1.133",
+    "versionCode": 60234,
+    "versionName": "6.1.134",
     "parts": [
-      "android/6.1.133/PlayerCreative.apk.part0"
+      "android/6.1.134/PlayerCreative.apk.part0"
     ],
-    "size": 12337392,
-    "sha256": "846005984190d029c970efe27a7a3bc4f4b6044fbb0d5b0c98458e79c521eedf",
+    "size": 12341488,
+    "sha256": "5cb03b08e68a1387f88395d409cf4f608222a00ddbc91fe6a20c2e9f89a5c13d",
     "date": "2026-12-31",
     "notes": [
-      "Pesquisa sempre visível: fundo sólido, texto branco e a lista volta ao início ao abrir a lupa, também depois de rolar"
+      "Barra da lista esconde e aparece suave (a lista já não salta); ilha dinâmica: botão de tocar laranja com roda de lombas"
     ],
     "urgent": false
   },

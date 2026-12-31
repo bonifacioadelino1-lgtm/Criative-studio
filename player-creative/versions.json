@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.134",
+    "date": "2026-12-31",
+    "notes": [
+      "Barra da lista esconde e aparece suave (a lista já não salta); ilha dinâmica: botão de tocar laranja com roda de lombas"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.133",
     "date": "2026-12-31",
     "notes": [
@@ -470,13 +478,5 @@
       "Deslizar a capa de cima muda só de música (os separadores já não se mexem); o deslizar dos separadores só conta dentro da lista"
     ],
     "platform": "android"
-  },
-  {
-    "version": "6.1.72",
-    "date": "2026-12-24",
-    "notes": [
-      "Músicas (leitor e mini player) começam sempre do início — sem retomar nem aviso; a passagem entre a janela e o mini player continua no mesmo ponto"
-    ],
-    "platform": "windows"
   }
 ]
