@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.137",
+    "date": "2026-12-31",
+    "notes": [
+      "Teclado já não mexe no leitor (fica em baixo); tablet/deitado: Definições acabam onde acaba a parte das Músicas e os Vídeos têm o mesmo espaço que as Músicas"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.136",
     "date": "2026-12-31",
     "notes": [
@@ -468,14 +476,6 @@
     "date": "2026-12-24",
     "notes": [
       "Vídeos: \"Pasta segura\" e \"Todos\" ficam onde estavam; as várias pastas passam a estar num só botão \"Pastas\" ao lado de \"Todos\""
-    ],
-    "platform": "android"
-  },
-  {
-    "version": "6.1.75",
-    "date": "2026-12-24",
-    "notes": [
-      "Vídeos: um só botão \"Pastas\" que abre a lista de todas as pastas (em vez da fila de pastas); corrigida a lista de pastas que abria vazia"
     ],
     "platform": "android"
   }

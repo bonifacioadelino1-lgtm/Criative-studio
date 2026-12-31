@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.136",
+  "version": "6.1.137",
   "date": "2026-12-31",
   "notes": [
-    "Contagem, Atualizar e seta Recentes nunca ficam escondidos por engano: voltam ao rolar para cima, no topo, ao abrir/fechar a pesquisa e ao mudar de separador"
+    "Teclado já não mexe no leitor (fica em baixo); tablet/deitado: Definições acabam onde acaba a parte das Músicas e os Vídeos têm o mesmo espaço que as Músicas"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60236,
-    "versionName": "6.1.136",
+    "versionCode": 60237,
+    "versionName": "6.1.137",
     "parts": [
-      "android/6.1.136/PlayerCreative.apk.part0"
+      "android/6.1.137/PlayerCreative.apk.part0"
     ],
     "size": 12341488,
-    "sha256": "c5a5f97750173a6e9748f0275b620d7b86fa143e5ac39548496007437493dbd2",
+    "sha256": "a8ca0b53ab8b7b053b7fac1860d995c47a2cb72caa44c7bc84e2839d7dd2397a",
     "date": "2026-12-31",
     "notes": [
-      "Contagem, Atualizar e seta Recentes nunca ficam escondidos por engano: voltam ao rolar para cima, no topo, ao abrir/fechar a pesquisa e ao mudar de separador"
+      "Teclado já não mexe no leitor (fica em baixo); tablet/deitado: Definições acabam onde acaba a parte das Músicas e os Vídeos têm o mesmo espaço que as Músicas"
     ],
     "urgent": false
   },
