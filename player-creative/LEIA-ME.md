@@ -3,6 +3,6 @@
 Esta pasta só guarda as atualizações do Player Creative (Windows e Android).
 As aplicações leem `update.json`. Não apagar nem mudar o nome desta pasta.
 
-Versão atual: **6.1.137** (2026-12-31)
+Versão atual: **6.1.138** (2026-12-31)
 
-- Teclado já não mexe no leitor (fica em baixo); tablet/deitado: Definições acabam onde acaba a parte das Músicas e os Vídeos têm o mesmo espaço que as Músicas
+- Leitor: novo fundo Cor intensa (cor da capa, rica em cima e a escurecer até ao preto), por defeito

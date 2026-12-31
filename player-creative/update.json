@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.137",
+  "version": "6.1.138",
   "date": "2026-12-31",
   "notes": [
-    "Teclado já não mexe no leitor (fica em baixo); tablet/deitado: Definições acabam onde acaba a parte das Músicas e os Vídeos têm o mesmo espaço que as Músicas"
+    "Leitor: novo fundo Cor intensa (cor da capa, rica em cima e a escurecer até ao preto), por defeito"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60237,
-    "versionName": "6.1.137",
+    "versionCode": 60238,
+    "versionName": "6.1.138",
     "parts": [
-      "android/6.1.137/PlayerCreative.apk.part0"
+      "android/6.1.138/PlayerCreative.apk.part0"
     ],
     "size": 12341488,
-    "sha256": "a8ca0b53ab8b7b053b7fac1860d995c47a2cb72caa44c7bc84e2839d7dd2397a",
+    "sha256": "56f573b9fcb0af455e667f65d456d8a9842e8b3b9e89b20ad1ed72e3ea108a96",
     "date": "2026-12-31",
     "notes": [
-      "Teclado já não mexe no leitor (fica em baixo); tablet/deitado: Definições acabam onde acaba a parte das Músicas e os Vídeos têm o mesmo espaço que as Músicas"
+      "Leitor: novo fundo Cor intensa (cor da capa, rica em cima e a escurecer até ao preto), por defeito"
     ],
     "urgent": false
   },
