@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.134",
+  "version": "6.1.135",
   "date": "2026-12-31",
   "notes": [
-    "Barra da lista esconde e aparece suave (a lista já não salta); ilha dinâmica: botão de tocar laranja com roda de lombas"
+    "Definições abrem por baixo da engrenagem (só em Músicas); Equalizador abre por baixo do painel de áudio; pesquisa sem fundo preto e sem voltar ao início; lupa dos vídeos com margens iguais"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60234,
-    "versionName": "6.1.134",
+    "versionCode": 60235,
+    "versionName": "6.1.135",
     "parts": [
-      "android/6.1.134/PlayerCreative.apk.part0"
+      "android/6.1.135/PlayerCreative.apk.part0"
     ],
     "size": 12341488,
-    "sha256": "5cb03b08e68a1387f88395d409cf4f608222a00ddbc91fe6a20c2e9f89a5c13d",
+    "sha256": "2dda169c687331f1d1d1121282f71ef1fb6e4c016d13118cd63ad80211361d53",
     "date": "2026-12-31",
     "notes": [
-      "Barra da lista esconde e aparece suave (a lista já não salta); ilha dinâmica: botão de tocar laranja com roda de lombas"
+      "Definições abrem por baixo da engrenagem (só em Músicas); Equalizador abre por baixo do painel de áudio; pesquisa sem fundo preto e sem voltar ao início; lupa dos vídeos com margens iguais"
     ],
     "urgent": false
   },

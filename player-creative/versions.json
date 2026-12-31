@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.135",
+    "date": "2026-12-31",
+    "notes": [
+      "Definições abrem por baixo da engrenagem (só em Músicas); Equalizador abre por baixo do painel de áudio; pesquisa sem fundo preto e sem voltar ao início; lupa dos vídeos com margens iguais"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.134",
     "date": "2026-12-31",
     "notes": [
@@ -468,14 +476,6 @@
     "date": "2026-12-24",
     "notes": [
       "Ecrã principal: sem os anéis redondos atrás da capa (as linhas do leitor ficam)"
-    ],
-    "platform": "android"
-  },
-  {
-    "version": "6.1.73",
-    "date": "2026-12-24",
-    "notes": [
-      "Deslizar a capa de cima muda só de música (os separadores já não se mexem); o deslizar dos separadores só conta dentro da lista"
     ],
     "platform": "android"
   }
