@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.128",
+  "version": "6.1.129",
   "date": "2026-12-31",
   "notes": [
-    "Leitor do explorador com lombas reais e play ao lado; ecrã do leitor em preto profundo por padrão; separadores Músicas/Vídeos/Equalizador já não se sobrepõem"
+    "Só áudio continua no ponto exato do vídeo com som suave; letras de músicas novas aparecem logo (pedidos em paralelo, nova tentativa sem reiniciar)"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60228,
-    "versionName": "6.1.128",
+    "versionCode": 60229,
+    "versionName": "6.1.129",
     "parts": [
-      "android/6.1.128/PlayerCreative.apk.part0"
+      "android/6.1.129/PlayerCreative.apk.part0"
     ],
     "size": 12333296,
-    "sha256": "70a67144af3ceb3b386eff6fd93308009bef1e0e24351bf4b56ba976f6ed6ba3",
+    "sha256": "ae55c97e3bdb7df08a16ddad8097605bd354e13107e797c312f5d9f185e33875",
     "date": "2026-12-31",
     "notes": [
-      "Leitor do explorador com lombas reais e play ao lado; ecrã do leitor em preto profundo por padrão; separadores Músicas/Vídeos/Equalizador já não se sobrepõem"
+      "Só áudio continua no ponto exato do vídeo com som suave; letras de músicas novas aparecem logo (pedidos em paralelo, nova tentativa sem reiniciar)"
     ],
     "urgent": false
   },

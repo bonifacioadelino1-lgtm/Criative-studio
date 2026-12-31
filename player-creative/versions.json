@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.129",
+    "date": "2026-12-31",
+    "notes": [
+      "Só áudio continua no ponto exato do vídeo com som suave; letras de músicas novas aparecem logo (pedidos em paralelo, nova tentativa sem reiniciar)"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.128",
     "date": "2026-12-31",
     "notes": [
@@ -468,14 +476,6 @@
     "date": "2026-12-24",
     "notes": [
       "Botão reproduzir/pausa já não pisca; botão do leitor da ilha transparente; \"A procurar…\" dos vídeos no centro do ecrã"
-    ],
-    "platform": "android"
-  },
-  {
-    "version": "6.1.67",
-    "date": "2026-12-24",
-    "notes": [
-      "Lombas pequenas e finas em todos os leitores (como no vídeo); leitor da ilha com lombas brancas; barrinhas da cápsula da ilha voltam à cor de antes"
     ],
     "platform": "android"
   }
