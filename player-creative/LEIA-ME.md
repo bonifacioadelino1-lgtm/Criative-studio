@@ -3,6 +3,6 @@
 Esta pasta só guarda as atualizações do Player Creative (Windows e Android).
 As aplicações leem `update.json`. Não apagar nem mudar o nome desta pasta.
 
-Versão atual: **6.1.126** (2026-12-30)
+Versão atual: **6.1.127** (2026-12-31)
 
-- Lombas: brancas no leitor de baixo, cor do tema no leitor; títulos das músicas e títulos principais a branco; equalizador só 'Equalizador', 'Ativo'/'Desligado', sem a frase do motor; painel de cima mais colorido
+- Leitor rápido no explorador de ficheiros; gravações fora da lista; separadores com ícones (fita de filme e equalizador); barra de pesquisa/contador/Atualizar/ordenar fixa por cima da lista (músicas e vídeos); ecrã Só áudio novo; botões do leitor de vídeo mais pequenos; direitos reservados nas Definições

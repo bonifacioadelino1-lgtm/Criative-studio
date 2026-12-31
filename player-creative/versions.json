@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.127",
+    "date": "2026-12-31",
+    "notes": [
+      "Leitor rápido no explorador de ficheiros; gravações fora da lista; separadores com ícones (fita de filme e equalizador); barra de pesquisa/contador/Atualizar/ordenar fixa por cima da lista (músicas e vídeos); ecrã Só áudio novo; botões do leitor de vídeo mais pequenos; direitos reservados nas Definições"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.126",
     "date": "2026-12-30",
     "notes": [
@@ -470,13 +478,5 @@
       "Janela flutuante: tocar noutro vídeo da lista troca o vídeo dentro da janela (o leitor só abre ao tocar na janela)"
     ],
     "platform": "android"
-  },
-  {
-    "version": "6.1.65",
-    "date": "2026-12-24",
-    "notes": [
-      "Ilha: novo som digital ao abrir"
-    ],
-    "platform": "windows"
   }
 ]
