@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.139",
+    "date": "2026-12-31",
+    "notes": [
+      "Modo branco a sério: ecrã principal, lista, vídeos, equalizador, leitor, leitor de vídeo, definições, menus e fila em branco, com laranja como destaque"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.138",
     "date": "2026-12-31",
     "notes": [
@@ -468,14 +476,6 @@
     "date": "2026-12-24",
     "notes": [
       "Atualizações aparecem logo após serem publicadas (sem esperar pela cópia de 5 minutos do GitHub); verificação a cada 10 minutos"
-    ],
-    "platform": "android"
-  },
-  {
-    "version": "6.1.77",
-    "date": "2026-12-24",
-    "notes": [
-      "Janela flutuante do vídeo: segue o dedo em cada movimento, sem atraso, e fica onde a larga (já não salta para os lados)"
     ],
     "platform": "android"
   }

@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.138",
+  "version": "6.1.139",
   "date": "2026-12-31",
   "notes": [
-    "Leitor: novo fundo Cor intensa (cor da capa, rica em cima e a escurecer até ao preto), por defeito"
+    "Modo branco a sério: ecrã principal, lista, vídeos, equalizador, leitor, leitor de vídeo, definições, menus e fila em branco, com laranja como destaque"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60238,
-    "versionName": "6.1.138",
+    "versionCode": 60239,
+    "versionName": "6.1.139",
     "parts": [
-      "android/6.1.138/PlayerCreative.apk.part0"
+      "android/6.1.139/PlayerCreative.apk.part0"
     ],
     "size": 12341488,
-    "sha256": "56f573b9fcb0af455e667f65d456d8a9842e8b3b9e89b20ad1ed72e3ea108a96",
+    "sha256": "e90f3bd76b5918c9e96618302a2b500e9034f424236da30754a361b96a24a6da",
     "date": "2026-12-31",
     "notes": [
-      "Leitor: novo fundo Cor intensa (cor da capa, rica em cima e a escurecer até ao preto), por defeito"
+      "Modo branco a sério: ecrã principal, lista, vídeos, equalizador, leitor, leitor de vídeo, definições, menus e fila em branco, com laranja como destaque"
     ],
     "urgent": false
   },
