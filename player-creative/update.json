@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.127",
+  "version": "6.1.128",
   "date": "2026-12-31",
   "notes": [
-    "Leitor rápido no explorador de ficheiros; gravações fora da lista; separadores com ícones (fita de filme e equalizador); barra de pesquisa/contador/Atualizar/ordenar fixa por cima da lista (músicas e vídeos); ecrã Só áudio novo; botões do leitor de vídeo mais pequenos; direitos reservados nas Definições"
+    "Leitor do explorador com lombas reais e play ao lado; ecrã do leitor em preto profundo por padrão; separadores Músicas/Vídeos/Equalizador já não se sobrepõem"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60227,
-    "versionName": "6.1.127",
+    "versionCode": 60228,
+    "versionName": "6.1.128",
     "parts": [
-      "android/6.1.127/PlayerCreative.apk.part0"
+      "android/6.1.128/PlayerCreative.apk.part0"
     ],
     "size": 12333296,
-    "sha256": "07e06043dc0d9c5aa55932e1c71c7c5e2d80f2d0c9883dd7ef0c80b46866d7a1",
+    "sha256": "70a67144af3ceb3b386eff6fd93308009bef1e0e24351bf4b56ba976f6ed6ba3",
     "date": "2026-12-31",
     "notes": [
-      "Leitor rápido no explorador de ficheiros; gravações fora da lista; separadores com ícones (fita de filme e equalizador); barra de pesquisa/contador/Atualizar/ordenar fixa por cima da lista (músicas e vídeos); ecrã Só áudio novo; botões do leitor de vídeo mais pequenos; direitos reservados nas Definições"
+      "Leitor do explorador com lombas reais e play ao lado; ecrã do leitor em preto profundo por padrão; separadores Músicas/Vídeos/Equalizador já não se sobrepõem"
     ],
     "urgent": false
   },

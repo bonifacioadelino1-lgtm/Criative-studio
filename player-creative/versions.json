@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.128",
+    "date": "2026-12-31",
+    "notes": [
+      "Leitor do explorador com lombas reais e play ao lado; ecrã do leitor em preto profundo por padrão; separadores Músicas/Vídeos/Equalizador já não se sobrepõem"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.127",
     "date": "2026-12-31",
     "notes": [
@@ -468,14 +476,6 @@
     "date": "2026-12-24",
     "notes": [
       "Lombas pequenas e finas em todos os leitores (como no vídeo); leitor da ilha com lombas brancas; barrinhas da cápsula da ilha voltam à cor de antes"
-    ],
-    "platform": "android"
-  },
-  {
-    "version": "6.1.66",
-    "date": "2026-12-24",
-    "notes": [
-      "Janela flutuante: tocar noutro vídeo da lista troca o vídeo dentro da janela (o leitor só abre ao tocar na janela)"
     ],
     "platform": "android"
   }
