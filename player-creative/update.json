@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.135",
+  "version": "6.1.136",
   "date": "2026-12-31",
   "notes": [
-    "Definições abrem por baixo da engrenagem (só em Músicas); Equalizador abre por baixo do painel de áudio; pesquisa sem fundo preto e sem voltar ao início; lupa dos vídeos com margens iguais"
+    "Contagem, Atualizar e seta Recentes nunca ficam escondidos por engano: voltam ao rolar para cima, no topo, ao abrir/fechar a pesquisa e ao mudar de separador"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60235,
-    "versionName": "6.1.135",
+    "versionCode": 60236,
+    "versionName": "6.1.136",
     "parts": [
-      "android/6.1.135/PlayerCreative.apk.part0"
+      "android/6.1.136/PlayerCreative.apk.part0"
     ],
     "size": 12341488,
-    "sha256": "2dda169c687331f1d1d1121282f71ef1fb6e4c016d13118cd63ad80211361d53",
+    "sha256": "c5a5f97750173a6e9748f0275b620d7b86fa143e5ac39548496007437493dbd2",
     "date": "2026-12-31",
     "notes": [
-      "Definições abrem por baixo da engrenagem (só em Músicas); Equalizador abre por baixo do painel de áudio; pesquisa sem fundo preto e sem voltar ao início; lupa dos vídeos com margens iguais"
+      "Contagem, Atualizar e seta Recentes nunca ficam escondidos por engano: voltam ao rolar para cima, no topo, ao abrir/fechar a pesquisa e ao mudar de separador"
     ],
     "urgent": false
   },
