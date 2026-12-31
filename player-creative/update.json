@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.130",
+  "version": "6.1.131",
   "date": "2026-12-31",
   "notes": [
-    "Equalizador: predefinições deslizam para os lados; Só áudio com botão Voltar ao vídeo no mesmo sítio; contagem no estilo do Atualizar; ao rolar só fica a lupa; Todos/Pastas/Pasta segura visíveis"
+    "Lista: ao rolar para baixo a contagem, o Atualizar e a seta escondem-se e ao rolar para cima voltam; seta Recentes abre o menu ali mesmo; leitor do explorador com botão menor, roda de lombas e linha fina; lombas detetadas depressa"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60230,
-    "versionName": "6.1.130",
+    "versionCode": 60231,
+    "versionName": "6.1.131",
     "parts": [
-      "android/6.1.130/PlayerCreative.apk.part0"
+      "android/6.1.131/PlayerCreative.apk.part0"
     ],
     "size": 12337392,
-    "sha256": "f2df29f388058247652da0389dc84424c55abb38de9064f89bc7e0e28c470a30",
+    "sha256": "ba51e254c862bbba7daa52bae6638ae984398fd70d8939f9a446d1dc08a36dac",
     "date": "2026-12-31",
     "notes": [
-      "Equalizador: predefinições deslizam para os lados; Só áudio com botão Voltar ao vídeo no mesmo sítio; contagem no estilo do Atualizar; ao rolar só fica a lupa; Todos/Pastas/Pasta segura visíveis"
+      "Lista: ao rolar para baixo a contagem, o Atualizar e a seta escondem-se e ao rolar para cima voltam; seta Recentes abre o menu ali mesmo; leitor do explorador com botão menor, roda de lombas e linha fina; lombas detetadas depressa"
     ],
     "urgent": false
   },

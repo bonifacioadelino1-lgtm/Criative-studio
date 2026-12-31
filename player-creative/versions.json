@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.131",
+    "date": "2026-12-31",
+    "notes": [
+      "Lista: ao rolar para baixo a contagem, o Atualizar e a seta escondem-se e ao rolar para cima voltam; seta Recentes abre o menu ali mesmo; leitor do explorador com botão menor, roda de lombas e linha fina; lombas detetadas depressa"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.130",
     "date": "2026-12-31",
     "notes": [
@@ -468,14 +476,6 @@
     "date": "2026-12-24",
     "notes": [
       "Vídeo: arrastar para baixo e janela flutuante sem parar nem saltar — o vídeo e o som continuam sempre, sem cortes"
-    ],
-    "platform": "android"
-  },
-  {
-    "version": "6.1.69",
-    "date": "2026-12-24",
-    "notes": [
-      "Deslizar entre Músicas, Vídeos e Equalizador: direita→esquerda = seguinte, esquerda→direita = anterior; o ecrã segue o dedo e as pontas são elásticas"
     ],
     "platform": "android"
   }
