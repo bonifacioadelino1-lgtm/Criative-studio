@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.129",
+  "version": "6.1.130",
   "date": "2026-12-31",
   "notes": [
-    "Só áudio continua no ponto exato do vídeo com som suave; letras de músicas novas aparecem logo (pedidos em paralelo, nova tentativa sem reiniciar)"
+    "Equalizador: predefinições deslizam para os lados; Só áudio com botão Voltar ao vídeo no mesmo sítio; contagem no estilo do Atualizar; ao rolar só fica a lupa; Todos/Pastas/Pasta segura visíveis"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60229,
-    "versionName": "6.1.129",
+    "versionCode": 60230,
+    "versionName": "6.1.130",
     "parts": [
-      "android/6.1.129/PlayerCreative.apk.part0"
+      "android/6.1.130/PlayerCreative.apk.part0"
     ],
-    "size": 12333296,
-    "sha256": "ae55c97e3bdb7df08a16ddad8097605bd354e13107e797c312f5d9f185e33875",
+    "size": 12337392,
+    "sha256": "f2df29f388058247652da0389dc84424c55abb38de9064f89bc7e0e28c470a30",
     "date": "2026-12-31",
     "notes": [
-      "Só áudio continua no ponto exato do vídeo com som suave; letras de músicas novas aparecem logo (pedidos em paralelo, nova tentativa sem reiniciar)"
+      "Equalizador: predefinições deslizam para os lados; Só áudio com botão Voltar ao vídeo no mesmo sítio; contagem no estilo do Atualizar; ao rolar só fica a lupa; Todos/Pastas/Pasta segura visíveis"
     ],
     "urgent": false
   },

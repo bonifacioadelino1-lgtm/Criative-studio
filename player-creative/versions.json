@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.130",
+    "date": "2026-12-31",
+    "notes": [
+      "Equalizador: predefinições deslizam para os lados; Só áudio com botão Voltar ao vídeo no mesmo sítio; contagem no estilo do Atualizar; ao rolar só fica a lupa; Todos/Pastas/Pasta segura visíveis"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.129",
     "date": "2026-12-31",
     "notes": [
@@ -468,14 +476,6 @@
     "date": "2026-12-24",
     "notes": [
       "Deslizar entre Músicas, Vídeos e Equalizador: direita→esquerda = seguinte, esquerda→direita = anterior; o ecrã segue o dedo e as pontas são elásticas"
-    ],
-    "platform": "android"
-  },
-  {
-    "version": "6.1.68",
-    "date": "2026-12-24",
-    "notes": [
-      "Botão reproduzir/pausa já não pisca; botão do leitor da ilha transparente; \"A procurar…\" dos vídeos no centro do ecrã"
     ],
     "platform": "android"
   }
