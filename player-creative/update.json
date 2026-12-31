@@ -1,22 +1,22 @@
 {
   "app": "Player Creative",
-  "version": "6.1.132",
+  "version": "6.1.133",
   "date": "2026-12-31",
   "notes": [
-    "Barra de baixo: botão de tocar igual ao do leitor do explorador (laranja, com a roda de lombas laranja que se mexe com a música)"
+    "Pesquisa sempre visível: fundo sólido, texto branco e a lista volta ao início ao abrir a lupa, também depois de rolar"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60232,
-    "versionName": "6.1.132",
+    "versionCode": 60233,
+    "versionName": "6.1.133",
     "parts": [
-      "android/6.1.132/PlayerCreative.apk.part0"
+      "android/6.1.133/PlayerCreative.apk.part0"
     ],
     "size": 12337392,
-    "sha256": "a1ad01d92022727fbd3a080ffbccb12bdc92f98cce42f7119fd0fef16fd0a36c",
+    "sha256": "846005984190d029c970efe27a7a3bc4f4b6044fbb0d5b0c98458e79c521eedf",
     "date": "2026-12-31",
     "notes": [
-      "Barra de baixo: botão de tocar igual ao do leitor do explorador (laranja, com a roda de lombas laranja que se mexe com a música)"
+      "Pesquisa sempre visível: fundo sólido, texto branco e a lista volta ao início ao abrir a lupa, também depois de rolar"
     ],
     "urgent": false
   },
