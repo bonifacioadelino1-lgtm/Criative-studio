@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.132",
+    "date": "2026-12-31",
+    "notes": [
+      "Barra de baixo: botão de tocar igual ao do leitor do explorador (laranja, com a roda de lombas laranja que se mexe com a música)"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.131",
     "date": "2026-12-31",
     "notes": [
@@ -470,13 +478,5 @@
       "Leitor de vídeo: continua de onde parou com aviso \"A continuar de…\" e botão \"Desde o início\"; nova engrenagem \"Opções do vídeo\" na barra (ligar/desligar, ver do início, esquecer pontos)"
     ],
     "platform": "windows"
-  },
-  {
-    "version": "6.1.70",
-    "date": "2026-12-24",
-    "notes": [
-      "Vídeo: arrastar para baixo e janela flutuante sem parar nem saltar — o vídeo e o som continuam sempre, sem cortes"
-    ],
-    "platform": "android"
   }
 ]
