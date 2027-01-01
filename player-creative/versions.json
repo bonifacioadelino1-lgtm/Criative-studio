@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.140",
+    "date": "2027-01-01",
+    "notes": [
+      "Menos memória: a interface liberta caches quando o sistema pede, a lista larga linhas fora do ecrã em segundo plano e a procura de letras é mais leve"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.139",
     "date": "2026-12-31",
     "notes": [
@@ -470,13 +478,5 @@
       "Atualizações aparecem logo após serem publicadas (sem esperar pela cópia de 5 minutos do GitHub)"
     ],
     "platform": "windows"
-  },
-  {
-    "version": "6.1.78",
-    "date": "2026-12-24",
-    "notes": [
-      "Atualizações aparecem logo após serem publicadas (sem esperar pela cópia de 5 minutos do GitHub); verificação a cada 10 minutos"
-    ],
-    "platform": "android"
   }
 ]
