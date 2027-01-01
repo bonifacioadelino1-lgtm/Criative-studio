@@ -1,5 +1,13 @@
 [
   {
+    "version": "6.1.141",
+    "date": "2027-01-01",
+    "notes": [
+      "Lista de músicas mais leve (não rola sozinha), vídeos sem paragens ao rolar, leitor de vídeo não desalinha ao adiantar, menos memória; pasta de transferências passa a chamar-se MUSIK"
+    ],
+    "platform": "android"
+  },
+  {
     "version": "6.1.140",
     "date": "2027-01-01",
     "notes": [
@@ -470,13 +478,5 @@
       "Janela flutuante do vídeo: barrinhas como as da ilha ao lado do botão de reproduzir, a seguir o som do vídeo"
     ],
     "platform": "android"
-  },
-  {
-    "version": "6.1.79",
-    "date": "2026-12-24",
-    "notes": [
-      "Atualizações aparecem logo após serem publicadas (sem esperar pela cópia de 5 minutos do GitHub)"
-    ],
-    "platform": "windows"
   }
 ]

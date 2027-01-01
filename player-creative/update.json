@@ -1,22 +1,22 @@
 {
-  "app": "Player Creative",
-  "version": "6.1.140",
+  "app": "MUSIK",
+  "version": "6.1.141",
   "date": "2027-01-01",
   "notes": [
-    "Menos memória: a interface liberta caches quando o sistema pede, a lista larga linhas fora do ecrã em segundo plano e a procura de letras é mais leve"
+    "Lista de músicas mais leve (não rola sozinha), vídeos sem paragens ao rolar, leitor de vídeo não desalinha ao adiantar, menos memória; pasta de transferências passa a chamar-se MUSIK"
   ],
   "urgent": false,
   "android": {
-    "versionCode": 60240,
-    "versionName": "6.1.140",
+    "versionCode": 60241,
+    "versionName": "6.1.141",
     "parts": [
-      "android/6.1.140/PlayerCreative.apk.part0"
+      "android/6.1.141/PlayerCreative.apk.part0"
     ],
-    "size": 12345584,
-    "sha256": "9d6a274a550ac4ccfe916cf3f77ddb424635a499956a36758569df992ec4038f",
+    "size": 12382448,
+    "sha256": "dece5c3c19ac6b6b20c00053b635de72f424a937efc2e84ea452a3b7c1d59f83",
     "date": "2027-01-01",
     "notes": [
-      "Menos memória: a interface liberta caches quando o sistema pede, a lista larga linhas fora do ecrã em segundo plano e a procura de letras é mais leve"
+      "Lista de músicas mais leve (não rola sozinha), vídeos sem paragens ao rolar, leitor de vídeo não desalinha ao adiantar, menos memória; pasta de transferências passa a chamar-se MUSIK"
     ],
     "urgent": false
   },
